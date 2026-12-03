@@ -46,6 +46,28 @@
   {
     "architecture": "aarch64",
     "distro": "zulu",
+    "features": [ ],
+    "file_type": "tar.gz",
+    "filename": "zulu20.32.11-ca-jre20.0.2-macosx_aarch64.tar.gz",
+    "image_type": "jre",
+    "java_version": "20.0.2",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-09",
+    "md5": "a15bfa1acdff53558a941ceaea994c7d",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "949e429b54e7e1f3910508f6cdfa7d48ef4da9cc",
+    "sha256": "a3611bcad922337574ee4f1e421e013e3552d3e35115b4642c6518dd1fe7e2f4",
+    "sha512": "f62f1ad35f5de899d12d064dc9a70c33645236b8fd6e2d7b16b547789f49b5f96822f976b3eb428b9869d2695b89554df1135a9fa5fa6277c4b9bbc763b2af81",
+    "size": 45710563,
+    "unlisted_since": "2026-10-09",
+    "url": "https://static.azul.com/zulu/bin/zulu20.32.11-ca-jre20.0.2-macosx_aarch64.tar.gz",
+    "vendor": "azul",
+    "version": "20.32.11"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "zulu",
     "features": [
       "javafx"
     ],
@@ -70,24 +92,25 @@
   {
     "architecture": "aarch64",
     "distro": "zulu",
-    "features": [ ],
+    "features": [
+      "javafx"
+    ],
     "file_type": "tar.gz",
-    "filename": "zulu20.32.11-ca-jre20.0.2-macosx_aarch64.tar.gz",
+    "filename": "zulu20.30.11-ca-fx-jre20.0.1-macosx_aarch64.tar.gz",
     "image_type": "jre",
-    "java_version": "20.0.2",
+    "java_version": "20.0.1",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-09",
-    "md5": "a15bfa1acdff53558a941ceaea994c7d",
+    "last_verified": "2026-09-05",
+    "md5": "dee503923943e2c03f77bc6a9fed7232",
     "os": "macosx",
     "release_type": "ga",
-    "sha1": "949e429b54e7e1f3910508f6cdfa7d48ef4da9cc",
-    "sha256": "a3611bcad922337574ee4f1e421e013e3552d3e35115b4642c6518dd1fe7e2f4",
-    "sha512": "f62f1ad35f5de899d12d064dc9a70c33645236b8fd6e2d7b16b547789f49b5f96822f976b3eb428b9869d2695b89554df1135a9fa5fa6277c4b9bbc763b2af81",
-    "size": 45710563,
-    "unlisted_since": "2026-10-09",
-    "url": "https://static.azul.com/zulu/bin/zulu20.32.11-ca-jre20.0.2-macosx_aarch64.tar.gz",
+    "sha1": "e588721ce188f1fc6bfaddadd17f658fbc56fe9b",
+    "sha256": "8b6a8a62ba235547681703f98136e2d1576353c85ad85227d74328a1637c8ce1",
+    "sha512": "85d3978b404b54dd5846bcd0160e2d4883e8b070225020322dc7dcfc3fe3a2404a54a0c1887eb007f8653745d20be5617667daac9a367b230ae015b87317340e",
+    "size": 80444185,
+    "url": "https://static.azul.com/zulu/bin/zulu20.30.11-ca-fx-jre20.0.1-macosx_aarch64.tar.gz",
     "vendor": "azul",
-    "version": "20.32.11"
+    "version": "20.30.11"
   },
   {
     "architecture": "aarch64",
@@ -107,29 +130,6 @@
     "sha512": "5bec321616efc7657f7cc833d9c1f2b83f78817eff79a44048dc7b0eec2a30c2137ac7f3008f7120158d6c271dc1bbf9b6ff6489981b9b59595686c827a721da",
     "size": 45562761,
     "url": "https://static.azul.com/zulu/bin/zulu20.30.11-ca-jre20.0.1-macosx_aarch64.tar.gz",
-    "vendor": "azul",
-    "version": "20.30.11"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "zulu",
-    "features": [
-      "javafx"
-    ],
-    "file_type": "tar.gz",
-    "filename": "zulu20.30.11-ca-fx-jre20.0.1-macosx_aarch64.tar.gz",
-    "image_type": "jre",
-    "java_version": "20.0.1",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "dee503923943e2c03f77bc6a9fed7232",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "e588721ce188f1fc6bfaddadd17f658fbc56fe9b",
-    "sha256": "8b6a8a62ba235547681703f98136e2d1576353c85ad85227d74328a1637c8ce1",
-    "sha512": "85d3978b404b54dd5846bcd0160e2d4883e8b070225020322dc7dcfc3fe3a2404a54a0c1887eb007f8653745d20be5617667daac9a367b230ae015b87317340e",
-    "size": 80444185,
-    "url": "https://static.azul.com/zulu/bin/zulu20.30.11-ca-fx-jre20.0.1-macosx_aarch64.tar.gz",
     "vendor": "azul",
     "version": "20.30.11"
   },

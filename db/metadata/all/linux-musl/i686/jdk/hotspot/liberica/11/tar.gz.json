@@ -3,6 +3,29 @@
     "architecture": "i686",
     "distro": "liberica",
     "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk11.0.33.1+5-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "11.0.33.1+5-LTS",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-22",
+    "md5": "9f572efe763a17fef511b60c5fb8d255",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "a21e5f758e9d339943d91e0e1e21e4de0c57587f",
+    "sha256": "9e4d3c274fd15d39c2f7c3a84852d99e9ba7b45a9aa1120165e92958d4bbcf8b",
+    "sha512": "035e2d8b433ab5725d29310893a86f8d506e6e3c29cdb17727520574be1d59198fc9e9e3352fda4079d1a50f92685631bb4be47d71a8462b3ba70cca92289a27",
+    "size": 214865443,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.33.1+5/bellsoft-jdk11.0.33.1+5-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "11.0.33.1+5"
+  },
+  {
+    "architecture": "i686",
+    "distro": "liberica",
+    "features": [
       "musl",
       "lite"
     ],
@@ -20,29 +43,6 @@
     "sha512": "84980522a69c5babd24c7fae4038164cf50f51e832eded6166393706652f34e5aa7c646219e5b3df3472120c960fb196a860d723cfc1ddb0dc71ce283d0c201f",
     "size": 74826740,
     "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.33.1+5/bellsoft-jdk11.0.33.1+5-linux-x64-musl-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "11.0.33.1+5"
-  },
-  {
-    "architecture": "i686",
-    "distro": "liberica",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk11.0.33.1+5-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "11.0.33.1+5-LTS",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-22",
-    "md5": "9f572efe763a17fef511b60c5fb8d255",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "a21e5f758e9d339943d91e0e1e21e4de0c57587f",
-    "sha256": "9e4d3c274fd15d39c2f7c3a84852d99e9ba7b45a9aa1120165e92958d4bbcf8b",
-    "sha512": "035e2d8b433ab5725d29310893a86f8d506e6e3c29cdb17727520574be1d59198fc9e9e3352fda4079d1a50f92685631bb4be47d71a8462b3ba70cca92289a27",
-    "size": 214865443,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.33.1+5/bellsoft-jdk11.0.33.1+5-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "11.0.33.1+5"
   },
@@ -144,29 +144,6 @@
     "architecture": "i686",
     "distro": "liberica",
     "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk11.0.33+11-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "11.0.33+11-LTS",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-10-23",
-    "md5": "0eedc17cf06be2a0930749ce7153fca8",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "fb7afcd3134286d64672ad4fe8679901d53624cd",
-    "sha256": "8e48a7df0b1032582d4bc57b19396e02f75c46ce38c3db8ab00c1ca07e5d4db7",
-    "sha512": "30bde06803765a99e6c74c9cb6086415a9f31a3f3f766bff8eee8b7c38ce585fcb3ddfda83bb6a50ff33618d5a6e1e0f727ba33c9786bc15d2b0d37ca6df5c0d",
-    "size": 214859034,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.33+11/bellsoft-jdk11.0.33+11-linux-x64-musl.tar.gz",
-    "vendor": "bellsoft",
-    "version": "11.0.33+11"
-  },
-  {
-    "architecture": "i686",
-    "distro": "liberica",
-    "features": [
       "musl",
       "lite"
     ],
@@ -191,25 +168,24 @@
     "architecture": "i686",
     "distro": "liberica",
     "features": [
-      "musl",
-      "lite"
+      "musl"
     ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk11.0.32.1+1-linux-x64-musl-lite.tar.gz",
+    "filename": "bellsoft-jdk11.0.33+11-linux-x64-musl.tar.gz",
     "image_type": "jdk",
-    "java_version": "11.0.32.1+1-LTS",
+    "java_version": "11.0.33+11-LTS",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-10",
-    "md5": "a04b76c6516c23ed36d36c3b1507d543",
+    "last_verified": "2026-10-23",
+    "md5": "0eedc17cf06be2a0930749ce7153fca8",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "2e13a1fa8b420c2db4349cda8adf05a7e69677b0",
-    "sha256": "896c78f2f0a3181a0d5d7d3d48cfbf0fa2acaf77caab0a2d1b319f4d6706478a",
-    "sha512": "9782e09ceda342ae5350acfb2ba79f5810db1107a770f4c8ea48d18554f4f9dbfb66106ee087828741c6e1eb94a4526824ec81951624b95bbdba5dcacb7848fb",
-    "size": 74784324,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.32.1+1/bellsoft-jdk11.0.32.1+1-linux-x64-musl-lite.tar.gz",
+    "sha1": "fb7afcd3134286d64672ad4fe8679901d53624cd",
+    "sha256": "8e48a7df0b1032582d4bc57b19396e02f75c46ce38c3db8ab00c1ca07e5d4db7",
+    "sha512": "30bde06803765a99e6c74c9cb6086415a9f31a3f3f766bff8eee8b7c38ce585fcb3ddfda83bb6a50ff33618d5a6e1e0f727ba33c9786bc15d2b0d37ca6df5c0d",
+    "size": 214859034,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.33+11/bellsoft-jdk11.0.33+11-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
-    "version": "11.0.32.1+1"
+    "version": "11.0.33+11"
   },
   {
     "architecture": "i686",
@@ -231,6 +207,30 @@
     "sha512": "7b98d2f30a4185955f9ec88df968e5a1228688a5b247ed34a11191a96865f752ca3b93fbf856231c9af5052e10d8eb9067098714456c5ac509602b38ac6f6c36",
     "size": 214784415,
     "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.32.1+1/bellsoft-jdk11.0.32.1+1-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "11.0.32.1+1"
+  },
+  {
+    "architecture": "i686",
+    "distro": "liberica",
+    "features": [
+      "musl",
+      "lite"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk11.0.32.1+1-linux-x64-musl-lite.tar.gz",
+    "image_type": "jdk",
+    "java_version": "11.0.32.1+1-LTS",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-10",
+    "md5": "a04b76c6516c23ed36d36c3b1507d543",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "2e13a1fa8b420c2db4349cda8adf05a7e69677b0",
+    "sha256": "896c78f2f0a3181a0d5d7d3d48cfbf0fa2acaf77caab0a2d1b319f4d6706478a",
+    "sha512": "9782e09ceda342ae5350acfb2ba79f5810db1107a770f4c8ea48d18554f4f9dbfb66106ee087828741c6e1eb94a4526824ec81951624b95bbdba5dcacb7848fb",
+    "size": 74784324,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.32.1+1/bellsoft-jdk11.0.32.1+1-linux-x64-musl-lite.tar.gz",
     "vendor": "bellsoft",
     "version": "11.0.32.1+1"
   },

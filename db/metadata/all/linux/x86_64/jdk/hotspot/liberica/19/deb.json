@@ -2,6 +2,31 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
+    "features": [
+      "libericafx",
+      "minimal-vm",
+      "javafx"
+    ],
+    "file_type": "deb",
+    "filename": "bellsoft-jdk19.0.2+9-linux-amd64-full.deb",
+    "image_type": "jdk",
+    "java_version": "19.0.2+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-05",
+    "md5": "6de2eee1482226c234c872c956a41fef",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "cf6a5b448950550a6510857a3fa379bfbe2e4f70",
+    "sha256": "c13f06c47ab2309403983cda4c5b866a37b4425148b02dbf9acacc7e2403a2a0",
+    "sha512": "75f4c58416cdf8526637726874b25c5be6a7074cfc6f4141685f7df7fd66cc40a3d034f2de18eeb2a7f5de44f47ecdda91a7b4f02eea77c683a5f4d38793c9b3",
+    "size": 268115056,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/19.0.2+9/bellsoft-jdk19.0.2+9-linux-amd64-full.deb",
+    "vendor": "bellsoft",
+    "version": "19.0.2+9"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
     "features": [ ],
     "file_type": "deb",
     "filename": "bellsoft-jdk19.0.2+9-linux-amd64.deb",
@@ -42,54 +67,6 @@
     "url": "https://github.com/bell-sw/Liberica/releases/download/19.0.2+9/bellsoft-jdk19.0.2+9-linux-amd64-lite.deb",
     "vendor": "bellsoft",
     "version": "19.0.2+9"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "libericafx",
-      "minimal-vm",
-      "javafx"
-    ],
-    "file_type": "deb",
-    "filename": "bellsoft-jdk19.0.2+9-linux-amd64-full.deb",
-    "image_type": "jdk",
-    "java_version": "19.0.2+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "6de2eee1482226c234c872c956a41fef",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "cf6a5b448950550a6510857a3fa379bfbe2e4f70",
-    "sha256": "c13f06c47ab2309403983cda4c5b866a37b4425148b02dbf9acacc7e2403a2a0",
-    "sha512": "75f4c58416cdf8526637726874b25c5be6a7074cfc6f4141685f7df7fd66cc40a3d034f2de18eeb2a7f5de44f47ecdda91a7b4f02eea77c683a5f4d38793c9b3",
-    "size": 268115056,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/19.0.2+9/bellsoft-jdk19.0.2+9-linux-amd64-full.deb",
-    "vendor": "bellsoft",
-    "version": "19.0.2+9"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "deb",
-    "filename": "bellsoft-jdk19.0.1+11-linux-amd64-lite.deb",
-    "image_type": "jdk",
-    "java_version": "19.0.1+11",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-04",
-    "md5": "6cf7031ef9c85bba82557dfea6737162",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "b2f85769b478ab6edb093b778a67847074c8e4a0",
-    "sha256": "af0d12c23b300a4618fc7e37775e9fb40218a651d2d741689e25174b1a00d3ea",
-    "sha512": "aeddac8542975f6de96cb35b824c87eccb5fc76d9c78e2c89a09f2d3c2e87fc69a42c3c8d13728f65f7db52f93dd85c367f82a1e3f124846f55c3fa6de6644cc",
-    "size": 69694540,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/19.0.1+11/bellsoft-jdk19.0.1+11-linux-amd64-lite.deb",
-    "vendor": "bellsoft",
-    "version": "19.0.1+11"
   },
   {
     "architecture": "x86_64",
@@ -144,21 +121,21 @@
       "lite"
     ],
     "file_type": "deb",
-    "filename": "bellsoft-jdk19+37-linux-amd64-lite.deb",
+    "filename": "bellsoft-jdk19.0.1+11-linux-amd64-lite.deb",
     "image_type": "jdk",
-    "java_version": "19+37",
+    "java_version": "19.0.1+11",
     "jvm_impl": "hotspot",
     "last_verified": "2026-09-04",
-    "md5": "b7e2270eed45cab5f397763e40fe6d21",
+    "md5": "6cf7031ef9c85bba82557dfea6737162",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "3ce71ca0a72f724fc36ce6d90c89978ce46f6bfc",
-    "sha256": "27a3a591b0cd99eaefaf072aeebf64118685ffa39685eb366ca233f2a418c4fe",
-    "sha512": "4914b35b20bfa549854e59c9b6209ddd82c15f7b69d724b46b27de6c1b5b8b88e9ac3d16cfd029f1d30d280890004c1ab18f060c79a744b9a8cd67783c45bd06",
-    "size": 69673668,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/19+37/bellsoft-jdk19+37-linux-amd64-lite.deb",
+    "sha1": "b2f85769b478ab6edb093b778a67847074c8e4a0",
+    "sha256": "af0d12c23b300a4618fc7e37775e9fb40218a651d2d741689e25174b1a00d3ea",
+    "sha512": "aeddac8542975f6de96cb35b824c87eccb5fc76d9c78e2c89a09f2d3c2e87fc69a42c3c8d13728f65f7db52f93dd85c367f82a1e3f124846f55c3fa6de6644cc",
+    "size": 69694540,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/19.0.1+11/bellsoft-jdk19.0.1+11-linux-amd64-lite.deb",
     "vendor": "bellsoft",
-    "version": "19+37"
+    "version": "19.0.1+11"
   },
   {
     "architecture": "x86_64",
@@ -203,6 +180,29 @@
     "sha512": "c681572192186639f8e639f6bc11b6e6722b8d080feaf2b8f8e81404c371a5dc02efa18cacae856062936f40ea48e4c40bde11ef86242b31f1a902d52bcadeaf",
     "size": 267866008,
     "url": "https://github.com/bell-sw/Liberica/releases/download/19+37/bellsoft-jdk19+37-linux-amd64-full.deb",
+    "vendor": "bellsoft",
+    "version": "19+37"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "deb",
+    "filename": "bellsoft-jdk19+37-linux-amd64-lite.deb",
+    "image_type": "jdk",
+    "java_version": "19+37",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-04",
+    "md5": "b7e2270eed45cab5f397763e40fe6d21",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "3ce71ca0a72f724fc36ce6d90c89978ce46f6bfc",
+    "sha256": "27a3a591b0cd99eaefaf072aeebf64118685ffa39685eb366ca233f2a418c4fe",
+    "sha512": "4914b35b20bfa549854e59c9b6209ddd82c15f7b69d724b46b27de6c1b5b8b88e9ac3d16cfd029f1d30d280890004c1ab18f060c79a744b9a8cd67783c45bd06",
+    "size": 69673668,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/19+37/bellsoft-jdk19+37-linux-amd64-lite.deb",
     "vendor": "bellsoft",
     "version": "19+37"
   }

@@ -2,6 +2,27 @@
   {
     "architecture": "aarch64",
     "distro": "zulu",
+    "features": [ ],
+    "file_type": "dmg",
+    "filename": "zulu11.92.201-ca-jre11.0.33.1-macosx_aarch64.dmg",
+    "image_type": "jre",
+    "java_version": "11.0.33.1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-19",
+    "md5": "bf57deb1796d834258ed199c3fc3eac2",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "49e3720e84469f1c8400cf9be0ccf55b49421b49",
+    "sha256": "ed3dcf5f874eec5634021139252168ff43f4fabbd5c0b2f130860a707a6006d4",
+    "sha512": "8f88f665532a8a847b2f13bceba866a98f6ab3a4853b31b265ed04ae2152ba30627278ea712a34a720fb7e315a8126399c6129487d6e5ac3d99516e915002865",
+    "size": 40282323,
+    "url": "https://static.azul.com/zulu/bin/zulu11.92.201-ca-jre11.0.33.1-macosx_aarch64.dmg",
+    "vendor": "azul",
+    "version": "11.92.201"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "zulu",
     "features": [
       "javafx"
     ],
@@ -46,29 +67,6 @@
   {
     "architecture": "aarch64",
     "distro": "zulu",
-    "features": [
-      "javafx"
-    ],
-    "file_type": "zip",
-    "filename": "zulu11.92.201-ca-fx-jre11.0.33.1-macosx_aarch64.zip",
-    "image_type": "jre",
-    "java_version": "11.0.33.1+1-LTS",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-22",
-    "md5": "5ff8cc210455e27dd592913f1a7dac3c",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "97fb7d30e18c7f4050498d3654fbe6fbdb6f6528",
-    "sha256": "7dd9281f0bf82d416378a7600e63563fa9831c7708df9dd4bb792a9cec934a90",
-    "sha512": "3290878a11b8d953e447a727b238542bfebd06d62b6bfc0ad02898cfdaa3d5ba6524531837f8d44e1b07482c1036c3740ebd3bbd3e3f8209f3cd9e609b1bbee7",
-    "size": 84028751,
-    "url": "https://static.azul.com/zulu/bin/zulu11.92.201-ca-fx-jre11.0.33.1-macosx_aarch64.zip",
-    "vendor": "azul",
-    "version": "11.92.201"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "zulu",
     "features": [ ],
     "file_type": "zip",
     "filename": "zulu11.92.201-ca-jre11.0.33.1-macosx_aarch64.zip",
@@ -90,21 +88,23 @@
   {
     "architecture": "aarch64",
     "distro": "zulu",
-    "features": [ ],
-    "file_type": "dmg",
-    "filename": "zulu11.92.201-ca-jre11.0.33.1-macosx_aarch64.dmg",
+    "features": [
+      "javafx"
+    ],
+    "file_type": "zip",
+    "filename": "zulu11.92.201-ca-fx-jre11.0.33.1-macosx_aarch64.zip",
     "image_type": "jre",
-    "java_version": "11.0.33.1",
+    "java_version": "11.0.33.1+1-LTS",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-11-19",
-    "md5": "bf57deb1796d834258ed199c3fc3eac2",
+    "last_verified": "2026-11-22",
+    "md5": "5ff8cc210455e27dd592913f1a7dac3c",
     "os": "macosx",
     "release_type": "ga",
-    "sha1": "49e3720e84469f1c8400cf9be0ccf55b49421b49",
-    "sha256": "ed3dcf5f874eec5634021139252168ff43f4fabbd5c0b2f130860a707a6006d4",
-    "sha512": "8f88f665532a8a847b2f13bceba866a98f6ab3a4853b31b265ed04ae2152ba30627278ea712a34a720fb7e315a8126399c6129487d6e5ac3d99516e915002865",
-    "size": 40282323,
-    "url": "https://static.azul.com/zulu/bin/zulu11.92.201-ca-jre11.0.33.1-macosx_aarch64.dmg",
+    "sha1": "97fb7d30e18c7f4050498d3654fbe6fbdb6f6528",
+    "sha256": "7dd9281f0bf82d416378a7600e63563fa9831c7708df9dd4bb792a9cec934a90",
+    "sha512": "3290878a11b8d953e447a727b238542bfebd06d62b6bfc0ad02898cfdaa3d5ba6524531837f8d44e1b07482c1036c3740ebd3bbd3e3f8209f3cd9e609b1bbee7",
+    "size": 84028751,
+    "url": "https://static.azul.com/zulu/bin/zulu11.92.201-ca-fx-jre11.0.33.1-macosx_aarch64.zip",
     "vendor": "azul",
     "version": "11.92.201"
   }

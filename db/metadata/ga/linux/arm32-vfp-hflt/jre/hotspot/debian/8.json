@@ -3,30 +3,6 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "debian",
     "features": [
-      "headless",
-      "hard-float"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-8-jre-headless_8u514-ga-1_armhf.deb",
-    "image_type": "jre",
-    "java_version": "8u514",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-21",
-    "md5": "84b8e88391f15dc2a4e1b24fcd3e92d6",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "a80277a18c639ca1763791a8cd199872efc7315b",
-    "sha256": "1f910ec4637455b1ce52a663290b60cd2323748555508aa1bde3da546ef4e3d4",
-    "sha512": "6b7262b22456274292e39636ab53e3133a774ea3599841073b72b7f26db117ae701b8f273e1544111c908394f1ba5e60b34b39263777ef67aca1dd26d578a705",
-    "size": 26649608,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre-headless_8u514-ga-1_armhf.deb",
-    "vendor": "debian",
-    "version": "8u514-ga-1"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "debian",
-    "features": [
       "hard-float"
     ],
     "file_type": "deb",
@@ -74,25 +50,25 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "debian",
     "features": [
+      "headless",
       "hard-float"
     ],
     "file_type": "deb",
-    "filename": "openjdk-8-jre_8u512-ga-1_armhf.deb",
+    "filename": "openjdk-8-jre-headless_8u514-ga-1_armhf.deb",
     "image_type": "jre",
-    "java_version": "8u512",
+    "java_version": "8u514",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-11-07",
-    "md5": "0bcbc3959cc60f09f6e10da1d121f9e4",
+    "last_verified": "2026-11-21",
+    "md5": "84b8e88391f15dc2a4e1b24fcd3e92d6",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "6471e0af814d78ee00bc3df3e77d47b9e945effe",
-    "sha256": "a5eb03535958ed93475b3e88b563f46e58a64c69909bfb9251fc19438bfeaae9",
-    "sha512": "7fb93e0a1d4d1434841a2fc06c1aef2727f9b5b5ae42b69c17f3471702f9272054adc971bb32229a6539f7a1036580152e68c9f68c93e13e225762fca87612b7",
-    "size": 63104,
-    "unlisted_since": "2026-11-22",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre_8u512-ga-1_armhf.deb",
+    "sha1": "a80277a18c639ca1763791a8cd199872efc7315b",
+    "sha256": "1f910ec4637455b1ce52a663290b60cd2323748555508aa1bde3da546ef4e3d4",
+    "sha512": "6b7262b22456274292e39636ab53e3133a774ea3599841073b72b7f26db117ae701b8f273e1544111c908394f1ba5e60b34b39263777ef67aca1dd26d578a705",
+    "size": 26649608,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre-headless_8u514-ga-1_armhf.deb",
     "vendor": "debian",
-    "version": "8u512-ga-1"
+    "version": "8u514-ga-1"
   },
   {
     "architecture": "arm32-vfp-hflt",
@@ -116,6 +92,30 @@
     "size": 26641880,
     "unlisted_since": "2026-11-22",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre-headless_8u512-ga-1_armhf.deb",
+    "vendor": "debian",
+    "version": "8u512-ga-1"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "debian",
+    "features": [
+      "hard-float"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-8-jre_8u512-ga-1_armhf.deb",
+    "image_type": "jre",
+    "java_version": "8u512",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-07",
+    "md5": "0bcbc3959cc60f09f6e10da1d121f9e4",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "6471e0af814d78ee00bc3df3e77d47b9e945effe",
+    "sha256": "a5eb03535958ed93475b3e88b563f46e58a64c69909bfb9251fc19438bfeaae9",
+    "sha512": "7fb93e0a1d4d1434841a2fc06c1aef2727f9b5b5ae42b69c17f3471702f9272054adc971bb32229a6539f7a1036580152e68c9f68c93e13e225762fca87612b7",
+    "size": 63104,
+    "unlisted_since": "2026-11-22",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre_8u512-ga-1_armhf.deb",
     "vendor": "debian",
     "version": "8u512-ga-1"
   },
@@ -148,30 +148,6 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "debian",
     "features": [
-      "hard-float"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-8-jre_8u504-ga-1_armhf.deb",
-    "image_type": "jre",
-    "java_version": "8u504",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-10",
-    "md5": "0f080205d7eaa0818771a44a09def793",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "fc22b672b17178be4dfcd1d9c4ece98b55207b6b",
-    "sha256": "5bed8ab278d7b401ac0a44096d78d65dd3e26d2ca2350e378c3a28305503830c",
-    "sha512": "230e533065e63ffec9c2ad3ad0b2550306c4c10df3e7678996afb4589f1bbaff83d1a61a59ab775a40dc9c226fb50406bc9e41ee16996325a8464bb35003f7bb",
-    "size": 63240,
-    "unlisted_since": "2026-11-08",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre_8u504-ga-1_armhf.deb",
-    "vendor": "debian",
-    "version": "8u504-ga-1"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "debian",
-    "features": [
       "headless",
       "hard-float"
     ],
@@ -190,6 +166,30 @@
     "size": 26624688,
     "unlisted_since": "2026-11-08",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre-headless_8u504-ga-1_armhf.deb",
+    "vendor": "debian",
+    "version": "8u504-ga-1"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "debian",
+    "features": [
+      "hard-float"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-8-jre_8u504-ga-1_armhf.deb",
+    "image_type": "jre",
+    "java_version": "8u504",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-10",
+    "md5": "0f080205d7eaa0818771a44a09def793",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "fc22b672b17178be4dfcd1d9c4ece98b55207b6b",
+    "sha256": "5bed8ab278d7b401ac0a44096d78d65dd3e26d2ca2350e378c3a28305503830c",
+    "sha512": "230e533065e63ffec9c2ad3ad0b2550306c4c10df3e7678996afb4589f1bbaff83d1a61a59ab775a40dc9c226fb50406bc9e41ee16996325a8464bb35003f7bb",
+    "size": 63240,
+    "unlisted_since": "2026-11-08",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre_8u504-ga-1_armhf.deb",
     "vendor": "debian",
     "version": "8u504-ga-1"
   },

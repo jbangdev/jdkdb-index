@@ -27,6 +27,27 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
+    "features": [ ],
+    "file_type": "msi",
+    "filename": "bellsoft-jdk22.0.2+11-windows-amd64.msi",
+    "image_type": "jdk",
+    "java_version": "22.0.2+11",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-06",
+    "md5": "ed6ee9785113ff6157d5394861805da0",
+    "os": "windows",
+    "release_type": "ga",
+    "sha1": "a87eeb1bf93a5e4919fdc8e65fce7eb7ddc02901",
+    "sha256": "990efaff9f3d6f0e0822c59f8e6bc37be660f41fe7b4496d69de3d32cfe204c1",
+    "sha512": "d69e97c5a4b819b69433ff04f6a5a1950f6721330ca8ff9e6cfac3de614ab608c23fb8a791fefb756e9dc3faa58b91ae2275ff94439683747b819cd5b2d6e0d6",
+    "size": 214654976,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.2+11/bellsoft-jdk22.0.2+11-windows-amd64.msi",
+    "vendor": "bellsoft",
+    "version": "22.0.2+11"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
     "features": [
       "lite"
     ],
@@ -44,27 +65,6 @@
     "sha512": "4acea09ea4073c060c17064bd88c1b5fa145f9c1877f385dd04378b58230c3abbcdcdc40123936163189eb64bd876eed272a87f8834386b773f380787767948f",
     "size": 78090240,
     "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.2+11/bellsoft-jdk22.0.2+11-windows-amd64-lite.msi",
-    "vendor": "bellsoft",
-    "version": "22.0.2+11"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [ ],
-    "file_type": "msi",
-    "filename": "bellsoft-jdk22.0.2+11-windows-amd64.msi",
-    "image_type": "jdk",
-    "java_version": "22.0.2+11",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-06",
-    "md5": "ed6ee9785113ff6157d5394861805da0",
-    "os": "windows",
-    "release_type": "ga",
-    "sha1": "a87eeb1bf93a5e4919fdc8e65fce7eb7ddc02901",
-    "sha256": "990efaff9f3d6f0e0822c59f8e6bc37be660f41fe7b4496d69de3d32cfe204c1",
-    "sha512": "d69e97c5a4b819b69433ff04f6a5a1950f6721330ca8ff9e6cfac3de614ab608c23fb8a791fefb756e9dc3faa58b91ae2275ff94439683747b819cd5b2d6e0d6",
-    "size": 214654976,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.2+11/bellsoft-jdk22.0.2+11-windows-amd64.msi",
     "vendor": "bellsoft",
     "version": "22.0.2+11"
   },
@@ -93,29 +93,6 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
-      "lite"
-    ],
-    "file_type": "msi",
-    "filename": "bellsoft-jdk22.0.1+12-windows-amd64-lite.msi",
-    "image_type": "jdk",
-    "java_version": "22.0.1+12",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "acf22f2bd6f8b8f3620f8544203e1139",
-    "os": "windows",
-    "release_type": "ga",
-    "sha1": "720a4f4e8a102aff5837cde49b88aa6c6692388c",
-    "sha256": "4abad90eaf27ffe251a9fac09aac4c66a4f9354dc0e232540ef64fb8b43ea5bd",
-    "sha512": "81504dd1108c65214651aefa65fb57abfd847f8fc0b1081834bd52528b2c70fdac667d5b1307341b161ca3e8757f7600be9dffdf22e443d0da4d5d0b5b0a8b26",
-    "size": 78057472,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jdk22.0.1+12-windows-amd64-lite.msi",
-    "vendor": "bellsoft",
-    "version": "22.0.1+12"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
       "libericafx",
       "minimal-vm",
       "javafx"
@@ -134,6 +111,29 @@
     "sha512": "22963677327c7f862463b073664289f18a4f9d5a829b8b55dbb71b58d47547f0be754b6756c78759d40db80fbc7bce12173adfffb27a31de30f8a01aedafebf9",
     "size": 302145536,
     "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jdk22.0.1+12-windows-amd64-full.msi",
+    "vendor": "bellsoft",
+    "version": "22.0.1+12"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "msi",
+    "filename": "bellsoft-jdk22.0.1+12-windows-amd64-lite.msi",
+    "image_type": "jdk",
+    "java_version": "22.0.1+12",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-08",
+    "md5": "acf22f2bd6f8b8f3620f8544203e1139",
+    "os": "windows",
+    "release_type": "ga",
+    "sha1": "720a4f4e8a102aff5837cde49b88aa6c6692388c",
+    "sha256": "4abad90eaf27ffe251a9fac09aac4c66a4f9354dc0e232540ef64fb8b43ea5bd",
+    "sha512": "81504dd1108c65214651aefa65fb57abfd847f8fc0b1081834bd52528b2c70fdac667d5b1307341b161ca3e8757f7600be9dffdf22e443d0da4d5d0b5b0a8b26",
+    "size": 78057472,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jdk22.0.1+12-windows-amd64-lite.msi",
     "vendor": "bellsoft",
     "version": "22.0.1+12"
   },

@@ -130,6 +130,27 @@
   {
     "architecture": "s390x",
     "distro": "semeru",
+    "features": [ ],
+    "file_type": "tar.gz",
+    "filename": "ibm-semeru-open-jdk_s390x_linux_21.0.10_7_openj9-0.57.0.tar.gz",
+    "image_type": "jdk",
+    "java_version": "21.0.10+7",
+    "jvm_impl": "openj9",
+    "last_verified": "2026-09-03",
+    "md5": "468e91463efc50bde1c9c2326d128c84",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "87106d0c15d1aefc0cfe0d4864fad8d44d21d603",
+    "sha256": "5dcf896cb3ef72623e6e190d3fe72521a46dcab358984179e8c4addd0f7d11ff",
+    "sha512": "39c025ad66da0d082de931ec6e4ec532efccf084eefa2e13893e10d376daa7c36adaf2bbb7ed3f656ec779f3ac63aef7d111378c95b99c78ab570efe47fb5881",
+    "size": 236043003,
+    "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.10+7_openj9-0.57.0/ibm-semeru-open-jdk_s390x_linux_21.0.10_7_openj9-0.57.0.tar.gz",
+    "vendor": "ibm",
+    "version": "21.0.10+7_openj9-0.57.0"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "semeru",
     "features": [
       "certified"
     ],
@@ -153,23 +174,25 @@
   {
     "architecture": "s390x",
     "distro": "semeru",
-    "features": [ ],
+    "features": [
+      "certified"
+    ],
     "file_type": "tar.gz",
-    "filename": "ibm-semeru-open-jdk_s390x_linux_21.0.10_7_openj9-0.57.0.tar.gz",
+    "filename": "ibm-semeru-certified-jdk_s390x_linux_21.0.10.1.tar.gz",
     "image_type": "jdk",
-    "java_version": "21.0.10+7",
+    "java_version": "21.0.10+7.1",
     "jvm_impl": "openj9",
-    "last_verified": "2026-09-03",
-    "md5": "468e91463efc50bde1c9c2326d128c84",
+    "last_verified": "2026-09-05",
+    "md5": "adc89cd72152508041ec9efcb0135484",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "87106d0c15d1aefc0cfe0d4864fad8d44d21d603",
-    "sha256": "5dcf896cb3ef72623e6e190d3fe72521a46dcab358984179e8c4addd0f7d11ff",
-    "sha512": "39c025ad66da0d082de931ec6e4ec532efccf084eefa2e13893e10d376daa7c36adaf2bbb7ed3f656ec779f3ac63aef7d111378c95b99c78ab570efe47fb5881",
-    "size": 236043003,
-    "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.10+7_openj9-0.57.0/ibm-semeru-open-jdk_s390x_linux_21.0.10_7_openj9-0.57.0.tar.gz",
+    "sha1": "d6bc8b3a5f63f2a4a4ba282cba9320937adb9843",
+    "sha256": "be8f976cf6cc957d7cab90cc91e025eaeeec69c175259574254f545ef61e3d1d",
+    "sha512": "31099190f516bd46dd6502c416d466a7c47adb195a07cf71e55770c527befac1cf4175694bc1acaf78e38f05c7a614536080cea539a019d0feb9e22e479f3f6a",
+    "size": 258803561,
+    "url": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.10+7.1_openj9-0.57.0/ibm-semeru-certified-jdk_s390x_linux_21.0.10.1.tar.gz",
     "vendor": "ibm",
-    "version": "21.0.10+7_openj9-0.57.0"
+    "version": "21.0.10+7.1_openj9-0.57.0"
   },
   {
     "architecture": "s390x",
@@ -189,29 +212,6 @@
     "sha512": "f0b210a27b1cf0f903a40071daac190a26a3b087f8f6658752a38d592fa6a402f39ad30f6e8912fa46110ef58b39853c5b0e2a7be24727a74e5ea8e5b380cccd",
     "size": 236052030,
     "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.10%2B7.1_openj9-0.57.0/ibm-semeru-open-jdk_s390x_linux_21.0.10.1.tar.gz",
-    "vendor": "ibm",
-    "version": "21.0.10+7.1_openj9-0.57.0"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "semeru",
-    "features": [
-      "certified"
-    ],
-    "file_type": "tar.gz",
-    "filename": "ibm-semeru-certified-jdk_s390x_linux_21.0.10.1.tar.gz",
-    "image_type": "jdk",
-    "java_version": "21.0.10+7.1",
-    "jvm_impl": "openj9",
-    "last_verified": "2026-09-05",
-    "md5": "adc89cd72152508041ec9efcb0135484",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "d6bc8b3a5f63f2a4a4ba282cba9320937adb9843",
-    "sha256": "be8f976cf6cc957d7cab90cc91e025eaeeec69c175259574254f545ef61e3d1d",
-    "sha512": "31099190f516bd46dd6502c416d466a7c47adb195a07cf71e55770c527befac1cf4175694bc1acaf78e38f05c7a614536080cea539a019d0feb9e22e479f3f6a",
-    "size": 258803561,
-    "url": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.10+7.1_openj9-0.57.0/ibm-semeru-certified-jdk_s390x_linux_21.0.10.1.tar.gz",
     "vendor": "ibm",
     "version": "21.0.10+7.1_openj9-0.57.0"
   },
@@ -350,27 +350,6 @@
   {
     "architecture": "s390x",
     "distro": "semeru",
-    "features": [ ],
-    "file_type": "tar.gz",
-    "filename": "ibm-semeru-open-jdk_s390x_linux_21.0.8_9_openj9-0.53.0.tar.gz",
-    "image_type": "jdk",
-    "java_version": "21.0.8+9",
-    "jvm_impl": "openj9",
-    "last_verified": "2026-09-03",
-    "md5": "95f22eabb66566355751e855d4c394e6",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "05f010065b8f0b88ad3c19a1f4593ff670e0fc0d",
-    "sha256": "816542ee795318fa946d03965c288545c67303654b7edb81a98063571b18d222",
-    "sha512": "83b0fc084f8a2220208b9cf75ac6a2f6e1eaeb0161364b0ac8aa75609a3be753279895a08edd7f51ccd9d3061aa06974a6cd91052a8272c30618f723ad462f05",
-    "size": 235532912,
-    "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.8+9_openj9-0.53.0/ibm-semeru-open-jdk_s390x_linux_21.0.8_9_openj9-0.53.0.tar.gz",
-    "vendor": "ibm",
-    "version": "21.0.8+9_openj9-0.53.0"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "semeru",
     "features": [
       "certified"
     ],
@@ -394,25 +373,23 @@
   {
     "architecture": "s390x",
     "distro": "semeru",
-    "features": [
-      "certified"
-    ],
+    "features": [ ],
     "file_type": "tar.gz",
-    "filename": "ibm-semeru-certified-jdk_s390x_linux_21.0.7.0.tar.gz",
+    "filename": "ibm-semeru-open-jdk_s390x_linux_21.0.8_9_openj9-0.53.0.tar.gz",
     "image_type": "jdk",
-    "java_version": "21.0.7+6",
+    "java_version": "21.0.8+9",
     "jvm_impl": "openj9",
-    "last_verified": "2026-09-09",
-    "md5": "2a13c911a01fb5549474ee1d4117f282",
+    "last_verified": "2026-09-03",
+    "md5": "95f22eabb66566355751e855d4c394e6",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "7ba88d4d9a6657929c209330774a1d129787c785",
-    "sha256": "1f9c7b4dfdce1345673247b3dc6b9a6d8a8614da47cb3afb4e2afda86719c25c",
-    "sha512": "dc19d2f463ee52fd3753801899cea0c20755e14a7c4f2699dff372d12258292c23a59c80040776f49b353630764daef7375752327af5f03da8c26c22e65d1918",
-    "size": 250972297,
-    "url": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.7+6_openj9-0.51.0/ibm-semeru-certified-jdk_s390x_linux_21.0.7.0.tar.gz",
+    "sha1": "05f010065b8f0b88ad3c19a1f4593ff670e0fc0d",
+    "sha256": "816542ee795318fa946d03965c288545c67303654b7edb81a98063571b18d222",
+    "sha512": "83b0fc084f8a2220208b9cf75ac6a2f6e1eaeb0161364b0ac8aa75609a3be753279895a08edd7f51ccd9d3061aa06974a6cd91052a8272c30618f723ad462f05",
+    "size": 235532912,
+    "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.8+9_openj9-0.53.0/ibm-semeru-open-jdk_s390x_linux_21.0.8_9_openj9-0.53.0.tar.gz",
     "vendor": "ibm",
-    "version": "21.0.7+6_openj9-0.51.0"
+    "version": "21.0.8+9_openj9-0.53.0"
   },
   {
     "architecture": "s390x",
@@ -432,6 +409,29 @@
     "sha512": "19a2dd7ecf7d512760212fc63ab57c4dd13cd230b621a1b474a7d3dfa188deb4a68d403b74eb8d0f37088339347377f330e9ec1f0d0e43210ef5ed8636f5c823",
     "size": 229536138,
     "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.7%2B6_openj9-0.51.0/ibm-semeru-open-jdk_s390x_linux_21.0.7_6_openj9-0.51.0.tar.gz",
+    "vendor": "ibm",
+    "version": "21.0.7+6_openj9-0.51.0"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "semeru",
+    "features": [
+      "certified"
+    ],
+    "file_type": "tar.gz",
+    "filename": "ibm-semeru-certified-jdk_s390x_linux_21.0.7.0.tar.gz",
+    "image_type": "jdk",
+    "java_version": "21.0.7+6",
+    "jvm_impl": "openj9",
+    "last_verified": "2026-09-09",
+    "md5": "2a13c911a01fb5549474ee1d4117f282",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "7ba88d4d9a6657929c209330774a1d129787c785",
+    "sha256": "1f9c7b4dfdce1345673247b3dc6b9a6d8a8614da47cb3afb4e2afda86719c25c",
+    "sha512": "dc19d2f463ee52fd3753801899cea0c20755e14a7c4f2699dff372d12258292c23a59c80040776f49b353630764daef7375752327af5f03da8c26c22e65d1918",
+    "size": 250972297,
+    "url": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.7+6_openj9-0.51.0/ibm-semeru-certified-jdk_s390x_linux_21.0.7.0.tar.gz",
     "vendor": "ibm",
     "version": "21.0.7+6_openj9-0.51.0"
   },
@@ -504,6 +504,27 @@
   {
     "architecture": "s390x",
     "distro": "semeru",
+    "features": [ ],
+    "file_type": "tar.gz",
+    "filename": "ibm-semeru-open-jdk_s390x_linux_21.0.5_11_openj9-0.48.0.tar.gz",
+    "image_type": "jdk",
+    "java_version": "21.0.5+11",
+    "jvm_impl": "openj9",
+    "last_verified": "2026-09-10",
+    "md5": "10798b1d0227614180db32761213dd64",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "55852cff295b43eae6889f95dfa9c018c333a37c",
+    "sha256": "f0a47cd64c3f28dc45267791470ed4e9018feca482d8c704918dfdaa5c88e734",
+    "sha512": "66c4a070b9d224a6b3ce3544673d9ee70d0b4dccf4f2a5da772a12f913796b7c765f2c5ffeb3b6f7cc8f6c82d7ccb15aeca9b00b17f0302a564bce95ff47638e",
+    "size": 226515495,
+    "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.5+11_openj9-0.48.0/ibm-semeru-open-jdk_s390x_linux_21.0.5_11_openj9-0.48.0.tar.gz",
+    "vendor": "ibm",
+    "version": "21.0.5+11_openj9-0.48.0"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "semeru",
     "features": [
       "certified"
     ],
@@ -527,23 +548,25 @@
   {
     "architecture": "s390x",
     "distro": "semeru",
-    "features": [ ],
+    "features": [
+      "certified"
+    ],
     "file_type": "tar.gz",
-    "filename": "ibm-semeru-open-jdk_s390x_linux_21.0.5_11_openj9-0.48.0.tar.gz",
+    "filename": "ibm-semeru-certified-jdk_s390x_linux_21.0.4.1.tar.gz",
     "image_type": "jdk",
-    "java_version": "21.0.5+11",
+    "java_version": "21.0.4+7",
     "jvm_impl": "openj9",
-    "last_verified": "2026-09-10",
-    "md5": "10798b1d0227614180db32761213dd64",
+    "last_verified": "2026-09-06",
+    "md5": "ac0da39e7509a8c16cf8957cd566c9a1",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "55852cff295b43eae6889f95dfa9c018c333a37c",
-    "sha256": "f0a47cd64c3f28dc45267791470ed4e9018feca482d8c704918dfdaa5c88e734",
-    "sha512": "66c4a070b9d224a6b3ce3544673d9ee70d0b4dccf4f2a5da772a12f913796b7c765f2c5ffeb3b6f7cc8f6c82d7ccb15aeca9b00b17f0302a564bce95ff47638e",
-    "size": 226515495,
-    "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.5+11_openj9-0.48.0/ibm-semeru-open-jdk_s390x_linux_21.0.5_11_openj9-0.48.0.tar.gz",
+    "sha1": "5fb2d2c003e42a8199250d48b72722bf81703228",
+    "sha256": "1f41531f8fde91269835ee8566ec1f9ac1798ef0832f15778d1690881b5439bf",
+    "sha512": "0c6494d5d0a6bea11b17fe635a7647260cb5b380c26b5288fe738bdd672a5b4f6c5c568b0dfb6cce2df103ca0b5022fc942cc43bdfe42488ed76ed3ade35294b",
+    "size": 247445202,
+    "url": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.4+7_openj9-0.46.1/ibm-semeru-certified-jdk_s390x_linux_21.0.4.1.tar.gz",
     "vendor": "ibm",
-    "version": "21.0.5+11_openj9-0.48.0"
+    "version": "21.0.4+7_openj9-0.46.1"
   },
   {
     "architecture": "s390x",
@@ -563,29 +586,6 @@
     "sha512": "6074018a7342b9e0394eec4754530b386339f7881f3ce91cd5c20441206c5f6a7b0977037cd1ec1f0ff1ab6310e2479cc7385a81fa1fcb0b7cd0a4524661eb58",
     "size": 226572160,
     "url": "https://github.com/ibmruntimes/semeru21-binaries/releases/download/jdk-21.0.4+7_openj9-0.46.1/ibm-semeru-open-jdk_s390x_linux_21.0.4_7_openj9-0.46.1.tar.gz",
-    "vendor": "ibm",
-    "version": "21.0.4+7_openj9-0.46.1"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "semeru",
-    "features": [
-      "certified"
-    ],
-    "file_type": "tar.gz",
-    "filename": "ibm-semeru-certified-jdk_s390x_linux_21.0.4.1.tar.gz",
-    "image_type": "jdk",
-    "java_version": "21.0.4+7",
-    "jvm_impl": "openj9",
-    "last_verified": "2026-09-06",
-    "md5": "ac0da39e7509a8c16cf8957cd566c9a1",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "5fb2d2c003e42a8199250d48b72722bf81703228",
-    "sha256": "1f41531f8fde91269835ee8566ec1f9ac1798ef0832f15778d1690881b5439bf",
-    "sha512": "0c6494d5d0a6bea11b17fe635a7647260cb5b380c26b5288fe738bdd672a5b4f6c5c568b0dfb6cce2df103ca0b5022fc942cc43bdfe42488ed76ed3ade35294b",
-    "size": 247445202,
-    "url": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.4+7_openj9-0.46.1/ibm-semeru-certified-jdk_s390x_linux_21.0.4.1.tar.gz",
     "vendor": "ibm",
     "version": "21.0.4+7_openj9-0.46.1"
   },

@@ -3,29 +3,6 @@
     "architecture": "ppc64le",
     "distro": "debian",
     "features": [
-      "headless"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre-headless_11.0.33.1+1-1_ppc64el.deb",
-    "image_type": "jre",
-    "java_version": "11.0.33.1+1-post-1-Debian",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-22",
-    "md5": "a5cef75d62aee2d5aea0aa235532602c",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "0871cda71a900d27d2b80be30dd9f8c9d27545d3",
-    "sha256": "65c71ed06c7254ede0407904707c6f1b9618b7ecacd4b6cd1fdb0a1aec13618d",
-    "sha512": "312f7b56a61a9f6be48c233a1eb6c2eaf6aadb027f4018252e9d6748b68c64c9876b6574aedee6ec943e42402e4c537340aef02ec2e5e0be626decc3255bd258",
-    "size": 35268488,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.33.1+1-1_ppc64el.deb",
-    "vendor": "debian",
-    "version": "11.0.33.1+1-1"
-  },
-  {
-    "architecture": "ppc64le",
-    "distro": "debian",
-    "features": [
       "zero"
     ],
     "file_type": "deb",
@@ -42,6 +19,29 @@
     "sha512": "ddbe2a0d6a1909f28fc9e1f2b43273ed999e134fd294156c7661350a1e4dac080a5a0f3ed9bf1773c292f4c70692a3767afa367065127c7784bc81cc3f33065a",
     "size": 2525160,
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.33.1+1-1_ppc64el.deb",
+    "vendor": "debian",
+    "version": "11.0.33.1+1-1"
+  },
+  {
+    "architecture": "ppc64le",
+    "distro": "debian",
+    "features": [
+      "headless"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre-headless_11.0.33.1+1-1_ppc64el.deb",
+    "image_type": "jre",
+    "java_version": "11.0.33.1+1-post-1-Debian",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-22",
+    "md5": "a5cef75d62aee2d5aea0aa235532602c",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "0871cda71a900d27d2b80be30dd9f8c9d27545d3",
+    "sha256": "65c71ed06c7254ede0407904707c6f1b9618b7ecacd4b6cd1fdb0a1aec13618d",
+    "sha512": "312f7b56a61a9f6be48c233a1eb6c2eaf6aadb027f4018252e9d6748b68c64c9876b6574aedee6ec943e42402e4c537340aef02ec2e5e0be626decc3255bd258",
+    "size": 35268488,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.33.1+1-1_ppc64el.deb",
     "vendor": "debian",
     "version": "11.0.33.1+1-1"
   },
@@ -93,6 +93,28 @@
   {
     "architecture": "ppc64le",
     "distro": "debian",
+    "features": [ ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre_11.0.33~8ea-1_ppc64el.deb",
+    "image_type": "jre",
+    "java_version": "11.0.33",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-10-09",
+    "md5": "76e8a795813f6bec909314c04c317db0",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "efddc6d796b8151a555fec5d9fb1aa4085ba4137",
+    "sha256": "ae44be55ad9b74ee6b3598927eec1873a455665bd5089ca93468de4b2f2b21cc",
+    "sha512": "8311de3a05adc845e74e1e35bff5a8f54acc5f16f50be0b4ead5b7e5a4b1ad78079579022db387e70890443e6f9ae35eaf308cb60094911b17a1b61f4c49d0e7",
+    "size": 214572,
+    "unlisted_since": "2026-11-04",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.33~8ea-1_ppc64el.deb",
+    "vendor": "debian",
+    "version": "11.0.33~8ea-1"
+  },
+  {
+    "architecture": "ppc64le",
+    "distro": "debian",
     "features": [
       "headless"
     ],
@@ -111,28 +133,6 @@
     "size": 35247128,
     "unlisted_since": "2026-11-04",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.33~8ea-1_ppc64el.deb",
-    "vendor": "debian",
-    "version": "11.0.33~8ea-1"
-  },
-  {
-    "architecture": "ppc64le",
-    "distro": "debian",
-    "features": [ ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre_11.0.33~8ea-1_ppc64el.deb",
-    "image_type": "jre",
-    "java_version": "11.0.33",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-10-09",
-    "md5": "76e8a795813f6bec909314c04c317db0",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "efddc6d796b8151a555fec5d9fb1aa4085ba4137",
-    "sha256": "ae44be55ad9b74ee6b3598927eec1873a455665bd5089ca93468de4b2f2b21cc",
-    "sha512": "8311de3a05adc845e74e1e35bff5a8f54acc5f16f50be0b4ead5b7e5a4b1ad78079579022db387e70890443e6f9ae35eaf308cb60094911b17a1b61f4c49d0e7",
-    "size": 214572,
-    "unlisted_since": "2026-11-04",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.33~8ea-1_ppc64el.deb",
     "vendor": "debian",
     "version": "11.0.33~8ea-1"
   },
@@ -232,30 +232,6 @@
     "architecture": "ppc64le",
     "distro": "debian",
     "features": [
-      "zero"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre-zero_11.0.33+9-1_ppc64el.deb",
-    "image_type": "jre",
-    "java_version": "11.0.33+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-03",
-    "md5": "78d4b227f294fdf01df58d1a26996000",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "f36e37c10c690309f4517d197339081f06341974",
-    "sha256": "07d4db7299ce57f1342580807bff1aa5d5cb9e2d9f3671fc2ed090bd7d0b9404",
-    "sha512": "fcd90b8b7e246dea03bfc7dbd914f9dd632418a161fd3cf91db2f33bcdf73c399bedb06a5e48d74ceeb6ea16578310c257a18d58b72b28976b26b6e636cd1db0",
-    "size": 2525260,
-    "unlisted_since": "2026-11-23",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.33+9-1_ppc64el.deb",
-    "vendor": "debian",
-    "version": "11.0.33+9-1"
-  },
-  {
-    "architecture": "ppc64le",
-    "distro": "debian",
-    "features": [
       "headless"
     ],
     "file_type": "deb",
@@ -273,6 +249,30 @@
     "size": 35263348,
     "unlisted_since": "2026-11-23",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.33+9-1_ppc64el.deb",
+    "vendor": "debian",
+    "version": "11.0.33+9-1"
+  },
+  {
+    "architecture": "ppc64le",
+    "distro": "debian",
+    "features": [
+      "zero"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre-zero_11.0.33+9-1_ppc64el.deb",
+    "image_type": "jre",
+    "java_version": "11.0.33+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-03",
+    "md5": "78d4b227f294fdf01df58d1a26996000",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "f36e37c10c690309f4517d197339081f06341974",
+    "sha256": "07d4db7299ce57f1342580807bff1aa5d5cb9e2d9f3671fc2ed090bd7d0b9404",
+    "sha512": "fcd90b8b7e246dea03bfc7dbd914f9dd632418a161fd3cf91db2f33bcdf73c399bedb06a5e48d74ceeb6ea16578310c257a18d58b72b28976b26b6e636cd1db0",
+    "size": 2525260,
+    "unlisted_since": "2026-11-23",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.33+9-1_ppc64el.deb",
     "vendor": "debian",
     "version": "11.0.33+9-1"
   },
@@ -349,6 +349,28 @@
   {
     "architecture": "ppc64le",
     "distro": "debian",
+    "features": [ ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre_11.0.32.1+1-1_ppc64el.deb",
+    "image_type": "jre",
+    "java_version": "11.0.32.1+1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-05",
+    "md5": "8affb2822c3aa4159ee64e45bb0f7820",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "a20483dbd985c2806ceb5e867a3d6422127a207a",
+    "sha256": "eb07704987c86fa1c394890490046e685e3f5b0dd0eb6eb5f814ad678d862ffc",
+    "sha512": "74207e645767e87bc2ccebdcba11377f1a83abc6e709d02889b76d3f845e59ea0410434b4122ad7cfa02f88771791e7664478c99fef2ae4df9c798530f2187fb",
+    "size": 214592,
+    "unlisted_since": "2026-09-14",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.32.1+1-1_ppc64el.deb",
+    "vendor": "debian",
+    "version": "11.0.32.1+1-1"
+  },
+  {
+    "architecture": "ppc64le",
+    "distro": "debian",
     "features": [
       "headless"
     ],
@@ -391,28 +413,6 @@
     "size": 2523908,
     "unlisted_since": "2026-09-14",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.32.1+1-1_ppc64el.deb",
-    "vendor": "debian",
-    "version": "11.0.32.1+1-1"
-  },
-  {
-    "architecture": "ppc64le",
-    "distro": "debian",
-    "features": [ ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre_11.0.32.1+1-1_ppc64el.deb",
-    "image_type": "jre",
-    "java_version": "11.0.32.1+1",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "8affb2822c3aa4159ee64e45bb0f7820",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "a20483dbd985c2806ceb5e867a3d6422127a207a",
-    "sha256": "eb07704987c86fa1c394890490046e685e3f5b0dd0eb6eb5f814ad678d862ffc",
-    "sha512": "74207e645767e87bc2ccebdcba11377f1a83abc6e709d02889b76d3f845e59ea0410434b4122ad7cfa02f88771791e7664478c99fef2ae4df9c798530f2187fb",
-    "size": 214592,
-    "unlisted_since": "2026-09-14",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.32.1+1-1_ppc64el.deb",
     "vendor": "debian",
     "version": "11.0.32.1+1-1"
   }

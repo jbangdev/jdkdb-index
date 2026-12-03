@@ -5,29 +5,6 @@
     "features": [
       "crac"
     ],
-    "file_type": "zip",
-    "filename": "zulu25.38.203-ca-crac-jdk25.0.5.1.1-macosx_aarch64.zip",
-    "image_type": "jdk",
-    "java_version": "25.0.5.1.1+1-LTS",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-28",
-    "md5": "b09c748646469f06d0915743c61a9e45",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "f5bc32e7e228e274b297c120f6bb8d966e0bfcf4",
-    "sha256": "4768daad78c6ca82b900e7698a25cd796ed0080d8a0d8d4325c48b18e1abf557",
-    "sha512": "82a224612eff01315eda1c8a5153987e375fa62e01036d01698e3d360355ff90a4a405504898ed39a9b3824fca8e1d64a936147ef3a3209db12a1e12c43af105",
-    "size": 228313942,
-    "url": "https://static.azul.com/zulu/bin/zulu25.38.203-ca-crac-jdk25.0.5.1.1-macosx_aarch64.zip",
-    "vendor": "azul",
-    "version": "25.38.203"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "zulu",
-    "features": [
-      "crac"
-    ],
     "file_type": "tar.gz",
     "filename": "zulu25.38.203-ca-crac-jdk25.0.5.1.1-macosx_aarch64.tar.gz",
     "image_type": "jdk",
@@ -49,24 +26,24 @@
     "architecture": "aarch64",
     "distro": "zulu",
     "features": [
-      "javafx"
+      "crac"
     ],
-    "file_type": "dmg",
-    "filename": "zulu25.38.201-ca-fx-jdk25.0.5.1-macosx_aarch64.dmg",
+    "file_type": "zip",
+    "filename": "zulu25.38.203-ca-crac-jdk25.0.5.1.1-macosx_aarch64.zip",
     "image_type": "jdk",
-    "java_version": "25.0.5.1",
+    "java_version": "25.0.5.1.1+1-LTS",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-11-20",
-    "md5": "15b8fb5171aa141d0d3d8c105608daad",
+    "last_verified": "2026-11-28",
+    "md5": "b09c748646469f06d0915743c61a9e45",
     "os": "macosx",
     "release_type": "ga",
-    "sha1": "460ab96f54ad878148c78f58277c4a7c85c7e78b",
-    "sha256": "9ac3ef6b548e5e6d2b5d5a36c2965945a941fe8a44b186043648c1466ade6e03",
-    "sha512": "2b1e91511fe67815cb2b2e79ee987ebdd86dfce557034d4e20eb07a72b45072b06ebf3dd69886f38d72dfd857c7e0e84a967a4cf2346f7660786eef5a8335eef",
-    "size": 331256686,
-    "url": "https://static.azul.com/zulu/bin/zulu25.38.201-ca-fx-jdk25.0.5.1-macosx_aarch64.dmg",
+    "sha1": "f5bc32e7e228e274b297c120f6bb8d966e0bfcf4",
+    "sha256": "4768daad78c6ca82b900e7698a25cd796ed0080d8a0d8d4325c48b18e1abf557",
+    "sha512": "82a224612eff01315eda1c8a5153987e375fa62e01036d01698e3d360355ff90a4a405504898ed39a9b3824fca8e1d64a936147ef3a3209db12a1e12c43af105",
+    "size": 228313942,
+    "url": "https://static.azul.com/zulu/bin/zulu25.38.203-ca-crac-jdk25.0.5.1.1-macosx_aarch64.zip",
     "vendor": "azul",
-    "version": "25.38.201"
+    "version": "25.38.203"
   },
   {
     "architecture": "aarch64",
@@ -86,6 +63,29 @@
     "sha512": "1317a41f98a5a5ffda23f6843e17c001cd600dc29615ae7be736226ca982754f7f7d3f89c9630e27c6729a1d7b6bda390a14d41f9dbf61102286c73cf2877c30",
     "size": 226209014,
     "url": "https://static.azul.com/zulu/bin/zulu25.38.201-ca-jdk25.0.5.1-macosx_aarch64.dmg",
+    "vendor": "azul",
+    "version": "25.38.201"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "zulu",
+    "features": [
+      "javafx"
+    ],
+    "file_type": "dmg",
+    "filename": "zulu25.38.201-ca-fx-jdk25.0.5.1-macosx_aarch64.dmg",
+    "image_type": "jdk",
+    "java_version": "25.0.5.1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-20",
+    "md5": "15b8fb5171aa141d0d3d8c105608daad",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "460ab96f54ad878148c78f58277c4a7c85c7e78b",
+    "sha256": "9ac3ef6b548e5e6d2b5d5a36c2965945a941fe8a44b186043648c1466ade6e03",
+    "sha512": "2b1e91511fe67815cb2b2e79ee987ebdd86dfce557034d4e20eb07a72b45072b06ebf3dd69886f38d72dfd857c7e0e84a967a4cf2346f7660786eef5a8335eef",
+    "size": 331256686,
+    "url": "https://static.azul.com/zulu/bin/zulu25.38.201-ca-fx-jdk25.0.5.1-macosx_aarch64.dmg",
     "vendor": "azul",
     "version": "25.38.201"
   }

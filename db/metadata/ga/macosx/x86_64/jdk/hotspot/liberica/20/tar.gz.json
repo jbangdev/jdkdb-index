@@ -2,27 +2,6 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [ ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk20.0.2+10-macos-amd64.tar.gz",
-    "image_type": "jdk",
-    "java_version": "20.0.2+10",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-01",
-    "md5": "32efa08d6cc5c02827cf5f9c96116f9f",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "d1428c874556dbbd36c08eeb4d3af94561cf6214",
-    "sha256": "76826a360d1412940544bf941299edcff5be63e364a5c8a1d11f29691a97d029",
-    "sha512": "4b3d056797143e0038a54669e4df91fcb555ca094ef3aecca829f6618d9c747091cd60d61a0de56081f174a595b95e516d6db9d3868672d82108cfdea5e03c67",
-    "size": 214362425,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/20.0.2+10/bellsoft-jdk20.0.2+10-macos-amd64.tar.gz",
-    "vendor": "bellsoft",
-    "version": "20.0.2+10"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
     "features": [
       "libericafx",
       "minimal-vm",
@@ -71,27 +50,23 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [
-      "libericafx",
-      "minimal-vm",
-      "javafx"
-    ],
+    "features": [ ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk20.0.1+10-macos-amd64-full.tar.gz",
+    "filename": "bellsoft-jdk20.0.2+10-macos-amd64.tar.gz",
     "image_type": "jdk",
-    "java_version": "20.0.1+10",
+    "java_version": "20.0.2+10",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-03",
-    "md5": "a87addfb984f5fdb39e5b5520d057c66",
+    "last_verified": "2026-09-01",
+    "md5": "32efa08d6cc5c02827cf5f9c96116f9f",
     "os": "macosx",
     "release_type": "ga",
-    "sha1": "755d439682459ca6631a49d7f8eb2e1162d95bc0",
-    "sha256": "f81b6c75715e0367269e221e0ca9e3b0424f9d0a8f495dbfc4ede3223c1d881c",
-    "sha512": "e0875852ad38388b0d72021f0a529fdc1d4b76a4f5ca5ef4b77b727454401d07dd028bdcadc378e807da2277c7e6d2ba98c48e531011464db67ebb5f2256ca87",
-    "size": 308463053,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/20.0.1+10/bellsoft-jdk20.0.1+10-macos-amd64-full.tar.gz",
+    "sha1": "d1428c874556dbbd36c08eeb4d3af94561cf6214",
+    "sha256": "76826a360d1412940544bf941299edcff5be63e364a5c8a1d11f29691a97d029",
+    "sha512": "4b3d056797143e0038a54669e4df91fcb555ca094ef3aecca829f6618d9c747091cd60d61a0de56081f174a595b95e516d6db9d3868672d82108cfdea5e03c67",
+    "size": 214362425,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/20.0.2+10/bellsoft-jdk20.0.2+10-macos-amd64.tar.gz",
     "vendor": "bellsoft",
-    "version": "20.0.1+10"
+    "version": "20.0.2+10"
   },
   {
     "architecture": "x86_64",
@@ -118,6 +93,31 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "libericafx",
+      "minimal-vm",
+      "javafx"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk20.0.1+10-macos-amd64-full.tar.gz",
+    "image_type": "jdk",
+    "java_version": "20.0.1+10",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-03",
+    "md5": "a87addfb984f5fdb39e5b5520d057c66",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "755d439682459ca6631a49d7f8eb2e1162d95bc0",
+    "sha256": "f81b6c75715e0367269e221e0ca9e3b0424f9d0a8f495dbfc4ede3223c1d881c",
+    "sha512": "e0875852ad38388b0d72021f0a529fdc1d4b76a4f5ca5ef4b77b727454401d07dd028bdcadc378e807da2277c7e6d2ba98c48e531011464db67ebb5f2256ca87",
+    "size": 308463053,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/20.0.1+10/bellsoft-jdk20.0.1+10-macos-amd64-full.tar.gz",
+    "vendor": "bellsoft",
+    "version": "20.0.1+10"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite"
     ],
     "file_type": "tar.gz",
@@ -136,6 +136,29 @@
     "url": "https://github.com/bell-sw/Liberica/releases/download/20.0.1+10/bellsoft-jdk20.0.1+10-macos-amd64-lite.tar.gz",
     "vendor": "bellsoft",
     "version": "20.0.1+10"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk20+37-macos-amd64-lite.tar.gz",
+    "image_type": "jdk",
+    "java_version": "20+37",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-06",
+    "md5": "bccc564f9a916934d971d1dda6e869f3",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "d91af06d139a402988c3360c7a42ae60e086a01f",
+    "sha256": "830300d2411ea2caab1766e543c3c511e295b68c2c9fc8d890b477e5ce1c0fb4",
+    "sha512": "c73392f19430bcc4c3e3cdb4c79510237139bdef566d8abb6fb4da48c55610e1ff7bb2df5350a4c48c6bd4a5b2482604d3dc87263fbbfb5fb3dbd772564d9527",
+    "size": 74802341,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/20+37/bellsoft-jdk20+37-macos-amd64-lite.tar.gz",
+    "vendor": "bellsoft",
+    "version": "20+37"
   },
   {
     "architecture": "x86_64",
@@ -180,29 +203,6 @@
     "sha512": "c8979cf4c3a2b563385a6ad2c776070404da802faa603892f64a61d3e89f06469d8ec553d8aa366c4d7b4c5d8edde0c222bbfbc3be79d0d190f9f1f9a5d43ca1",
     "size": 214006688,
     "url": "https://github.com/bell-sw/Liberica/releases/download/20+37/bellsoft-jdk20+37-macos-amd64.tar.gz",
-    "vendor": "bellsoft",
-    "version": "20+37"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk20+37-macos-amd64-lite.tar.gz",
-    "image_type": "jdk",
-    "java_version": "20+37",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-06",
-    "md5": "bccc564f9a916934d971d1dda6e869f3",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "d91af06d139a402988c3360c7a42ae60e086a01f",
-    "sha256": "830300d2411ea2caab1766e543c3c511e295b68c2c9fc8d890b477e5ce1c0fb4",
-    "sha512": "c73392f19430bcc4c3e3cdb4c79510237139bdef566d8abb6fb4da48c55610e1ff7bb2df5350a4c48c6bd4a5b2482604d3dc87263fbbfb5fb3dbd772564d9527",
-    "size": 74802341,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/20+37/bellsoft-jdk20+37-macos-amd64-lite.tar.gz",
     "vendor": "bellsoft",
     "version": "20+37"
   }

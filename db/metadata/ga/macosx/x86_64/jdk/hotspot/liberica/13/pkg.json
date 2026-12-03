@@ -3,6 +3,29 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "lite"
+    ],
+    "file_type": "pkg",
+    "filename": "bellsoft-jdk13.0.2+9-macos-amd64-lite.pkg",
+    "image_type": "jdk",
+    "java_version": "13.0.2+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-17",
+    "md5": "0d1026d83ae13704accf155794c12299",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "e7013b93b83ed8a9a70331d0e6ec103554a2b7ef",
+    "sha256": "39b9884cf0ace86e67bcbe936edd51cd077e5423a50859a489aec9ae739896cd",
+    "sha512": "e1230ccff733d288b0c17da55816e7d60faf4b4b54ac433831bb879f452a691b7c557b642394ca3cd52f614275b2e36c124674268908cc35fb62196960fa745c",
+    "size": 75017573,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.2+9/bellsoft-jdk13.0.2+9-macos-amd64-lite.pkg",
+    "vendor": "bellsoft",
+    "version": "13.0.2+9"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "libericafx",
       "minimal-vm",
       "javafx"
@@ -21,29 +44,6 @@
     "sha512": "43a4920710ec74791d4edeb8225e125e0fb21b579395288d0ebaa0ea42cd35ca24f5ec02e533dcbd29b8db7a03e42dcfd95f2bb73dad9fb475f2c9fd695460ce",
     "size": 279385462,
     "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.2+9/bellsoft-jdk13.0.2+9-macos-amd64-full.pkg",
-    "vendor": "bellsoft",
-    "version": "13.0.2+9"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "pkg",
-    "filename": "bellsoft-jdk13.0.2+9-macos-amd64-lite.pkg",
-    "image_type": "jdk",
-    "java_version": "13.0.2+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-17",
-    "md5": "0d1026d83ae13704accf155794c12299",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "e7013b93b83ed8a9a70331d0e6ec103554a2b7ef",
-    "sha256": "39b9884cf0ace86e67bcbe936edd51cd077e5423a50859a489aec9ae739896cd",
-    "sha512": "e1230ccff733d288b0c17da55816e7d60faf4b4b54ac433831bb879f452a691b7c557b642394ca3cd52f614275b2e36c124674268908cc35fb62196960fa745c",
-    "size": 75017573,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.2+9/bellsoft-jdk13.0.2+9-macos-amd64-lite.pkg",
     "vendor": "bellsoft",
     "version": "13.0.2+9"
   },
@@ -115,29 +115,6 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "pkg",
-    "filename": "bellsoft-jdk13.0.1-macos-amd64-lite.pkg",
-    "image_type": "jdk",
-    "java_version": "13.0.1",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-17",
-    "md5": "059a31f363d89f5fe3ed24d4e03250f6",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "782990fa7e4cdd861950b6df0ad4257cfd88b567",
-    "sha256": "df70048efccab30178bded0a782323317064dd6c0bdccc78d91d3c5e209821be",
-    "sha512": "102ee10d35d66d0df53d300455b35450a0a32e7968064251a77d02541dcf374f762d2fb5b97d08ab2d7b5d6ec82bd14be09836594b825b055627e0f55ace84da",
-    "size": 75479762,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.1/bellsoft-jdk13.0.1-macos-amd64-lite.pkg",
-    "vendor": "bellsoft",
-    "version": "13.0.1"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
     "features": [ ],
     "file_type": "pkg",
     "filename": "bellsoft-jdk13.0.1-macos-amd64.pkg",
@@ -163,21 +140,21 @@
       "lite"
     ],
     "file_type": "pkg",
-    "filename": "bellsoft-jdk13-macos-amd64-lite.pkg",
+    "filename": "bellsoft-jdk13.0.1-macos-amd64-lite.pkg",
     "image_type": "jdk",
-    "java_version": "13",
+    "java_version": "13.0.1",
     "jvm_impl": "hotspot",
     "last_verified": "2026-09-17",
-    "md5": "6b0f1fc9117893a43c5c4c56d70479b3",
+    "md5": "059a31f363d89f5fe3ed24d4e03250f6",
     "os": "macosx",
     "release_type": "ga",
-    "sha1": "65cb69b4d5d97ac4ba3c9507e73b852454d7ca8e",
-    "sha256": "76f0505f4097df0faaba5fad497c865e217bdb3c88061dcb4fdadb9959938f86",
-    "sha512": "03f3487ef5dcebfd5be6b17d5a2ef75aa20d455669ab18a3e5af11ac08e74769775d4518ec44f4591a178a1c9fa8b665d93cedda46bdab6da048b8b65039fb8c",
-    "size": 75337497,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-macos-amd64-lite.pkg",
+    "sha1": "782990fa7e4cdd861950b6df0ad4257cfd88b567",
+    "sha256": "df70048efccab30178bded0a782323317064dd6c0bdccc78d91d3c5e209821be",
+    "sha512": "102ee10d35d66d0df53d300455b35450a0a32e7968064251a77d02541dcf374f762d2fb5b97d08ab2d7b5d6ec82bd14be09836594b825b055627e0f55ace84da",
+    "size": 75479762,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.1/bellsoft-jdk13.0.1-macos-amd64-lite.pkg",
     "vendor": "bellsoft",
-    "version": "13"
+    "version": "13.0.1"
   },
   {
     "architecture": "x86_64",
@@ -197,6 +174,29 @@
     "sha512": "ab97e66761deeb52708bb1f4340927008fdc18e7b6129b360c10ee4f66f8df38a90025d2b5cbf1c18c025138818d728ec07415f788b487c1fdf09ac024db18c0",
     "size": 282745460,
     "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-macos-amd64.pkg",
+    "vendor": "bellsoft",
+    "version": "13"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "pkg",
+    "filename": "bellsoft-jdk13-macos-amd64-lite.pkg",
+    "image_type": "jdk",
+    "java_version": "13",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-17",
+    "md5": "6b0f1fc9117893a43c5c4c56d70479b3",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "65cb69b4d5d97ac4ba3c9507e73b852454d7ca8e",
+    "sha256": "76f0505f4097df0faaba5fad497c865e217bdb3c88061dcb4fdadb9959938f86",
+    "sha512": "03f3487ef5dcebfd5be6b17d5a2ef75aa20d455669ab18a3e5af11ac08e74769775d4518ec44f4591a178a1c9fa8b665d93cedda46bdab6da048b8b65039fb8c",
+    "size": 75337497,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-macos-amd64-lite.pkg",
     "vendor": "bellsoft",
     "version": "13"
   }

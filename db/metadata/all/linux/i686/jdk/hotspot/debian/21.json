@@ -46,6 +46,27 @@
   {
     "architecture": "i686",
     "distro": "debian",
+    "features": [ ],
+    "file_type": "deb",
+    "filename": "openjdk-21-jdk_21.0.13.0.3+1-1_i386.deb",
+    "image_type": "jdk",
+    "java_version": "21.0.13.0.3+1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-10-31",
+    "md5": "78544e0d1385e1a41c2134a93d9bd9ed",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "851028f3bf7e64b46f8e3f283ed596f3da7d5e66",
+    "sha256": "1050d12be16f64fee0774b43ab7a49b28fc5d464ac0014cce46cc06a8901cd10",
+    "sha512": "07407d69f45bec7c5bd66e629e457532f5bc1de533f2d368be60a81a9d52f7143599b8a142444e86eba7b2a2f202d7a0bd3ff34670195d2bb755278d4df5fb79",
+    "size": 3556224,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk_21.0.13.0.3+1-1_i386.deb",
+    "vendor": "debian",
+    "version": "21.0.13.0.3+1-1"
+  },
+  {
+    "architecture": "i686",
+    "distro": "debian",
     "features": [
       "headless"
     ],
@@ -69,23 +90,26 @@
   {
     "architecture": "i686",
     "distro": "debian",
-    "features": [ ],
+    "features": [
+      "headless"
+    ],
     "file_type": "deb",
-    "filename": "openjdk-21-jdk_21.0.13.0.3+1-1_i386.deb",
+    "filename": "openjdk-21-jdk-headless_21.0.13~8ea-1_i386.deb",
     "image_type": "jdk",
-    "java_version": "21.0.13.0.3+1",
+    "java_version": "21.0.13",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-10-31",
-    "md5": "78544e0d1385e1a41c2134a93d9bd9ed",
+    "last_verified": "2026-10-09",
+    "md5": "96e0729513bb6f1380db4e1d8a411c64",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "851028f3bf7e64b46f8e3f283ed596f3da7d5e66",
-    "sha256": "1050d12be16f64fee0774b43ab7a49b28fc5d464ac0014cce46cc06a8901cd10",
-    "sha512": "07407d69f45bec7c5bd66e629e457532f5bc1de533f2d368be60a81a9d52f7143599b8a142444e86eba7b2a2f202d7a0bd3ff34670195d2bb755278d4df5fb79",
-    "size": 3556224,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk_21.0.13.0.3+1-1_i386.deb",
+    "sha1": "2ecec3b32091ec1067c6b11e09c6d8202dd72784",
+    "sha256": "917fc513d514c8cb25f5133e6582e0f03ece21aedb98697f67a62da33762bf0e",
+    "sha512": "a41f41966fd087ba9156f9c32d38f12d6c7bfd30d4d4bb88fd658315000489e4ba811920224c672b0bfbc7eab3c85e09d57f13b845657f8fb1e3b689eae1c924",
+    "size": 86235428,
+    "unlisted_since": "2026-10-29",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk-headless_21.0.13~8ea-1_i386.deb",
     "vendor": "debian",
-    "version": "21.0.13.0.3+1-1"
+    "version": "21.0.13~8ea-1"
   },
   {
     "architecture": "i686",
@@ -106,30 +130,6 @@
     "size": 3532796,
     "unlisted_since": "2026-10-29",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk_21.0.13~8ea-1_i386.deb",
-    "vendor": "debian",
-    "version": "21.0.13~8ea-1"
-  },
-  {
-    "architecture": "i686",
-    "distro": "debian",
-    "features": [
-      "headless"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-21-jdk-headless_21.0.13~8ea-1_i386.deb",
-    "image_type": "jdk",
-    "java_version": "21.0.13",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-10-09",
-    "md5": "96e0729513bb6f1380db4e1d8a411c64",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "2ecec3b32091ec1067c6b11e09c6d8202dd72784",
-    "sha256": "917fc513d514c8cb25f5133e6582e0f03ece21aedb98697f67a62da33762bf0e",
-    "sha512": "a41f41966fd087ba9156f9c32d38f12d6c7bfd30d4d4bb88fd658315000489e4ba811920224c672b0bfbc7eab3c85e09d57f13b845657f8fb1e3b689eae1c924",
-    "size": 86235428,
-    "unlisted_since": "2026-10-29",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk-headless_21.0.13~8ea-1_i386.deb",
     "vendor": "debian",
     "version": "21.0.13~8ea-1"
   },
@@ -318,28 +318,6 @@
   {
     "architecture": "i686",
     "distro": "debian",
-    "features": [ ],
-    "file_type": "deb",
-    "filename": "openjdk-21-jdk_21.0.12.1+1-1_i386.deb",
-    "image_type": "jdk",
-    "java_version": "21.0.12.1+1",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-04",
-    "md5": "1ea1b64d6e525e6dd99dcf57c94bfe44",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "2ae0db9687090cd9cf81b544ecf7a5257ff0cba9",
-    "sha256": "0d5644e8c7b7b625eef5767fae44686b33db7e20d86d2135a4b85d347f023b26",
-    "sha512": "5a2e464480c99f2d6a28562efd0d4950214948d9d205fff2a7ea2f16e7ac283d81e541a62aca316e8893c35a32d8b5e0752d893252c5d00bd42888d1c89d8638",
-    "size": 3596580,
-    "unlisted_since": "2026-10-22",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk_21.0.12.1+1-1_i386.deb",
-    "vendor": "debian",
-    "version": "21.0.12.1+1-1"
-  },
-  {
-    "architecture": "i686",
-    "distro": "debian",
     "features": [
       "headless"
     ],
@@ -364,26 +342,24 @@
   {
     "architecture": "i686",
     "distro": "debian",
-    "features": [
-      "headless"
-    ],
+    "features": [ ],
     "file_type": "deb",
-    "filename": "openjdk-21-jdk-headless_21.0.11+10-1~deb13u2_i386.deb",
+    "filename": "openjdk-21-jdk_21.0.12.1+1-1_i386.deb",
     "image_type": "jdk",
-    "java_version": "21.0.11+10",
+    "java_version": "21.0.12.1+1",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-02",
-    "md5": "736f1dc1d2c14d265e2114c8dc1097f3",
+    "last_verified": "2026-09-04",
+    "md5": "1ea1b64d6e525e6dd99dcf57c94bfe44",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "60e3c137192ea54a1dc6e66ac7a0a7cd2ff2aed9",
-    "sha256": "ad483f047faab08a5899c770e3f045b91ac192eeed98bf1bfe1423c4db989b1c",
-    "sha512": "613196fc2a520afd0a3bc740526258b7d5ce8e1cc0bd0c1297b7b189889f368c0511be60205f8aadaaa19c1fd9b5a89a8f055b1e9f350ef40975163533face6c",
-    "size": 85523064,
-    "unlisted_since": "2026-09-15",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk-headless_21.0.11+10-1~deb13u2_i386.deb",
+    "sha1": "2ae0db9687090cd9cf81b544ecf7a5257ff0cba9",
+    "sha256": "0d5644e8c7b7b625eef5767fae44686b33db7e20d86d2135a4b85d347f023b26",
+    "sha512": "5a2e464480c99f2d6a28562efd0d4950214948d9d205fff2a7ea2f16e7ac283d81e541a62aca316e8893c35a32d8b5e0752d893252c5d00bd42888d1c89d8638",
+    "size": 3596580,
+    "unlisted_since": "2026-10-22",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk_21.0.12.1+1-1_i386.deb",
     "vendor": "debian",
-    "version": "21.0.11+10-1~deb13u2"
+    "version": "21.0.12.1+1-1"
   },
   {
     "architecture": "i686",
@@ -404,6 +380,30 @@
     "size": 4808996,
     "unlisted_since": "2026-09-15",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk_21.0.11+10-1~deb13u2_i386.deb",
+    "vendor": "debian",
+    "version": "21.0.11+10-1~deb13u2"
+  },
+  {
+    "architecture": "i686",
+    "distro": "debian",
+    "features": [
+      "headless"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-21-jdk-headless_21.0.11+10-1~deb13u2_i386.deb",
+    "image_type": "jdk",
+    "java_version": "21.0.11+10",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-02",
+    "md5": "736f1dc1d2c14d265e2114c8dc1097f3",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "60e3c137192ea54a1dc6e66ac7a0a7cd2ff2aed9",
+    "sha256": "ad483f047faab08a5899c770e3f045b91ac192eeed98bf1bfe1423c4db989b1c",
+    "sha512": "613196fc2a520afd0a3bc740526258b7d5ce8e1cc0bd0c1297b7b189889f368c0511be60205f8aadaaa19c1fd9b5a89a8f055b1e9f350ef40975163533face6c",
+    "size": 85523064,
+    "unlisted_since": "2026-09-15",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk-headless_21.0.11+10-1~deb13u2_i386.deb",
     "vendor": "debian",
     "version": "21.0.11+10-1~deb13u2"
   }
