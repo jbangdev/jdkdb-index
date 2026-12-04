@@ -2,29 +2,6 @@
   {
     "architecture": "s390x",
     "distro": "debian",
-    "features": [
-      "zero"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-17-jre-zero_17.0.21.1+2-1_s390x.deb",
-    "image_type": "jre",
-    "java_version": "17.0.21.1+2",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-20",
-    "md5": "b953a75d56144c62f2774e6e689ab360",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "2d8fe0cc7cfb9380668ec3cf65ab78530e4399cd",
-    "sha256": "ea2ee646ab74a7fac1742b152c5f1a87281829c2e42de66ae2e0279a4a9bc54b",
-    "sha512": "e7cff2b785a62df67b4a4e4fe84446643bcac72f081f93a1453d3cf3afcba9c19ea4629bcd3ae92a3a3a76535d84cb4f6e7c92d61793900c0230896daa3299ca",
-    "size": 2250684,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.21.1+2-1_s390x.deb",
-    "vendor": "debian",
-    "version": "17.0.21.1+2-1"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "debian",
     "features": [ ],
     "file_type": "deb",
     "filename": "openjdk-17-jre_17.0.21.1+2-1_s390x.deb",
@@ -69,6 +46,53 @@
   {
     "architecture": "s390x",
     "distro": "debian",
+    "features": [
+      "zero"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-17-jre-zero_17.0.21.1+2-1_s390x.deb",
+    "image_type": "jre",
+    "java_version": "17.0.21.1+2",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-20",
+    "md5": "b953a75d56144c62f2774e6e689ab360",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "2d8fe0cc7cfb9380668ec3cf65ab78530e4399cd",
+    "sha256": "ea2ee646ab74a7fac1742b152c5f1a87281829c2e42de66ae2e0279a4a9bc54b",
+    "sha512": "e7cff2b785a62df67b4a4e4fe84446643bcac72f081f93a1453d3cf3afcba9c19ea4629bcd3ae92a3a3a76535d84cb4f6e7c92d61793900c0230896daa3299ca",
+    "size": 2250684,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.21.1+2-1_s390x.deb",
+    "vendor": "debian",
+    "version": "17.0.21.1+2-1"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "debian",
+    "features": [
+      "headless"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-17-jre-headless_17.0.21.0.3+1-1_s390x.deb",
+    "image_type": "jre",
+    "java_version": "17.0.21.0.3+1-1-Debian",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-10-30",
+    "md5": "6f585779f5dbb31abe13966880295f0a",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "ded8e94fe131fc136265cc89aa6fa41b7b3a608e",
+    "sha256": "90094484eff4ca67242dc0ae98f5cc0281d2042917937d670b65835a96968dab",
+    "sha512": "8caefbdc85ca2eab99ed8b3132c16adca4614db48352236e7e478b149fb501a398c35b477562fb79e64ab83c6876018ee64e78b35449fee7e9938a862b1d0d31",
+    "size": 41564640,
+    "unlisted_since": "2026-11-21",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-headless_17.0.21.0.3+1-1_s390x.deb",
+    "vendor": "debian",
+    "version": "17.0.21.0.3+1-1"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "debian",
     "features": [ ],
     "file_type": "deb",
     "filename": "openjdk-17-jre_17.0.21.0.3+1-1_s390x.deb",
@@ -109,30 +133,6 @@
     "size": 2250904,
     "unlisted_since": "2026-11-21",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.21.0.3+1-1_s390x.deb",
-    "vendor": "debian",
-    "version": "17.0.21.0.3+1-1"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "debian",
-    "features": [
-      "headless"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-17-jre-headless_17.0.21.0.3+1-1_s390x.deb",
-    "image_type": "jre",
-    "java_version": "17.0.21.0.3+1-1-Debian",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-10-30",
-    "md5": "6f585779f5dbb31abe13966880295f0a",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "ded8e94fe131fc136265cc89aa6fa41b7b3a608e",
-    "sha256": "90094484eff4ca67242dc0ae98f5cc0281d2042917937d670b65835a96968dab",
-    "sha512": "8caefbdc85ca2eab99ed8b3132c16adca4614db48352236e7e478b149fb501a398c35b477562fb79e64ab83c6876018ee64e78b35449fee7e9938a862b1d0d31",
-    "size": 41564640,
-    "unlisted_since": "2026-11-21",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-headless_17.0.21.0.3+1-1_s390x.deb",
     "vendor": "debian",
     "version": "17.0.21.0.3+1-1"
   },
@@ -210,30 +210,6 @@
     "architecture": "s390x",
     "distro": "debian",
     "features": [
-      "zero"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-17-jre-zero_17.0.21~6ea-1_s390x.deb",
-    "image_type": "jre",
-    "java_version": "17.0.21",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-17",
-    "md5": "b574140c1b71b18fddb5f19eed09174a",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "bcc31450f7414d5d71678f764d885c4ba5a2a105",
-    "sha256": "574ae95e9fd325e91e5a39804c2585782e09c59e96f4e4732829e6f1022a8764",
-    "sha512": "51906e34c54e716064a6c972641ad339e6c62a70e8d5c44b810d440c7330da39c5a9fa0fd0273bf9c8cb54f0bec6c3465e0a70240003030d222ccab6e9dac380",
-    "size": 2249948,
-    "unlisted_since": "2026-10-12",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.21~6ea-1_s390x.deb",
-    "vendor": "debian",
-    "version": "17.0.21~6ea-1"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "debian",
-    "features": [
       "headless"
     ],
     "file_type": "deb",
@@ -251,6 +227,30 @@
     "size": 41534236,
     "unlisted_since": "2026-10-12",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-headless_17.0.21~6ea-1_s390x.deb",
+    "vendor": "debian",
+    "version": "17.0.21~6ea-1"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "debian",
+    "features": [
+      "zero"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-17-jre-zero_17.0.21~6ea-1_s390x.deb",
+    "image_type": "jre",
+    "java_version": "17.0.21",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-17",
+    "md5": "b574140c1b71b18fddb5f19eed09174a",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "bcc31450f7414d5d71678f764d885c4ba5a2a105",
+    "sha256": "574ae95e9fd325e91e5a39804c2585782e09c59e96f4e4732829e6f1022a8764",
+    "sha512": "51906e34c54e716064a6c972641ad339e6c62a70e8d5c44b810d440c7330da39c5a9fa0fd0273bf9c8cb54f0bec6c3465e0a70240003030d222ccab6e9dac380",
+    "size": 2249948,
+    "unlisted_since": "2026-10-12",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.21~6ea-1_s390x.deb",
     "vendor": "debian",
     "version": "17.0.21~6ea-1"
   },
@@ -280,30 +280,6 @@
     "architecture": "s390x",
     "distro": "debian",
     "features": [
-      "zero"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-17-jre-zero_17.0.21+9-1_s390x.deb",
-    "image_type": "jre",
-    "java_version": "17.0.21+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-10-23",
-    "md5": "c1868e84af055b430cb92d7dbc768586",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "1981c286325d95b8af0d5bdc395197d42383e8b5",
-    "sha256": "75ccff0d3485fb033f71757c48abd519f2785a0812c72e6e9294d8482d110896",
-    "sha512": "2adc9d9ccb1be3334e186dcc4e2cade43758fa483b5ea9bfd83a116c16ee8145db4c1e96e80b3e6b5af952bdc502d2efbfb0a68af90133422889f392283d6cc5",
-    "size": 2250300,
-    "unlisted_since": "2026-10-31",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.21+9-1_s390x.deb",
-    "vendor": "debian",
-    "version": "17.0.21+9-1"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "debian",
-    "features": [
       "headless"
     ],
     "file_type": "deb",
@@ -321,6 +297,30 @@
     "size": 41550748,
     "unlisted_since": "2026-10-31",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-headless_17.0.21+9-1_s390x.deb",
+    "vendor": "debian",
+    "version": "17.0.21+9-1"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "debian",
+    "features": [
+      "zero"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-17-jre-zero_17.0.21+9-1_s390x.deb",
+    "image_type": "jre",
+    "java_version": "17.0.21+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-10-23",
+    "md5": "c1868e84af055b430cb92d7dbc768586",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "1981c286325d95b8af0d5bdc395197d42383e8b5",
+    "sha256": "75ccff0d3485fb033f71757c48abd519f2785a0812c72e6e9294d8482d110896",
+    "sha512": "2adc9d9ccb1be3334e186dcc4e2cade43758fa483b5ea9bfd83a116c16ee8145db4c1e96e80b3e6b5af952bdc502d2efbfb0a68af90133422889f392283d6cc5",
+    "size": 2250300,
+    "unlisted_since": "2026-10-31",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.21+9-1_s390x.deb",
     "vendor": "debian",
     "version": "17.0.21+9-1"
   },
@@ -420,29 +420,6 @@
     "architecture": "s390x",
     "distro": "debian",
     "features": [
-      "zero"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-17-jre-zero_17.0.19+10-1~deb12u2_s390x.deb",
-    "image_type": "jre",
-    "java_version": "17.0.19+10",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-04",
-    "md5": "4fcc8d84ebb0e15a27ef92f200100173",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "e1905652bab5d9e87bdff0fa90d7c1cf6ed90d81",
-    "sha256": "1892e3dfb6cb415d90c914fdb005506ee7095d998a4546968850f1f97bf8ad22",
-    "sha512": "6f2b58b40ea542236893ce49d50987d47bb3dfabf1d3384d0bec2083b1ce52d40d9ccb7c0c25f52b75cb804cf2bba3821b82ad126ff00d85a032b49861c93d3c",
-    "size": 1929596,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.19+10-1~deb12u2_s390x.deb",
-    "vendor": "debian",
-    "version": "17.0.19+10-1~deb12u2"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "debian",
-    "features": [
       "headless"
     ],
     "file_type": "deb",
@@ -459,6 +436,29 @@
     "sha512": "fcfc7fc78ed156e9fcf71be7a234735a8fbb792ce0615b65cb0adad709ecb30bc9622f4ee091291a75f4989b1a4bcd7b2b68410ba9edeffb3046490e99a5fa58",
     "size": 40591472,
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-headless_17.0.19+10-1~deb12u2_s390x.deb",
+    "vendor": "debian",
+    "version": "17.0.19+10-1~deb12u2"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "debian",
+    "features": [
+      "zero"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-17-jre-zero_17.0.19+10-1~deb12u2_s390x.deb",
+    "image_type": "jre",
+    "java_version": "17.0.19+10",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-04",
+    "md5": "4fcc8d84ebb0e15a27ef92f200100173",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "e1905652bab5d9e87bdff0fa90d7c1cf6ed90d81",
+    "sha256": "1892e3dfb6cb415d90c914fdb005506ee7095d998a4546968850f1f97bf8ad22",
+    "sha512": "6f2b58b40ea542236893ce49d50987d47bb3dfabf1d3384d0bec2083b1ce52d40d9ccb7c0c25f52b75cb804cf2bba3821b82ad126ff00d85a032b49861c93d3c",
+    "size": 1929596,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.19+10-1~deb12u2_s390x.deb",
     "vendor": "debian",
     "version": "17.0.19+10-1~deb12u2"
   },

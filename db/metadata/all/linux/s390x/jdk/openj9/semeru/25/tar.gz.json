@@ -130,6 +130,27 @@
   {
     "architecture": "s390x",
     "distro": "semeru",
+    "features": [ ],
+    "file_type": "tar.gz",
+    "filename": "ibm-semeru-open-jdk_s390x_linux_25.0.2_10_openj9-0.57.0.tar.gz",
+    "image_type": "jdk",
+    "java_version": "25.0.2+10",
+    "jvm_impl": "openj9",
+    "last_verified": "2026-09-10",
+    "md5": "dd5aa42bcbb3abd0c00afa65a31290fe",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "c6715f98fabf4cb2563f363e9e1ad5b90dabb886",
+    "sha256": "af9eb2aacf9c78df6143b6ed37c431c1d69696d90a47ae8c1f5398ed4b7c1a8f",
+    "sha512": "dbdc001cb6e7a62caf27931a7dde01e857d0a185795e3d4ea330b737da8003da8c0afa26e153bf1d7a41c2a6fccfbc1cb96ae2ec11b08b50371a9b50530b8d39",
+    "size": 243978038,
+    "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.2+10_openj9-0.57.0/ibm-semeru-open-jdk_s390x_linux_25.0.2_10_openj9-0.57.0.tar.gz",
+    "vendor": "ibm",
+    "version": "25.0.2+10_openj9-0.57.0"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "semeru",
     "features": [
       "certified"
     ],
@@ -153,23 +174,25 @@
   {
     "architecture": "s390x",
     "distro": "semeru",
-    "features": [ ],
+    "features": [
+      "certified"
+    ],
     "file_type": "tar.gz",
-    "filename": "ibm-semeru-open-jdk_s390x_linux_25.0.2_10_openj9-0.57.0.tar.gz",
+    "filename": "ibm-semeru-certified-jdk_s390x_linux_25.0.2.1.tar.gz",
     "image_type": "jdk",
-    "java_version": "25.0.2+10",
+    "java_version": "25.0.2+10.1",
     "jvm_impl": "openj9",
-    "last_verified": "2026-09-10",
-    "md5": "dd5aa42bcbb3abd0c00afa65a31290fe",
+    "last_verified": "2026-09-04",
+    "md5": "299dc4c82b739a0cad14c739776e9500",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "c6715f98fabf4cb2563f363e9e1ad5b90dabb886",
-    "sha256": "af9eb2aacf9c78df6143b6ed37c431c1d69696d90a47ae8c1f5398ed4b7c1a8f",
-    "sha512": "dbdc001cb6e7a62caf27931a7dde01e857d0a185795e3d4ea330b737da8003da8c0afa26e153bf1d7a41c2a6fccfbc1cb96ae2ec11b08b50371a9b50530b8d39",
-    "size": 243978038,
-    "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.2+10_openj9-0.57.0/ibm-semeru-open-jdk_s390x_linux_25.0.2_10_openj9-0.57.0.tar.gz",
+    "sha1": "ca96b1b0062315d297577ed60db54e1a3941e0ee",
+    "sha256": "5d1741661e86bfbe3a3139665de5cccf709ebce21a0df0cee8f4315fe6d4a299",
+    "sha512": "a52590ee117eadb5dad894dc5ab556e576e2dfb7c8cb8c20148c9e19dad71eaa2b9ccf0e0a229bed8716e007d1683875353ef159d174f9bec466857c5c2fffad",
+    "size": 265628978,
+    "url": "https://github.com/ibmruntimes/semeru25-certified-binaries/releases/download/jdk-25.0.2+10.1_openj9-0.57.0/ibm-semeru-certified-jdk_s390x_linux_25.0.2.1.tar.gz",
     "vendor": "ibm",
-    "version": "25.0.2+10_openj9-0.57.0"
+    "version": "25.0.2+10.1_openj9-0.57.0"
   },
   {
     "architecture": "s390x",
@@ -189,29 +212,6 @@
     "sha512": "410f4a902134af3febfab53e8094826c72a25480fa41fbdfe1821d346ddb36ffcc85413c45dd366642ee9bfa3b5b8b679f287f26651686757db5287ca05f6e35",
     "size": 243984702,
     "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.2%2B10.1_openj9-0.57.0/ibm-semeru-open-jdk_s390x_linux_25.0.2.1.tar.gz",
-    "vendor": "ibm",
-    "version": "25.0.2+10.1_openj9-0.57.0"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "semeru",
-    "features": [
-      "certified"
-    ],
-    "file_type": "tar.gz",
-    "filename": "ibm-semeru-certified-jdk_s390x_linux_25.0.2.1.tar.gz",
-    "image_type": "jdk",
-    "java_version": "25.0.2+10.1",
-    "jvm_impl": "openj9",
-    "last_verified": "2026-09-04",
-    "md5": "299dc4c82b739a0cad14c739776e9500",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "ca96b1b0062315d297577ed60db54e1a3941e0ee",
-    "sha256": "5d1741661e86bfbe3a3139665de5cccf709ebce21a0df0cee8f4315fe6d4a299",
-    "sha512": "a52590ee117eadb5dad894dc5ab556e576e2dfb7c8cb8c20148c9e19dad71eaa2b9ccf0e0a229bed8716e007d1683875353ef159d174f9bec466857c5c2fffad",
-    "size": 265628978,
-    "url": "https://github.com/ibmruntimes/semeru25-certified-binaries/releases/download/jdk-25.0.2+10.1_openj9-0.57.0/ibm-semeru-certified-jdk_s390x_linux_25.0.2.1.tar.gz",
     "vendor": "ibm",
     "version": "25.0.2+10.1_openj9-0.57.0"
   },

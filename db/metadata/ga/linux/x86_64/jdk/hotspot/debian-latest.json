@@ -90,29 +90,6 @@
   {
     "architecture": "x86_64",
     "distro": "debian",
-    "features": [
-      "headless"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-21-jdk-headless_21.0.13.1+2-1_amd64.deb",
-    "image_type": "jdk",
-    "java_version": "21.0.13.1+2",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-21",
-    "md5": "e82d2a9a724d9a8a5620e7c56d05ed33",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "96f86589a94b0385fba8085f9fd55d1cfc60fb40",
-    "sha256": "a80ca6c036cf2acaf610c2ca8e683d114eb4b6a4f81cc4ca1467efb13a782c36",
-    "sha512": "5cad5f275786f1ea3109eb581884d874b5dd1b6a5c4e074a83f7c7eeeeb8ab0baa793c667e2ba2ed0ab282bce16142a8392f5e7a7d40bc60d71241c1501422a6",
-    "size": 83635780,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk-headless_21.0.13.1+2-1_amd64.deb",
-    "vendor": "debian",
-    "version": "21.0.13.1+2-1"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "debian",
     "features": [ ],
     "file_type": "deb",
     "filename": "openjdk-21-jdk_21.0.13.1+2-1_amd64.deb",
@@ -134,23 +111,25 @@
   {
     "architecture": "x86_64",
     "distro": "debian",
-    "features": [ ],
+    "features": [
+      "headless"
+    ],
     "file_type": "deb",
-    "filename": "openjdk-17-jdk_17.0.21.1+2-1_amd64.deb",
+    "filename": "openjdk-21-jdk-headless_21.0.13.1+2-1_amd64.deb",
     "image_type": "jdk",
-    "java_version": "17.0.21.1+2",
+    "java_version": "21.0.13.1+2",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-11-19",
-    "md5": "6660789e23b0b1b9f170d792e02beea8",
+    "last_verified": "2026-11-21",
+    "md5": "e82d2a9a724d9a8a5620e7c56d05ed33",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "c33e10c8715cfdae1758b5759e8186e945291ad0",
-    "sha256": "0a2f0ec68868f59ef6b0dc7bb213158b0a1a108bafa881155827badbe5011fbd",
-    "sha512": "b0c5757fd9f95cee5dc85e9283d4d7af09674c530a9bbbef45612c1c7934f906aae9b60403b33bb302beaed00a507b8301a6f8652daf0c663a8b68b3e0392e5d",
-    "size": 2496556,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jdk_17.0.21.1+2-1_amd64.deb",
+    "sha1": "96f86589a94b0385fba8085f9fd55d1cfc60fb40",
+    "sha256": "a80ca6c036cf2acaf610c2ca8e683d114eb4b6a4f81cc4ca1467efb13a782c36",
+    "sha512": "5cad5f275786f1ea3109eb581884d874b5dd1b6a5c4e074a83f7c7eeeeb8ab0baa793c667e2ba2ed0ab282bce16142a8392f5e7a7d40bc60d71241c1501422a6",
+    "size": 83635780,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jdk-headless_21.0.13.1+2-1_amd64.deb",
     "vendor": "debian",
-    "version": "17.0.21.1+2-1"
+    "version": "21.0.13.1+2-1"
   },
   {
     "architecture": "x86_64",
@@ -178,25 +157,23 @@
   {
     "architecture": "x86_64",
     "distro": "debian",
-    "features": [
-      "headless"
-    ],
+    "features": [ ],
     "file_type": "deb",
-    "filename": "openjdk-11-jdk-headless_11.0.33.1+1-1_amd64.deb",
+    "filename": "openjdk-17-jdk_17.0.21.1+2-1_amd64.deb",
     "image_type": "jdk",
-    "java_version": "11.0.33.1+1",
+    "java_version": "17.0.21.1+2",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-11-21",
-    "md5": "b89e8b7888d2ed654c43c338f03ac117",
+    "last_verified": "2026-11-19",
+    "md5": "6660789e23b0b1b9f170d792e02beea8",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "59dc08879309517b50a1b266cbfb3753349d9971",
-    "sha256": "6adc9024e6e5b68303f6f08e54928889aceda629c7ca69be4a990aeef8d0dd33",
-    "sha512": "8dc6a23bab9913353fc5aef835b230dc3cbad155eeac4cee7bf71c3e9d09f3844f622aa151306e8482440fa17d1b90444f44a1fd6df5adff867fcaeda1c73e4a",
-    "size": 74376568,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jdk-headless_11.0.33.1+1-1_amd64.deb",
+    "sha1": "c33e10c8715cfdae1758b5759e8186e945291ad0",
+    "sha256": "0a2f0ec68868f59ef6b0dc7bb213158b0a1a108bafa881155827badbe5011fbd",
+    "sha512": "b0c5757fd9f95cee5dc85e9283d4d7af09674c530a9bbbef45612c1c7934f906aae9b60403b33bb302beaed00a507b8301a6f8652daf0c663a8b68b3e0392e5d",
+    "size": 2496556,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jdk_17.0.21.1+2-1_amd64.deb",
     "vendor": "debian",
-    "version": "11.0.33.1+1-1"
+    "version": "17.0.21.1+2-1"
   },
   {
     "architecture": "x86_64",
@@ -216,6 +193,29 @@
     "sha512": "44b7db4b4ecbde520e0757032c05ee6810ea1b22329147cdbb9f5e360b6f74bad1a7b01eaf8c33f017bed068221acf295f71a1860fd73e27f57e611dd76dfdfd",
     "size": 2981816,
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jdk_11.0.33.1+1-1_amd64.deb",
+    "vendor": "debian",
+    "version": "11.0.33.1+1-1"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "debian",
+    "features": [
+      "headless"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jdk-headless_11.0.33.1+1-1_amd64.deb",
+    "image_type": "jdk",
+    "java_version": "11.0.33.1+1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-21",
+    "md5": "b89e8b7888d2ed654c43c338f03ac117",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "59dc08879309517b50a1b266cbfb3753349d9971",
+    "sha256": "6adc9024e6e5b68303f6f08e54928889aceda629c7ca69be4a990aeef8d0dd33",
+    "sha512": "8dc6a23bab9913353fc5aef835b230dc3cbad155eeac4cee7bf71c3e9d09f3844f622aa151306e8482440fa17d1b90444f44a1fd6df5adff867fcaeda1c73e4a",
+    "size": 74376568,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jdk-headless_11.0.33.1+1-1_amd64.deb",
     "vendor": "debian",
     "version": "11.0.33.1+1-1"
   },
