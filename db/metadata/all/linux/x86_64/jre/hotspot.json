@@ -5061,6 +5061,7 @@
     "sha256": "e569dfa9ac2fa36ef0045496d03e70c8c2dc6b5fa2481554e3bd6b51bda21c5a",
     "sha512": "848462ff1edf6dc5a2e3b3fbb55cfa24010391128a7b914004d4efbda9d1afd9f88c62d89a9cbc5f778adfa57949d493d3190ba9778909683a0a5cdeb4422b36",
     "size": 9171860,
+    "unlisted_since": "2026-12-08",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-zero_21.0.13.0.3+1-1_amd64.deb",
     "vendor": "debian",
     "version": "21.0.13.0.3+1-1"
@@ -5084,6 +5085,7 @@
     "sha256": "0a0fbfecb8aae1c2b265a5610c51626c30ee0edee97174c745de3fd7a190bb9e",
     "sha512": "65ec2b0513d3e52f0c99262b1bb15db998e0f9ed130d924c75cfc83f844d463ba0d939912987b452745244d5ac0f00734dc2d1ca2c0651b2f3a1d98d3efef97a",
     "size": 42302420,
+    "unlisted_since": "2026-12-08",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.13.0.3+1-1_amd64.deb",
     "vendor": "debian",
     "version": "21.0.13.0.3+1-1"
@@ -5105,6 +5107,7 @@
     "sha256": "c8d558d943c04da05b173054e38a9947e380293fce1dccce5e015f6d43965650",
     "sha512": "e319f52fee37af6c5f53edd5ceb2350e29498a0387ae954cac899958124ee400a93418f1d258d7254ddb8a79399003c58c0b3be3f68e95b583b3077374652939",
     "size": 215156,
+    "unlisted_since": "2026-12-08",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre_21.0.13.0.3+1-1_amd64.deb",
     "vendor": "debian",
     "version": "21.0.13.0.3+1-1"
@@ -49956,7 +49959,6 @@
     "sha256": "ece5fc9094a07293f3a49c5066608ee592467bd25597ede8c465e3e3d293b304",
     "sha512": "2716c5ce03f8010a377a0324ca44af1ca6d0ef4234b6d43520c6c69f6c061b7d9f48f288a2e9e16f1e7b787d1d5826424f0bad4772912ba1552f15f72807ae02",
     "size": 51411702,
-    "unlisted_since": "2026-12-07",
     "url": "https://builds.openlogic.com/downloadJDK/openlogic-openjdk-jre/17.0.13+11/openlogic-openjdk-jre-17.0.13+11-linux-x64-deb.deb",
     "vendor": "openlogic",
     "version": "17.0.13+11"
@@ -51495,6 +51497,27 @@
     "url": "https://developers.redhat.com/content-gateway/file/pub/openjdk/adoptium/July_2025/java-1.8.0-openjdk-portable-1.8.0.462.b08-1.portable.jre.el.x86_64.tar.xz",
     "vendor": "redhat",
     "version": "8u462-b08_1"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "sapmachine",
+    "features": null,
+    "file_type": "tar.gz",
+    "filename": "sapmachine-jre-28-ea.27_linux-x64_bin.tar.gz",
+    "image_type": "jre",
+    "java_version": "28-ea.27",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-08",
+    "md5": "b8a958ae3c756732e8ef4a840551cc8e",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "ae7305e2e3ee903fbdaf2f01ef87bae6a8d9ec4f",
+    "sha256": "7088a2b2de68f4188249ebde307493881fbdfd748cb8533f7cc54146fa614e2d",
+    "sha512": "575a35fa07db1bbb06697a35feee7a925de5b39e9ab4a4ea833ac1fb25d5293f056e476314f062fb22fdce98dd3de4200912f216aa3dc93501b88885a1d61250",
+    "size": 53808338,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-28%2B27/sapmachine-jre-28-ea.27_linux-x64_bin.tar.gz",
+    "vendor": "sap",
+    "version": "28-ea.27"
   },
   {
     "architecture": "x86_64",
@@ -53135,6 +53158,27 @@
     "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-26/sapmachine-jre-26_linux-x64_bin.tar.gz",
     "vendor": "sap",
     "version": "26"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "sapmachine",
+    "features": null,
+    "file_type": "tar.gz",
+    "filename": "sapmachine-jre-25.0.6-ea.5_linux-x64_bin.tar.gz",
+    "image_type": "jre",
+    "java_version": "25.0.6-ea.5",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-08",
+    "md5": "c245dfad944609b237820e65f9ae669e",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "6fe5846e22719537c831ca5e97bbc06a7113f6bb",
+    "sha256": "9f76874681e751478af2b29e55351ad4ecc67850e77063f027ef623a0e80f9b6",
+    "sha512": "9672bea27a951b5af9f51c4b7bdc1b17083b8a3775d46aea080b52773151e2a41f098ffde3352889a6ee3f4624851035d2951f3542e33ca0f5527ebbd8c829b9",
+    "size": 52389276,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-25.0.6%2B5/sapmachine-jre-25.0.6-ea.5_linux-x64_bin.tar.gz",
+    "vendor": "sap",
+    "version": "25.0.6-ea.5"
   },
   {
     "architecture": "x86_64",
@@ -55103,6 +55147,27 @@
     "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-22/sapmachine-jre-22_linux-x64_bin.tar.gz",
     "vendor": "sap",
     "version": "22"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "sapmachine",
+    "features": null,
+    "file_type": "tar.gz",
+    "filename": "sapmachine-jre-21.0.14-ea.5_linux-x64_bin.tar.gz",
+    "image_type": "jre",
+    "java_version": "21.0.14-ea.5",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-08",
+    "md5": "0ae931d18ded258617bfff636df91864",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "5af1fab9046564a89992e0ed8a8cd6e15ec99cc8",
+    "sha256": "b34df2b54bfaf95f104235af6aa14f6ca2e81396b8603a3ed39ced13856287e5",
+    "sha512": "8b769dfc9059094e72c30c30443aaf751518d340781207c5fa6cd807edfd6b37ecf8c360b5f94653eb1f73c08381ef0d0f94e8d855f1554274e7f7c1d9fe1472",
+    "size": 55484256,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-21.0.14%2B5/sapmachine-jre-21.0.14-ea.5_linux-x64_bin.tar.gz",
+    "vendor": "sap",
+    "version": "21.0.14-ea.5"
   },
   {
     "architecture": "x86_64",
@@ -58709,6 +58774,27 @@
     "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-18/sapmachine-jre-18_linux-x64_bin.tar.gz",
     "vendor": "sap",
     "version": "18"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "sapmachine",
+    "features": null,
+    "file_type": "tar.gz",
+    "filename": "sapmachine-jre-17.0.22-ea.5_linux-x64_bin.tar.gz",
+    "image_type": "jre",
+    "java_version": "17.0.22-ea.5",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-08",
+    "md5": "02c2f7e39d4bdfbac942bc8ba06cc9f7",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "ef55b2a23f41914f9cf69eb036ef734b0e980aa1",
+    "sha256": "1d6e82d60bc855128fdf47ba73ff3e68e27711afb1a05cade2d8358fc2a49dc5",
+    "sha512": "42dabe428073ae78ff1ebb323a22cbb8f62e444d6e70a02eb22132da084147a61992be35bb385caade85adc374afcf69ffe6dcf2a40123256c5a44e116827941",
+    "size": 49549606,
+    "url": "https://github.com/SAP/SapMachine/releases/download/sapmachine-17.0.22%2B5/sapmachine-jre-17.0.22-ea.5_linux-x64_bin.tar.gz",
+    "vendor": "sap",
+    "version": "17.0.22-ea.5"
   },
   {
     "architecture": "x86_64",
