@@ -93,6 +93,31 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "libericafx",
+      "minimal-vm",
+      "javafx"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk18.0.2+10-linux-amd64-full.tar.gz",
+    "image_type": "jdk",
+    "java_version": "18.0.2+10",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-09",
+    "md5": "1f82ffb886bdb4554c55af95662eb168",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "bf34e8fa1e32f939dbb6179be51ed9e00a24e190",
+    "sha256": "0435faa7a79b85869e16c1124c11fe16053a49639c1e5d71c84aa58aa2cef56e",
+    "sha512": "659b70c9ac47e5af5ab5ca32b4957dfffcb69d935735a0fd4d203dbe6c7d5df132b2314a6b69abf6cd2fba5f2958cd46df63a1dfea5458423892fc4eef1f0f83",
+    "size": 307331058,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/18.0.2+10/bellsoft-jdk18.0.2+10-linux-amd64-full.tar.gz",
+    "vendor": "bellsoft",
+    "version": "18.0.2+10"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite"
     ],
     "file_type": "tar.gz",
@@ -115,27 +140,23 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [
-      "libericafx",
-      "minimal-vm",
-      "javafx"
-    ],
+    "features": [ ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk18.0.2+10-linux-amd64-full.tar.gz",
+    "filename": "bellsoft-jdk18.0.1.1+2-linux-amd64.tar.gz",
     "image_type": "jdk",
-    "java_version": "18.0.2+10",
+    "java_version": "18.0.1.1+2",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-09",
-    "md5": "1f82ffb886bdb4554c55af95662eb168",
+    "last_verified": "2026-09-01",
+    "md5": "ead20cd037cca1da8745832998adffe1",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "bf34e8fa1e32f939dbb6179be51ed9e00a24e190",
-    "sha256": "0435faa7a79b85869e16c1124c11fe16053a49639c1e5d71c84aa58aa2cef56e",
-    "sha512": "659b70c9ac47e5af5ab5ca32b4957dfffcb69d935735a0fd4d203dbe6c7d5df132b2314a6b69abf6cd2fba5f2958cd46df63a1dfea5458423892fc4eef1f0f83",
-    "size": 307331058,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/18.0.2+10/bellsoft-jdk18.0.2+10-linux-amd64-full.tar.gz",
+    "sha1": "e24504e42250fc1906119ee70a6e076a1ab8f6b2",
+    "sha256": "40f464951af5fb5eaf4b9f775004594fa2fcbe39e18e2acb71983ab154b7a5a1",
+    "sha512": "b8605d7effe9ed1f561dd77fac7ad31b02966ebe106d0a9d9c9e818c1ee84de10d18c5f1b2378ca0b5b8a8b5b91cf6bb3eda0a8d41d08b0cf9148d11f0aae87f",
+    "size": 207553702,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/18.0.1.1+2/bellsoft-jdk18.0.1.1+2-linux-amd64.tar.gz",
     "vendor": "bellsoft",
-    "version": "18.0.2+10"
+    "version": "18.0.1.1+2"
   },
   {
     "architecture": "x86_64",
@@ -188,27 +209,6 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [ ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk18.0.1.1+2-linux-amd64.tar.gz",
-    "image_type": "jdk",
-    "java_version": "18.0.1.1+2",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-01",
-    "md5": "ead20cd037cca1da8745832998adffe1",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "e24504e42250fc1906119ee70a6e076a1ab8f6b2",
-    "sha256": "40f464951af5fb5eaf4b9f775004594fa2fcbe39e18e2acb71983ab154b7a5a1",
-    "sha512": "b8605d7effe9ed1f561dd77fac7ad31b02966ebe106d0a9d9c9e818c1ee84de10d18c5f1b2378ca0b5b8a8b5b91cf6bb3eda0a8d41d08b0cf9148d11f0aae87f",
-    "size": 207553702,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/18.0.1.1+2/bellsoft-jdk18.0.1.1+2-linux-amd64.tar.gz",
-    "vendor": "bellsoft",
-    "version": "18.0.1.1+2"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
     "features": [
       "lite"
     ],
@@ -226,27 +226,6 @@
     "sha512": "ebf05c640d6bd587e4a175f4b2da6cc3a0a9e8886c18857c8f0d2308af7a904207754811bd751446c54469b73b31f733484cadce19dfb5cef80f015c217009b2",
     "size": 72052991,
     "url": "https://github.com/bell-sw/Liberica/releases/download/18.0.1+12/bellsoft-jdk18.0.1+12-linux-amd64-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "18.0.1+12"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [ ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk18.0.1+12-linux-amd64.tar.gz",
-    "image_type": "jdk",
-    "java_version": "18.0.1+12",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-08-31",
-    "md5": "4ecf2cb48bdedfdce76db3bffc2f1ac4",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "ba36a1de4a1f113c195c35471274e8e7c620573a",
-    "sha256": "9f5002a883ec6830eb7e7498feb6dc2824f23da186938c4fb7a081310ca157c3",
-    "sha512": "29b7ddec6eca480a035c5fad445affa0abdbbd76f1ce6a8332948eaa29a7fad24f8af623571f4977af7ea54e6019af9d77b75339cb586699065110c1862a4134",
-    "size": 207554595,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/18.0.1+12/bellsoft-jdk18.0.1+12-linux-amd64.tar.gz",
     "vendor": "bellsoft",
     "version": "18.0.1+12"
   },
@@ -278,25 +257,23 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [
-      "lite"
-    ],
+    "features": [ ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk18+37-linux-amd64-lite.tar.gz",
+    "filename": "bellsoft-jdk18.0.1+12-linux-amd64.tar.gz",
     "image_type": "jdk",
-    "java_version": "18+37",
+    "java_version": "18.0.1+12",
     "jvm_impl": "hotspot",
     "last_verified": "2026-08-31",
-    "md5": "0207a732a894e629e0fef2bd04a56465",
+    "md5": "4ecf2cb48bdedfdce76db3bffc2f1ac4",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "7d4bd972a7d3087183e8fbe9a58c5001596b9ad4",
-    "sha256": "a29ad60ffc338a4b266b4d05b938478d86c2b9b0e5f77126a05c168aefe828b4",
-    "sha512": "ebf53693669c3a0f449ba0c021d434e5fe282019b878ae488fba1fdf8a0de542d273c83bac05880afacf4481f57cf3cd5beff52f6472c6ec1e69923ed3652da3",
-    "size": 72023772,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/18+37/bellsoft-jdk18+37-linux-amd64-lite.tar.gz",
+    "sha1": "ba36a1de4a1f113c195c35471274e8e7c620573a",
+    "sha256": "9f5002a883ec6830eb7e7498feb6dc2824f23da186938c4fb7a081310ca157c3",
+    "sha512": "29b7ddec6eca480a035c5fad445affa0abdbbd76f1ce6a8332948eaa29a7fad24f8af623571f4977af7ea54e6019af9d77b75339cb586699065110c1862a4134",
+    "size": 207554595,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/18.0.1+12/bellsoft-jdk18.0.1+12-linux-amd64.tar.gz",
     "vendor": "bellsoft",
-    "version": "18+37"
+    "version": "18.0.1+12"
   },
   {
     "architecture": "x86_64",
@@ -341,6 +318,29 @@
     "sha512": "3690ba8c96b3beb6926addf87400760279d739e853677e06b4b6507761409810c6e9c399e76ea28c6dab78478083f85ffff5fb999542d6cdc8d1dacbbfce8064",
     "size": 304934501,
     "url": "https://github.com/bell-sw/Liberica/releases/download/18+37/bellsoft-jdk18+37-linux-amd64-full.tar.gz",
+    "vendor": "bellsoft",
+    "version": "18+37"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk18+37-linux-amd64-lite.tar.gz",
+    "image_type": "jdk",
+    "java_version": "18+37",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-08-31",
+    "md5": "0207a732a894e629e0fef2bd04a56465",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "7d4bd972a7d3087183e8fbe9a58c5001596b9ad4",
+    "sha256": "a29ad60ffc338a4b266b4d05b938478d86c2b9b0e5f77126a05c168aefe828b4",
+    "sha512": "ebf53693669c3a0f449ba0c021d434e5fe282019b878ae488fba1fdf8a0de542d273c83bac05880afacf4481f57cf3cd5beff52f6472c6ec1e69923ed3652da3",
+    "size": 72023772,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/18+37/bellsoft-jdk18+37-linux-amd64-lite.tar.gz",
     "vendor": "bellsoft",
     "version": "18+37"
   }

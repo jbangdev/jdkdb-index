@@ -50,6 +50,29 @@
     "architecture": "arm32",
     "distro": "debian",
     "features": [
+      "soft-float"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-21-jre_21.0.13+9-1~deb13u2_armel.deb",
+    "image_type": "jre",
+    "java_version": "21.0.13+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-10-30",
+    "md5": "ef2928f4b0d644e7dc722b9afb036413",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "f163a10a2c45d4cfac35c13ad494a8ee449f3d1c",
+    "sha256": "111ff2f27aeb310b623e4e71adfdefec720fc15b2d98e2af841677a0034c2a3a",
+    "sha512": "daae4f784bce85f4e929996d825f4b282e07c7c67f345da72345f2365daa92d1caaa07b650958b2dcda4c6a3f04fd68e2026e825641a583b497547e0a147a5ee",
+    "size": 188788,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre_21.0.13+9-1~deb13u2_armel.deb",
+    "vendor": "debian",
+    "version": "21.0.13+9-1~deb13u2"
+  },
+  {
+    "architecture": "arm32",
+    "distro": "debian",
+    "features": [
       "headless",
       "soft-float"
     ],
@@ -74,24 +97,26 @@
     "architecture": "arm32",
     "distro": "debian",
     "features": [
+      "headless",
       "soft-float"
     ],
     "file_type": "deb",
-    "filename": "openjdk-21-jre_21.0.13+9-1~deb13u2_armel.deb",
+    "filename": "openjdk-21-jre-headless_21.0.12.1+1-1~deb13u1_armel.deb",
     "image_type": "jre",
-    "java_version": "21.0.13+9",
+    "java_version": "21.0.12.1+1-1-deb13u1-Debian",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-10-30",
-    "md5": "ef2928f4b0d644e7dc722b9afb036413",
+    "last_verified": "2026-09-07",
+    "md5": "05b4b52bd27d4db6ee5de13db316acf6",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "f163a10a2c45d4cfac35c13ad494a8ee449f3d1c",
-    "sha256": "111ff2f27aeb310b623e4e71adfdefec720fc15b2d98e2af841677a0034c2a3a",
-    "sha512": "daae4f784bce85f4e929996d825f4b282e07c7c67f345da72345f2365daa92d1caaa07b650958b2dcda4c6a3f04fd68e2026e825641a583b497547e0a147a5ee",
-    "size": 188788,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre_21.0.13+9-1~deb13u2_armel.deb",
+    "sha1": "1e728fb9fc1ab55783f6f35af72c40c1ca7da8db",
+    "sha256": "5ec18d6bab5e80c23ef348ce369fa4bafb6c109a546b3056a4cf4981f7dd6e6b",
+    "sha512": "fe3d8a7438610bbe53c08f449f0712337731c3ed41428bc296c7640d621ca813f70baca78f6db39a5d5e1835c03c414f2e684a57a5c93e759d423fd11c54c09a",
+    "size": 33005768,
+    "unlisted_since": "2026-11-23",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.12.1+1-1~deb13u1_armel.deb",
     "vendor": "debian",
-    "version": "21.0.13+9-1~deb13u2"
+    "version": "21.0.12.1+1-1~deb13u1"
   },
   {
     "architecture": "arm32",
@@ -114,31 +139,6 @@
     "size": 187868,
     "unlisted_since": "2026-11-23",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre_21.0.12.1+1-1~deb13u1_armel.deb",
-    "vendor": "debian",
-    "version": "21.0.12.1+1-1~deb13u1"
-  },
-  {
-    "architecture": "arm32",
-    "distro": "debian",
-    "features": [
-      "headless",
-      "soft-float"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-21-jre-headless_21.0.12.1+1-1~deb13u1_armel.deb",
-    "image_type": "jre",
-    "java_version": "21.0.12.1+1-1-deb13u1-Debian",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-07",
-    "md5": "05b4b52bd27d4db6ee5de13db316acf6",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "1e728fb9fc1ab55783f6f35af72c40c1ca7da8db",
-    "sha256": "5ec18d6bab5e80c23ef348ce369fa4bafb6c109a546b3056a4cf4981f7dd6e6b",
-    "sha512": "fe3d8a7438610bbe53c08f449f0712337731c3ed41428bc296c7640d621ca813f70baca78f6db39a5d5e1835c03c414f2e684a57a5c93e759d423fd11c54c09a",
-    "size": 33005768,
-    "unlisted_since": "2026-11-23",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.12.1+1-1~deb13u1_armel.deb",
     "vendor": "debian",
     "version": "21.0.12.1+1-1~deb13u1"
   },

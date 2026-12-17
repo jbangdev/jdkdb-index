@@ -46,29 +46,6 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk12.0.2-solaris-x64-lite.tar.gz",
-    "image_type": "jdk",
-    "java_version": "12.0.2",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-06",
-    "md5": "d23a4c523cdd216a274cb18af33535d9",
-    "os": "solaris",
-    "release_type": "ga",
-    "sha1": "f2f6fa799fdcccb20cb04fb33ed4974a04014a82",
-    "sha256": "bdb79924f729c4ff728a1b1be15123b3e2a8201fd1c239f902817bafd2a37bad",
-    "sha512": "9cfe493d050104f871013e15584e0ac72810e8bdbc893a9dd047480587ea4346fbc297268b56b61dc3a753536df0e9b81d5e394ad1e40f01bedc1d97226513d4",
-    "size": 91952788,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/12.0.2/bellsoft-jdk12.0.2-solaris-x64-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "12.0.2"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
     "features": [ ],
     "file_type": "tar.gz",
     "filename": "bellsoft-jdk12.0.2-solaris-x64.tar.gz",
@@ -90,23 +67,25 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [ ],
+    "features": [
+      "lite"
+    ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk11.0.30+9-solaris-x64.tar.gz",
+    "filename": "bellsoft-jdk12.0.2-solaris-x64-lite.tar.gz",
     "image_type": "jdk",
-    "java_version": "11.0.30+9-LTS",
+    "java_version": "12.0.2",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "4896ba4142f6d77011a6dda0eb5bd04b",
+    "last_verified": "2026-09-06",
+    "md5": "d23a4c523cdd216a274cb18af33535d9",
     "os": "solaris",
     "release_type": "ga",
-    "sha1": "1e49d4c506e24677273d255735edcafce9103318",
-    "sha256": "2104b20c8a2ce3e98e99a59588475eb8c2f61a6b3f46f2ef23bd3e311edc9fd5",
-    "sha512": "a32593cf6349db6aff9a1d3db7854bebdabc1649cd6053aeb32956e68a69d38e721b97ab4d409676be83be219deacd9be6474d2674367d6cdcf5c36059beb612",
-    "size": 227172254,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.30+9/bellsoft-jdk11.0.30+9-solaris-x64.tar.gz",
+    "sha1": "f2f6fa799fdcccb20cb04fb33ed4974a04014a82",
+    "sha256": "bdb79924f729c4ff728a1b1be15123b3e2a8201fd1c239f902817bafd2a37bad",
+    "sha512": "9cfe493d050104f871013e15584e0ac72810e8bdbc893a9dd047480587ea4346fbc297268b56b61dc3a753536df0e9b81d5e394ad1e40f01bedc1d97226513d4",
+    "size": 91952788,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/12.0.2/bellsoft-jdk12.0.2-solaris-x64-lite.tar.gz",
     "vendor": "bellsoft",
-    "version": "11.0.30+9"
+    "version": "12.0.2"
   },
   {
     "architecture": "x86_64",
@@ -134,25 +113,23 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [
-      "lite"
-    ],
+    "features": [ ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u482+10-solaris-x64-lite.tar.gz",
+    "filename": "bellsoft-jdk11.0.30+9-solaris-x64.tar.gz",
     "image_type": "jdk",
-    "java_version": "1.8.0_482",
+    "java_version": "11.0.30+9-LTS",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-09",
-    "md5": "5a2f1d2c812d65f53e90b79161730269",
+    "last_verified": "2026-09-08",
+    "md5": "4896ba4142f6d77011a6dda0eb5bd04b",
     "os": "solaris",
     "release_type": "ga",
-    "sha1": "a268ac8dfee8ca28801b0d56fc21a5ef55b70731",
-    "sha256": "bfd1d48ccecbc85e6ef5b42296626606c80bab76de01cac82c9b50c9ddcc2052",
-    "sha512": "9ca601da889dee5eadcb70012b3b89dcbf537bde3b75fb45ee60724e3d42a57672ebc991abd35d65baaa0f4b7ddf3541cd8a832240e5f60008ca9a8d6105a124",
-    "size": 58075688,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u482+10/bellsoft-jdk8u482+10-solaris-x64-lite.tar.gz",
+    "sha1": "1e49d4c506e24677273d255735edcafce9103318",
+    "sha256": "2104b20c8a2ce3e98e99a59588475eb8c2f61a6b3f46f2ef23bd3e311edc9fd5",
+    "sha512": "a32593cf6349db6aff9a1d3db7854bebdabc1649cd6053aeb32956e68a69d38e721b97ab4d409676be83be219deacd9be6474d2674367d6cdcf5c36059beb612",
+    "size": 227172254,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/11.0.30+9/bellsoft-jdk11.0.30+9-solaris-x64.tar.gz",
     "vendor": "bellsoft",
-    "version": "8u482+10"
+    "version": "11.0.30+9"
   },
   {
     "architecture": "x86_64",
@@ -172,6 +149,29 @@
     "sha512": "5d208f8f2b0ca3b34d8b06e53791eb629a9177174ea01277c38bead2cb146e0c64d73c04942672c5ad1f6fc159da0a9ce9b7086d2cc4b5ca5e38d727eeeb182e",
     "size": 110517655,
     "url": "https://github.com/bell-sw/Liberica/releases/download/8u482+10/bellsoft-jdk8u482+10-solaris-x64.tar.gz",
+    "vendor": "bellsoft",
+    "version": "8u482+10"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk8u482+10-solaris-x64-lite.tar.gz",
+    "image_type": "jdk",
+    "java_version": "1.8.0_482",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-09",
+    "md5": "5a2f1d2c812d65f53e90b79161730269",
+    "os": "solaris",
+    "release_type": "ga",
+    "sha1": "a268ac8dfee8ca28801b0d56fc21a5ef55b70731",
+    "sha256": "bfd1d48ccecbc85e6ef5b42296626606c80bab76de01cac82c9b50c9ddcc2052",
+    "sha512": "9ca601da889dee5eadcb70012b3b89dcbf537bde3b75fb45ee60724e3d42a57672ebc991abd35d65baaa0f4b7ddf3541cd8a832240e5f60008ca9a8d6105a124",
+    "size": 58075688,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u482+10/bellsoft-jdk8u482+10-solaris-x64-lite.tar.gz",
     "vendor": "bellsoft",
     "version": "8u482+10"
   }

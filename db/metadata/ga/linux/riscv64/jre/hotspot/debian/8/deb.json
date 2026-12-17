@@ -2,6 +2,27 @@
   {
     "architecture": "riscv64",
     "distro": "debian",
+    "features": [ ],
+    "file_type": "deb",
+    "filename": "openjdk-8-jre_8u512-ga-1_riscv64.deb",
+    "image_type": "jre",
+    "java_version": "8u512",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-10",
+    "md5": "2b7f3afc22c732653605741bbe676cb3",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "a92ba744c963970dc92dcab96b3539cc84d22dce",
+    "sha256": "f1b91d593f79f57111750cec7dcaa63a12f3d1af269001ca33d6fd8e90f31f91",
+    "sha512": "810d4b4dcebb9e85189193b678b868d98f4b264678f593380137ae76462b3095ad8be2a0fee0f7372c9a10e2d0bbd3adaa2c727b4ed82ba15a2d6b86e94af979",
+    "size": 71432,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre_8u512-ga-1_riscv64.deb",
+    "vendor": "debian",
+    "version": "8u512-ga-1"
+  },
+  {
+    "architecture": "riscv64",
+    "distro": "debian",
     "features": [
       "headless"
     ],
@@ -25,23 +46,26 @@
   {
     "architecture": "riscv64",
     "distro": "debian",
-    "features": [ ],
+    "features": [
+      "headless"
+    ],
     "file_type": "deb",
-    "filename": "openjdk-8-jre_8u512-ga-1_riscv64.deb",
+    "filename": "openjdk-8-jre-headless_8u504-ga-1_riscv64.deb",
     "image_type": "jre",
-    "java_version": "8u512",
+    "java_version": "8u504",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-11-10",
-    "md5": "2b7f3afc22c732653605741bbe676cb3",
+    "last_verified": "2026-09-03",
+    "md5": "bc72c5d961df2cff7604ea36b8b1c5cc",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "a92ba744c963970dc92dcab96b3539cc84d22dce",
-    "sha256": "f1b91d593f79f57111750cec7dcaa63a12f3d1af269001ca33d6fd8e90f31f91",
-    "sha512": "810d4b4dcebb9e85189193b678b868d98f4b264678f593380137ae76462b3095ad8be2a0fee0f7372c9a10e2d0bbd3adaa2c727b4ed82ba15a2d6b86e94af979",
-    "size": 71432,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre_8u512-ga-1_riscv64.deb",
+    "sha1": "554e88a2513c93648dbc7e59b0e6f9db443d637d",
+    "sha256": "b292fc0ba2eb6d69fdca8c002c1d1b83837d7d451f5294df52d52d26419373e3",
+    "sha512": "bbb38de90538df039986de640b185b4369f372247ef16edf299398aed2cfbd0b0b0a014503814eb7a2bdd710085386c2c41b9088cd9244b4419c3dc2b5b4fb9a",
+    "size": 26578748,
+    "unlisted_since": "2026-11-12",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre-headless_8u504-ga-1_riscv64.deb",
     "vendor": "debian",
-    "version": "8u512-ga-1"
+    "version": "8u504-ga-1"
   },
   {
     "architecture": "riscv64",
@@ -62,30 +86,6 @@
     "size": 71388,
     "unlisted_since": "2026-11-12",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre_8u504-ga-1_riscv64.deb",
-    "vendor": "debian",
-    "version": "8u504-ga-1"
-  },
-  {
-    "architecture": "riscv64",
-    "distro": "debian",
-    "features": [
-      "headless"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-8-jre-headless_8u504-ga-1_riscv64.deb",
-    "image_type": "jre",
-    "java_version": "8u504",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-03",
-    "md5": "bc72c5d961df2cff7604ea36b8b1c5cc",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "554e88a2513c93648dbc7e59b0e6f9db443d637d",
-    "sha256": "b292fc0ba2eb6d69fdca8c002c1d1b83837d7d451f5294df52d52d26419373e3",
-    "sha512": "bbb38de90538df039986de640b185b4369f372247ef16edf299398aed2cfbd0b0b0a014503814eb7a2bdd710085386c2c41b9088cd9244b4419c3dc2b5b4fb9a",
-    "size": 26578748,
-    "unlisted_since": "2026-11-12",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre-headless_8u504-ga-1_riscv64.deb",
     "vendor": "debian",
     "version": "8u504-ga-1"
   },

@@ -24,31 +24,6 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "liberica",
     "features": [
-      "libericafx",
-      "minimal-vm",
-      "javafx"
-    ],
-    "file_type": "deb",
-    "filename": "bellsoft-jdk14.0.2+13-linux-arm32-vfp-hflt-full.deb",
-    "image_type": "jdk",
-    "java_version": "14.0.2+13",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-08-31",
-    "md5": "ae3b00f62551973fd56e0f3af48479f2",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "1334f60a669e1c2abe20b2336ab1d7f3de394f0c",
-    "sha256": "cfcea8d9d631076f2e7023dca30609d817c53064a9694c01b04e9fbd9735f218",
-    "sha512": "ae2f81c098e22b3c5a491863424516c09761bc02b663189c924f4a3ca6fa76c9c1eb1e14b8e30a3fde80572620206edfe76000df9488ba6c9a453414a3f71bd6",
-    "size": 187533464,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/14.0.2+13/bellsoft-jdk14.0.2+13-linux-arm32-vfp-hflt-full.deb",
-    "vendor": "bellsoft",
-    "version": "14.0.2+13"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "liberica",
-    "features": [
       "lite"
     ],
     "file_type": "deb",
@@ -72,24 +47,26 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "liberica",
     "features": [
-      "lite"
+      "libericafx",
+      "minimal-vm",
+      "javafx"
     ],
     "file_type": "deb",
-    "filename": "bellsoft-jdk14.0.1+8-linux-arm32-vfp-hflt-lite.deb",
+    "filename": "bellsoft-jdk14.0.2+13-linux-arm32-vfp-hflt-full.deb",
     "image_type": "jdk",
-    "java_version": "14.0.1+8",
+    "java_version": "14.0.2+13",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-03",
-    "md5": "0bb4c5f1f69b55b08d4c07e41b88b0c4",
+    "last_verified": "2026-08-31",
+    "md5": "ae3b00f62551973fd56e0f3af48479f2",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "aed54f81635fb34a1ee9e074bbc6a7e5db001453",
-    "sha256": "83e21b0cf0e12de65099e750e7da98971db3625a87aba5d0441a8383f5f87232",
-    "sha512": "d0852317a772c1cefae4c79a44430b7ab659b013a90af91289217a72faf87e72bcab6c28dabd4f9576aac85d51520432929ab7b77459cb01cfdf86600cd91e0c",
-    "size": 66885252,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/14.0.1+8/bellsoft-jdk14.0.1+8-linux-arm32-vfp-hflt-lite.deb",
+    "sha1": "1334f60a669e1c2abe20b2336ab1d7f3de394f0c",
+    "sha256": "cfcea8d9d631076f2e7023dca30609d817c53064a9694c01b04e9fbd9735f218",
+    "sha512": "ae2f81c098e22b3c5a491863424516c09761bc02b663189c924f4a3ca6fa76c9c1eb1e14b8e30a3fde80572620206edfe76000df9488ba6c9a453414a3f71bd6",
+    "size": 187533464,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/14.0.2+13/bellsoft-jdk14.0.2+13-linux-arm32-vfp-hflt-full.deb",
     "vendor": "bellsoft",
-    "version": "14.0.1+8"
+    "version": "14.0.2+13"
   },
   {
     "architecture": "arm32-vfp-hflt",
@@ -134,6 +111,29 @@
     "sha512": "abf2cd6d1d19db47d2cdb233db7861e1390f8271f490e5d899d8f05592d1da82e1b1d117d5aa4e5c95afbd335b3f1c71207e6bd66f79429fa8120b7e5f1533aa",
     "size": 187007368,
     "url": "https://github.com/bell-sw/Liberica/releases/download/14.0.1+8/bellsoft-jdk14.0.1+8-linux-arm32-vfp-hflt-full.deb",
+    "vendor": "bellsoft",
+    "version": "14.0.1+8"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "deb",
+    "filename": "bellsoft-jdk14.0.1+8-linux-arm32-vfp-hflt-lite.deb",
+    "image_type": "jdk",
+    "java_version": "14.0.1+8",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-03",
+    "md5": "0bb4c5f1f69b55b08d4c07e41b88b0c4",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "aed54f81635fb34a1ee9e074bbc6a7e5db001453",
+    "sha256": "83e21b0cf0e12de65099e750e7da98971db3625a87aba5d0441a8383f5f87232",
+    "sha512": "d0852317a772c1cefae4c79a44430b7ab659b013a90af91289217a72faf87e72bcab6c28dabd4f9576aac85d51520432929ab7b77459cb01cfdf86600cd91e0c",
+    "size": 66885252,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/14.0.1+8/bellsoft-jdk14.0.1+8-linux-arm32-vfp-hflt-lite.deb",
     "vendor": "bellsoft",
     "version": "14.0.1+8"
   },

@@ -131,27 +131,6 @@
   {
     "architecture": "x86_64",
     "distro": "semeru",
-    "features": [ ],
-    "file_type": "tar.gz",
-    "filename": "ibm-semeru-open-jre_x64_linux_25.0.2_10_openj9-0.57.0.tar.gz",
-    "image_type": "jre",
-    "java_version": "25.0.2+10",
-    "jvm_impl": "openj9",
-    "last_verified": "2026-09-07",
-    "md5": "f4381487d56ae439eba708e9fb97182b",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "103121c1839c85e38c2bf1293b91448eaf8eda09",
-    "sha256": "ea803c380d35d847e7dc8f1b0da3b184075b9ae9769998274be514cb8081aad2",
-    "sha512": "484aac150148bf0fb8ce633710ff379dccca72a385e1d713df3d1c8581b4d750a9cdba0bba0329526cd403c952c46e8280411fc69fab1e55f938d5cbb2a0f42f",
-    "size": 58628240,
-    "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.2+10_openj9-0.57.0/ibm-semeru-open-jre_x64_linux_25.0.2_10_openj9-0.57.0.tar.gz",
-    "vendor": "ibm",
-    "version": "25.0.2+10_openj9-0.57.0"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "semeru",
     "features": [
       "certified"
     ],
@@ -175,25 +154,23 @@
   {
     "architecture": "x86_64",
     "distro": "semeru",
-    "features": [
-      "certified"
-    ],
+    "features": [ ],
     "file_type": "tar.gz",
-    "filename": "ibm-semeru-certified-jre_x64_linux_25.0.2.1.tar.gz",
+    "filename": "ibm-semeru-open-jre_x64_linux_25.0.2_10_openj9-0.57.0.tar.gz",
     "image_type": "jre",
-    "java_version": "25.0.2+10.1",
+    "java_version": "25.0.2+10",
     "jvm_impl": "openj9",
-    "last_verified": "2026-09-09",
-    "md5": "79554e95cce6904a10d438f4f06bc09e",
+    "last_verified": "2026-09-07",
+    "md5": "f4381487d56ae439eba708e9fb97182b",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "cb85e2a932fe574350435ce0ed108b335a802478",
-    "sha256": "1abd7dc22925aeac46020b1d98241766fa3d07bda4dd766dc7910037bc855448",
-    "sha512": "ecd98f1dee35db34f58af2fa9690b88c25c92249a3a5779e3e2493b5b1b4139083ddc6c6816d245612cc2385a11c2e205a73c231a04e4c75b708f4f5b5b23bef",
-    "size": 58919048,
-    "url": "https://github.com/ibmruntimes/semeru25-certified-binaries/releases/download/jdk-25.0.2+10.1_openj9-0.57.0/ibm-semeru-certified-jre_x64_linux_25.0.2.1.tar.gz",
+    "sha1": "103121c1839c85e38c2bf1293b91448eaf8eda09",
+    "sha256": "ea803c380d35d847e7dc8f1b0da3b184075b9ae9769998274be514cb8081aad2",
+    "sha512": "484aac150148bf0fb8ce633710ff379dccca72a385e1d713df3d1c8581b4d750a9cdba0bba0329526cd403c952c46e8280411fc69fab1e55f938d5cbb2a0f42f",
+    "size": 58628240,
+    "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.2+10_openj9-0.57.0/ibm-semeru-open-jre_x64_linux_25.0.2_10_openj9-0.57.0.tar.gz",
     "vendor": "ibm",
-    "version": "25.0.2+10.1_openj9-0.57.0"
+    "version": "25.0.2+10_openj9-0.57.0"
   },
   {
     "architecture": "x86_64",
@@ -213,6 +190,29 @@
     "sha512": "37262402a50bf13e65176d2470cf3c041a4c37ad1fc5a25b364ecf23e57a693625523c3dd082919ed460bd4494abce5ac97cc9195dc6e8107f3c5d2cb54b18ec",
     "size": 58631260,
     "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25.0.2%2B10.1_openj9-0.57.0/ibm-semeru-open-jre_x64_linux_25.0.2.1.tar.gz",
+    "vendor": "ibm",
+    "version": "25.0.2+10.1_openj9-0.57.0"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "semeru",
+    "features": [
+      "certified"
+    ],
+    "file_type": "tar.gz",
+    "filename": "ibm-semeru-certified-jre_x64_linux_25.0.2.1.tar.gz",
+    "image_type": "jre",
+    "java_version": "25.0.2+10.1",
+    "jvm_impl": "openj9",
+    "last_verified": "2026-09-09",
+    "md5": "79554e95cce6904a10d438f4f06bc09e",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "cb85e2a932fe574350435ce0ed108b335a802478",
+    "sha256": "1abd7dc22925aeac46020b1d98241766fa3d07bda4dd766dc7910037bc855448",
+    "sha512": "ecd98f1dee35db34f58af2fa9690b88c25c92249a3a5779e3e2493b5b1b4139083ddc6c6816d245612cc2385a11c2e205a73c231a04e4c75b708f4f5b5b23bef",
+    "size": 58919048,
+    "url": "https://github.com/ibmruntimes/semeru25-certified-binaries/releases/download/jdk-25.0.2+10.1_openj9-0.57.0/ibm-semeru-certified-jre_x64_linux_25.0.2.1.tar.gz",
     "vendor": "ibm",
     "version": "25.0.2+10.1_openj9-0.57.0"
   },
@@ -373,27 +373,6 @@
   {
     "architecture": "x86_64",
     "distro": "semeru",
-    "features": [ ],
-    "file_type": "tar.gz",
-    "filename": "ibm-semeru-open-jre_x64_linux_25_36_openj9-0.55.0.tar.gz",
-    "image_type": "jre",
-    "java_version": "25+36",
-    "jvm_impl": "openj9",
-    "last_verified": "2026-09-10",
-    "md5": "cbd7035a1cd7a46197a0fa84488ba575",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "22dc11325059036029b1bc33feede30c22f6901b",
-    "sha256": "3f3a6e3e1f0f29cebb7b8a0e8661b4e59cba99aae3752f5c7c131eca3ab4ca57",
-    "sha512": "dfb99a006ab0cce6c81a2efc90be930b0ba3398df3427c4bd3c852f99ec085cef9fd19cd63cabcbfaedf3de8e111db8bfcf90a6ed1f1c9e97bcd737d5ab33e86",
-    "size": 58398591,
-    "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25+36_openj9-0.55.0/ibm-semeru-open-jre_x64_linux_25_36_openj9-0.55.0.tar.gz",
-    "vendor": "ibm",
-    "version": "25+36_openj9-0.55.0"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "semeru",
     "features": [
       "certified"
     ],
@@ -411,6 +390,27 @@
     "sha512": "78584b878e54ec54258ea86ffc2f22e6e8139787e478ee3346b4cd4899b4495d66d32be769bf1e1bf6b3301d3d827a5ccd8b0e413a6db45d2349304e15e60952",
     "size": 58690321,
     "url": "https://github.com/ibmruntimes/semeru25-certified-binaries/releases/download/jdk-25+36_openj9-0.55.0/ibm-semeru-certified-jre_x64_linux_25.0.0.0.tar.gz",
+    "vendor": "ibm",
+    "version": "25+36_openj9-0.55.0"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "semeru",
+    "features": [ ],
+    "file_type": "tar.gz",
+    "filename": "ibm-semeru-open-jre_x64_linux_25_36_openj9-0.55.0.tar.gz",
+    "image_type": "jre",
+    "java_version": "25+36",
+    "jvm_impl": "openj9",
+    "last_verified": "2026-09-10",
+    "md5": "cbd7035a1cd7a46197a0fa84488ba575",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "22dc11325059036029b1bc33feede30c22f6901b",
+    "sha256": "3f3a6e3e1f0f29cebb7b8a0e8661b4e59cba99aae3752f5c7c131eca3ab4ca57",
+    "sha512": "dfb99a006ab0cce6c81a2efc90be930b0ba3398df3427c4bd3c852f99ec085cef9fd19cd63cabcbfaedf3de8e111db8bfcf90a6ed1f1c9e97bcd737d5ab33e86",
+    "size": 58398591,
+    "url": "https://github.com/ibmruntimes/semeru25-binaries/releases/download/jdk-25+36_openj9-0.55.0/ibm-semeru-open-jre_x64_linux_25_36_openj9-0.55.0.tar.gz",
     "vendor": "ibm",
     "version": "25+36_openj9-0.55.0"
   }

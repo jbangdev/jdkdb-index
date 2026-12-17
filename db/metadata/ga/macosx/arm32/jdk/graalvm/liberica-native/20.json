@@ -28,29 +28,6 @@
     "features": [
       "native-image"
     ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-liberica-vm-full-openjdk20.0.2+10-23.0.1+1-macos-aarch64.tar.gz",
-    "image_type": "jdk",
-    "java_version": "20.0.2+10",
-    "jvm_impl": "graalvm",
-    "last_verified": "2026-09-09",
-    "md5": "225df9efc977fade78299a18bd07fb3e",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "9cef5d28e87ac426c7aec6daa3d7d3ba8d43d2c0",
-    "sha256": "65eeccfe45a501bf4b73a6b357711e574f1d6810383b9c5a5b441ada3b7399d0",
-    "sha512": "8daebabf6e8a2f94c4375726de1f964188b47564be6e4fb26561c525b6b19dc00a555d33d5b051bdfd38c75d2809f0b688446d716955000cc219361591898f5b",
-    "size": 295588970,
-    "url": "https://download.bell-sw.com/vm/23.0.1/bellsoft-liberica-vm-full-openjdk20.0.2+10-23.0.1+1-macos-aarch64.tar.gz",
-    "vendor": "bellsoft",
-    "version": "23.0.1+1"
-  },
-  {
-    "architecture": "arm32",
-    "distro": "liberica-native",
-    "features": [
-      "native-image"
-    ],
     "file_type": "dmg",
     "filename": "bellsoft-liberica-vm-full-openjdk20.0.2+10-23.0.1+1-macos-aarch64.dmg",
     "image_type": "jdk",
@@ -97,22 +74,22 @@
     "features": [
       "native-image"
     ],
-    "file_type": "zip",
-    "filename": "bellsoft-liberica-vm-full-openjdk20.0.1+10-23.0.0+1-macos-aarch64.zip",
+    "file_type": "tar.gz",
+    "filename": "bellsoft-liberica-vm-full-openjdk20.0.2+10-23.0.1+1-macos-aarch64.tar.gz",
     "image_type": "jdk",
-    "java_version": "20.0.1+10",
+    "java_version": "20.0.2+10",
     "jvm_impl": "graalvm",
-    "last_verified": "2026-09-07",
-    "md5": "2f5d0de36aa0a2bfad0317dea0e8e7d1",
+    "last_verified": "2026-09-09",
+    "md5": "225df9efc977fade78299a18bd07fb3e",
     "os": "macosx",
     "release_type": "ga",
-    "sha1": "386c0bd025b216e3fdc27e27fcd7563deae45304",
-    "sha256": "856b35b68a53a50d4d7da366d6e64e83a10d7c9d5f8880638f6f0e8c5b06dd53",
-    "sha512": "6bca4bffe88ccd804ac51561061f69e10d2d476858832772558fe208c9d209db9d8bb1213677c7cc77fb8ea8f49faf7031c48ca653f38ed9219b0f43f3ed9215",
-    "size": 301138448,
-    "url": "https://download.bell-sw.com/vm/23.0.0/bellsoft-liberica-vm-full-openjdk20.0.1+10-23.0.0+1-macos-aarch64.zip",
+    "sha1": "9cef5d28e87ac426c7aec6daa3d7d3ba8d43d2c0",
+    "sha256": "65eeccfe45a501bf4b73a6b357711e574f1d6810383b9c5a5b441ada3b7399d0",
+    "sha512": "8daebabf6e8a2f94c4375726de1f964188b47564be6e4fb26561c525b6b19dc00a555d33d5b051bdfd38c75d2809f0b688446d716955000cc219361591898f5b",
+    "size": 295588970,
+    "url": "https://download.bell-sw.com/vm/23.0.1/bellsoft-liberica-vm-full-openjdk20.0.2+10-23.0.1+1-macos-aarch64.tar.gz",
     "vendor": "bellsoft",
-    "version": "23.0.0+1"
+    "version": "23.0.1+1"
   },
   {
     "architecture": "arm32",
@@ -134,6 +111,29 @@
     "sha512": "f0178011710469364989a78b1b4b97ae6866154ed8339d549acea47276b41d838cc700c5c7aa7cf3acb313fad1350d4dce9331997f6d9031ea6fefec40d9db88",
     "size": 296121224,
     "url": "https://download.bell-sw.com/vm/23.0.0/bellsoft-liberica-vm-full-openjdk20.0.1+10-23.0.0+1-macos-aarch64.pkg",
+    "vendor": "bellsoft",
+    "version": "23.0.0+1"
+  },
+  {
+    "architecture": "arm32",
+    "distro": "liberica-native",
+    "features": [
+      "native-image"
+    ],
+    "file_type": "zip",
+    "filename": "bellsoft-liberica-vm-full-openjdk20.0.1+10-23.0.0+1-macos-aarch64.zip",
+    "image_type": "jdk",
+    "java_version": "20.0.1+10",
+    "jvm_impl": "graalvm",
+    "last_verified": "2026-09-07",
+    "md5": "2f5d0de36aa0a2bfad0317dea0e8e7d1",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "386c0bd025b216e3fdc27e27fcd7563deae45304",
+    "sha256": "856b35b68a53a50d4d7da366d6e64e83a10d7c9d5f8880638f6f0e8c5b06dd53",
+    "sha512": "6bca4bffe88ccd804ac51561061f69e10d2d476858832772558fe208c9d209db9d8bb1213677c7cc77fb8ea8f49faf7031c48ca653f38ed9219b0f43f3ed9215",
+    "size": 301138448,
+    "url": "https://download.bell-sw.com/vm/23.0.0/bellsoft-liberica-vm-full-openjdk20.0.1+10-23.0.0+1-macos-aarch64.zip",
     "vendor": "bellsoft",
     "version": "23.0.0+1"
   },
