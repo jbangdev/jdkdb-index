@@ -50,6 +50,29 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk13.0.1+10-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "13.0.1+10",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-03",
+    "md5": "8834a273e6b183ed7b6ce689407592e4",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "081976a2f0f099bb443c2bb5a5121f97ec8e2cf2",
+    "sha256": "d8cdd44ca229b3a15278d13a6c8a767ab2bc38fa48b848b2fa99881e494577a7",
+    "sha512": "c12752934227341e7ebbb3aeff329c29f5790fc992e42b50e82341c35e7b5496f2c6ed758e5f02f5cd3873ecedfbe293a49c5b4936806e3caed494e43c4b92d0",
+    "size": 212095009,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.1+10/bellsoft-jdk13.0.1+10-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "13.0.1+10"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite",
       "musl"
     ],
@@ -67,29 +90,6 @@
     "sha512": "338d12b68d55e4439af9273883ef5ebf8090faea61b0393a8575fa752afec69a00cc0fc9259712d3391f147b5538aaff80f9cd60b9151eac75a0e4bea6747b09",
     "size": 78224546,
     "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.1+10/bellsoft-jdk13.0.1+10-linux-x64-musl-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "13.0.1+10"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk13.0.1+10-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "13.0.1+10",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-03",
-    "md5": "8834a273e6b183ed7b6ce689407592e4",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "081976a2f0f099bb443c2bb5a5121f97ec8e2cf2",
-    "sha256": "d8cdd44ca229b3a15278d13a6c8a767ab2bc38fa48b848b2fa99881e494577a7",
-    "sha512": "c12752934227341e7ebbb3aeff329c29f5790fc992e42b50e82341c35e7b5496f2c6ed758e5f02f5cd3873ecedfbe293a49c5b4936806e3caed494e43c4b92d0",
-    "size": 212095009,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.1+10/bellsoft-jdk13.0.1+10-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "13.0.1+10"
   },
@@ -144,29 +144,6 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk13-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "13",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-01",
-    "md5": "f2d51b62a9f03e29a6843adad01bee9a",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "4cd52bd12a20bef32dd11f195113a119c4ccb506",
-    "sha256": "c73e203b538582a0fcbdb1cb97afe711f41585f50c5b6c1af57a68afd1a6e39f",
-    "sha512": "806ae2dc78ae9f4e50104131e6e4a315b7d0ec72f1de341379d9f67f7e9c7d1de1663fee947f24dd65966cd7e03299cf068b6ac7169f51e64c3d58ffc277b175",
-    "size": 212319153,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-linux-x64-musl.tar.gz",
-    "vendor": "bellsoft",
-    "version": "13"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
       "lite",
       "musl"
     ],
@@ -184,6 +161,29 @@
     "sha512": "04325aba8e3ca0b31160b4fa92e129beea60e43261c2ec14a184de1a7a5ce42b2a17d04b5eb26feac3e77e386ed3700e0c1c90f54869b416dcad1ba54fc8cd17",
     "size": 78353994,
     "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-linux-x64-musl-lite.tar.gz",
+    "vendor": "bellsoft",
+    "version": "13"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk13-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "13",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-01",
+    "md5": "f2d51b62a9f03e29a6843adad01bee9a",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "4cd52bd12a20bef32dd11f195113a119c4ccb506",
+    "sha256": "c73e203b538582a0fcbdb1cb97afe711f41585f50c5b6c1af57a68afd1a6e39f",
+    "sha512": "806ae2dc78ae9f4e50104131e6e4a315b7d0ec72f1de341379d9f67f7e9c7d1de1663fee947f24dd65966cd7e03299cf068b6ac7169f51e64c3d58ffc277b175",
+    "size": 212319153,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "13"
   }

@@ -2,6 +2,27 @@
   {
     "architecture": "loong64",
     "distro": "debian",
+    "features": [ ],
+    "file_type": "deb",
+    "filename": "openjdk-21-jre_21.0.13.1+2-1_loong64.deb",
+    "image_type": "jre",
+    "java_version": "21.0.13.1+2",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-21",
+    "md5": "e0be15bf6eaa83d0f74442e19a8c926b",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "782c745fc685e7e5d87d39cebfe97844e189e5dc",
+    "sha256": "32447c57fc2b48042e6d7891a75a44e105dffa56b2f1d05df516e5b3af371631",
+    "sha512": "f065a80372d81759ee3a53289cc6f95fb7e79691baad445eab0eb271d50b4bd322d7c27be68eeea89eb206b672bbb9b166788f059bd58205a7386b1950cdf2b2",
+    "size": 203964,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre_21.0.13.1+2-1_loong64.deb",
+    "vendor": "debian",
+    "version": "21.0.13.1+2-1"
+  },
+  {
+    "architecture": "loong64",
+    "distro": "debian",
     "features": [
       "headless"
     ],
@@ -25,23 +46,26 @@
   {
     "architecture": "loong64",
     "distro": "debian",
-    "features": [ ],
+    "features": [
+      "headless"
+    ],
     "file_type": "deb",
-    "filename": "openjdk-21-jre_21.0.13.1+2-1_loong64.deb",
+    "filename": "openjdk-21-jre-headless_21.0.13.0.3+1-1_loong64.deb",
     "image_type": "jre",
-    "java_version": "21.0.13.1+2",
+    "java_version": "21.0.13.0.3+1-1-Debian",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-11-21",
-    "md5": "e0be15bf6eaa83d0f74442e19a8c926b",
+    "last_verified": "2026-11-01",
+    "md5": "642bff8fde1c06e0ec47a7326d0dec40",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "782c745fc685e7e5d87d39cebfe97844e189e5dc",
-    "sha256": "32447c57fc2b48042e6d7891a75a44e105dffa56b2f1d05df516e5b3af371631",
-    "sha512": "f065a80372d81759ee3a53289cc6f95fb7e79691baad445eab0eb271d50b4bd322d7c27be68eeea89eb206b672bbb9b166788f059bd58205a7386b1950cdf2b2",
-    "size": 203964,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre_21.0.13.1+2-1_loong64.deb",
+    "sha1": "4caffde70e2c1e71fa3084257d395fd23fdd3cd8",
+    "sha256": "f91dfddf87492319489b2c2555c61f58e2d41e3047b703c7fb0c1a7da293688e",
+    "sha512": "30f153f1e2dd83d380844882af55f96ea9ccc20d2f55173aaf5465309d3436119cc470158894fed893d589d9c4c6421c912a588b80441c0f9eccf8ca6df729ee",
+    "size": 37059596,
+    "unlisted_since": "2026-12-08",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.13.0.3+1-1_loong64.deb",
     "vendor": "debian",
-    "version": "21.0.13.1+2-1"
+    "version": "21.0.13.0.3+1-1"
   },
   {
     "architecture": "loong64",
@@ -62,30 +86,6 @@
     "size": 204512,
     "unlisted_since": "2026-12-08",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre_21.0.13.0.3+1-1_loong64.deb",
-    "vendor": "debian",
-    "version": "21.0.13.0.3+1-1"
-  },
-  {
-    "architecture": "loong64",
-    "distro": "debian",
-    "features": [
-      "headless"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-21-jre-headless_21.0.13.0.3+1-1_loong64.deb",
-    "image_type": "jre",
-    "java_version": "21.0.13.0.3+1-1-Debian",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-01",
-    "md5": "642bff8fde1c06e0ec47a7326d0dec40",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "4caffde70e2c1e71fa3084257d395fd23fdd3cd8",
-    "sha256": "f91dfddf87492319489b2c2555c61f58e2d41e3047b703c7fb0c1a7da293688e",
-    "sha512": "30f153f1e2dd83d380844882af55f96ea9ccc20d2f55173aaf5465309d3436119cc470158894fed893d589d9c4c6421c912a588b80441c0f9eccf8ca6df729ee",
-    "size": 37059596,
-    "unlisted_since": "2026-12-08",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.13.0.3+1-1_loong64.deb",
     "vendor": "debian",
     "version": "21.0.13.0.3+1-1"
   },

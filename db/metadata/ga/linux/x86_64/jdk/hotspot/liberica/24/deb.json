@@ -25,6 +25,31 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
+    "features": [
+      "libericafx",
+      "minimal-vm",
+      "javafx"
+    ],
+    "file_type": "deb",
+    "filename": "bellsoft-jdk24.0.2+12-linux-amd64-full.deb",
+    "image_type": "jdk",
+    "java_version": "24.0.2+12",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-02",
+    "md5": "9d426a6c93839ab82bcbb85a897a43ae",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "652208fc3178fa782ee901a9bd6c16285cedaff8",
+    "sha256": "2f916ff8bde294421c391a170ae9ef65e0899c4db9cdded9164e4c2560ff0c44",
+    "sha512": "a5d882831330cbb0bb0bbf9487ea3a5bc80ce4585f083a4aa27de552b07a8311be09b1b27d20c4f2825fe77fd1797457fb331fc5bc7ccb4ef682d527e1196223",
+    "size": 324340748,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.2+12/bellsoft-jdk24.0.2+12-linux-amd64-full.deb",
+    "vendor": "bellsoft",
+    "version": "24.0.2+12"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
     "features": [ ],
     "file_type": "deb",
     "filename": "bellsoft-jdk24.0.2+12-linux-amd64.deb",
@@ -47,26 +72,24 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
-      "libericafx",
-      "minimal-vm",
-      "javafx"
+      "lite"
     ],
     "file_type": "deb",
-    "filename": "bellsoft-jdk24.0.2+12-linux-amd64-full.deb",
+    "filename": "bellsoft-jdk24.0.1+11-linux-amd64-lite.deb",
     "image_type": "jdk",
-    "java_version": "24.0.2+12",
+    "java_version": "24.0.1+11",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-02",
-    "md5": "9d426a6c93839ab82bcbb85a897a43ae",
+    "last_verified": "2026-09-08",
+    "md5": "bafacb0bc07066fc937b90213da0e0d8",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "652208fc3178fa782ee901a9bd6c16285cedaff8",
-    "sha256": "2f916ff8bde294421c391a170ae9ef65e0899c4db9cdded9164e4c2560ff0c44",
-    "sha512": "a5d882831330cbb0bb0bbf9487ea3a5bc80ce4585f083a4aa27de552b07a8311be09b1b27d20c4f2825fe77fd1797457fb331fc5bc7ccb4ef682d527e1196223",
-    "size": 324340748,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.2+12/bellsoft-jdk24.0.2+12-linux-amd64-full.deb",
+    "sha1": "fd2e84a8954c03c50e8a10606d8b08c2073130b5",
+    "sha256": "941e3a72948660911dac7921efd8b1751a99281833b1b9c001750bdd939891d1",
+    "sha512": "b7d7428d242634ae55ca32e2cc0fa3fb0c8c09984803383173b6b57b1bf501061f04e0af8330b9635afb4e1eb2b9064196322d0f6eb830b673dd3057edfdd8ec",
+    "size": 77314016,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.1+11/bellsoft-jdk24.0.1+11-linux-amd64-lite.deb",
     "vendor": "bellsoft",
-    "version": "24.0.2+12"
+    "version": "24.0.1+11"
   },
   {
     "architecture": "x86_64",
@@ -117,29 +140,6 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "deb",
-    "filename": "bellsoft-jdk24.0.1+11-linux-amd64-lite.deb",
-    "image_type": "jdk",
-    "java_version": "24.0.1+11",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "bafacb0bc07066fc937b90213da0e0d8",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "fd2e84a8954c03c50e8a10606d8b08c2073130b5",
-    "sha256": "941e3a72948660911dac7921efd8b1751a99281833b1b9c001750bdd939891d1",
-    "sha512": "b7d7428d242634ae55ca32e2cc0fa3fb0c8c09984803383173b6b57b1bf501061f04e0af8330b9635afb4e1eb2b9064196322d0f6eb830b673dd3057edfdd8ec",
-    "size": 77314016,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.1+11/bellsoft-jdk24.0.1+11-linux-amd64-lite.deb",
-    "vendor": "bellsoft",
-    "version": "24.0.1+11"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
     "features": [ ],
     "file_type": "deb",
     "filename": "bellsoft-jdk24+37-linux-amd64.deb",
@@ -155,29 +155,6 @@
     "sha512": "4c0bde122f76c49c080cfc327f148b9fc799734383c55ba8ab84e0afce9b780be15528d0a708557449cb91e105229fff61ebaf1ee8e4f30fafd366891156ae50",
     "size": 218457728,
     "url": "https://github.com/bell-sw/Liberica/releases/download/24+37/bellsoft-jdk24+37-linux-amd64.deb",
-    "vendor": "bellsoft",
-    "version": "24+37"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "deb",
-    "filename": "bellsoft-jdk24+37-linux-amd64-lite.deb",
-    "image_type": "jdk",
-    "java_version": "24+37",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-09",
-    "md5": "26d33fd10ad424acac463c333559f6f7",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "f745992f0d555edf4c528487408ce169ff433f87",
-    "sha256": "53efe16f3afe6dcd8fe4afb41656a977bb80ff93607632bef5e80b5e5a44b0e7",
-    "sha512": "183d7b91e66f36d6b73ae896acfdcae527be53b40e86899cbdd69dae30126e7a7aace974b06ba9b883eae9ca50c9395801fa7bdf09f3c12bdf723f497234f5ce",
-    "size": 77266620,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/24+37/bellsoft-jdk24+37-linux-amd64-lite.deb",
     "vendor": "bellsoft",
     "version": "24+37"
   },
@@ -203,6 +180,29 @@
     "sha512": "f5dee9a16f7621d7406b909dfecd79b33abd2566dc938192a49cc1e91570ee9f8a71e7e04b26f91e768e2a2d39515bcdf400ade6d250d28ad47cc3d2794a7312",
     "size": 321434752,
     "url": "https://github.com/bell-sw/Liberica/releases/download/24+37/bellsoft-jdk24+37-linux-amd64-full.deb",
+    "vendor": "bellsoft",
+    "version": "24+37"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "deb",
+    "filename": "bellsoft-jdk24+37-linux-amd64-lite.deb",
+    "image_type": "jdk",
+    "java_version": "24+37",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-09",
+    "md5": "26d33fd10ad424acac463c333559f6f7",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "f745992f0d555edf4c528487408ce169ff433f87",
+    "sha256": "53efe16f3afe6dcd8fe4afb41656a977bb80ff93607632bef5e80b5e5a44b0e7",
+    "sha512": "183d7b91e66f36d6b73ae896acfdcae527be53b40e86899cbdd69dae30126e7a7aace974b06ba9b883eae9ca50c9395801fa7bdf09f3c12bdf723f497234f5ce",
+    "size": 77266620,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/24+37/bellsoft-jdk24+37-linux-amd64-lite.deb",
     "vendor": "bellsoft",
     "version": "24+37"
   }

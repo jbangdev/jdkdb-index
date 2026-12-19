@@ -3,6 +3,31 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "liberica",
     "features": [
+      "libericafx",
+      "minimal-vm",
+      "javafx"
+    ],
+    "file_type": "deb",
+    "filename": "bellsoft-jdk23.0.2+9-linux-arm32-vfp-hflt-full.deb",
+    "image_type": "jdk",
+    "java_version": "23.0.2+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-04",
+    "md5": "32ece3dafe9df7fe29591e08bbb64917",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "ad322f61900368a79a5d276a26a82f863a1c8a89",
+    "sha256": "cb67f33f536d77f8fa88bd2766ab5fae78c3d4f07a07a2e9bb74fb53ed8f5dfb",
+    "sha512": "2c222196eea78ed73535192be1a8352e9aa061d6906f4e4a4a5a138a59af29f75cd291351babca8ca4a005250d509d84f31983fd8f1100370688729deb679bb6",
+    "size": 207017416,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-arm32-vfp-hflt-full.deb",
+    "vendor": "bellsoft",
+    "version": "23.0.2+9"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "liberica",
+    "features": [
       "lite"
     ],
     "file_type": "deb",
@@ -47,26 +72,24 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "liberica",
     "features": [
-      "libericafx",
-      "minimal-vm",
-      "javafx"
+      "lite"
     ],
     "file_type": "deb",
-    "filename": "bellsoft-jdk23.0.2+9-linux-arm32-vfp-hflt-full.deb",
+    "filename": "bellsoft-jdk23.0.1+13-linux-arm32-vfp-hflt-lite.deb",
     "image_type": "jdk",
-    "java_version": "23.0.2+9",
+    "java_version": "23.0.1+13",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-04",
-    "md5": "32ece3dafe9df7fe29591e08bbb64917",
+    "last_verified": "2026-09-05",
+    "md5": "092c88682677ac9b57d6e5d34dade360",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "ad322f61900368a79a5d276a26a82f863a1c8a89",
-    "sha256": "cb67f33f536d77f8fa88bd2766ab5fae78c3d4f07a07a2e9bb74fb53ed8f5dfb",
-    "sha512": "2c222196eea78ed73535192be1a8352e9aa061d6906f4e4a4a5a138a59af29f75cd291351babca8ca4a005250d509d84f31983fd8f1100370688729deb679bb6",
-    "size": 207017416,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-arm32-vfp-hflt-full.deb",
+    "sha1": "1d76f766f009b3978511a37c6b3224d5dae43846",
+    "sha256": "a7667c8341361b39a55c6a8708ec2dea7356d2c4bb0800f34fffad01e53c0ef9",
+    "sha512": "6997940197aaf2128aff63fe060332c61afb54ccdcd9e84acefb583326e3426dd104fc9ebffb495a10734821f4f41f4c17f62db79c531db2c4a9189db8886374",
+    "size": 75187736,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-arm32-vfp-hflt-lite.deb",
     "vendor": "bellsoft",
-    "version": "23.0.2+9"
+    "version": "23.0.1+13"
   },
   {
     "architecture": "arm32-vfp-hflt",
@@ -90,29 +113,6 @@
     "sha512": "0567b2a4fcf30d4c62da3883ba8d163094e264f3c04c99dda1ee9579a1971bc4e6274bf3a890a38ce3112198373b008f8a379bc96da5bc383c3e4345f68dbaec",
     "size": 206999480,
     "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-arm32-vfp-hflt-full.deb",
-    "vendor": "bellsoft",
-    "version": "23.0.1+13"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "deb",
-    "filename": "bellsoft-jdk23.0.1+13-linux-arm32-vfp-hflt-lite.deb",
-    "image_type": "jdk",
-    "java_version": "23.0.1+13",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "092c88682677ac9b57d6e5d34dade360",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "1d76f766f009b3978511a37c6b3224d5dae43846",
-    "sha256": "a7667c8341361b39a55c6a8708ec2dea7356d2c4bb0800f34fffad01e53c0ef9",
-    "sha512": "6997940197aaf2128aff63fe060332c61afb54ccdcd9e84acefb583326e3426dd104fc9ebffb495a10734821f4f41f4c17f62db79c531db2c4a9189db8886374",
-    "size": 75187736,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-arm32-vfp-hflt-lite.deb",
     "vendor": "bellsoft",
     "version": "23.0.1+13"
   },

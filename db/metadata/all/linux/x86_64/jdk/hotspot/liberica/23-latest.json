@@ -2,6 +2,27 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
+    "features": [ ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk23.0.2+9-linux-amd64.tar.gz",
+    "image_type": "jdk",
+    "java_version": "23.0.2+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-11",
+    "md5": "6dc275a2a550a855244d90161dabd298",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "1d82dbb02d9afa7bf7816c2681606862187e77af",
+    "sha256": "ab9835b604b3951663584e89f8515e6563a9cbcf5a6b0fc83098874ff94d168f",
+    "sha512": "6100799846548a4abd60fa874bc3dad6f7eb8203a1bbed17aeec6114cffbbfdb5f228c75272b66521e596f7f1eb06e87c1f57cd517fe7be261093bdea6981c52",
+    "size": 238257097,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-amd64.tar.gz",
+    "vendor": "bellsoft",
+    "version": "23.0.2+9"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
     "features": [
       "libericafx",
       "minimal-vm",
@@ -27,27 +48,6 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [ ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk23.0.2+9-linux-amd64.tar.gz",
-    "image_type": "jdk",
-    "java_version": "23.0.2+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-11",
-    "md5": "6dc275a2a550a855244d90161dabd298",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "1d82dbb02d9afa7bf7816c2681606862187e77af",
-    "sha256": "ab9835b604b3951663584e89f8515e6563a9cbcf5a6b0fc83098874ff94d168f",
-    "sha512": "6100799846548a4abd60fa874bc3dad6f7eb8203a1bbed17aeec6114cffbbfdb5f228c75272b66521e596f7f1eb06e87c1f57cd517fe7be261093bdea6981c52",
-    "size": 238257097,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-amd64.tar.gz",
-    "vendor": "bellsoft",
-    "version": "23.0.2+9"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
     "features": [
       "lite"
     ],
@@ -65,31 +65,6 @@
     "sha512": "e960e54c187a8d8a59869a32fe433d55edf51764bf9496546eef9e1060c249b0c6458c26d908bf1cd975211c60ecae5a95a688f9997e167e06c3de31e24f88ed",
     "size": 81665683,
     "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-amd64-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "23.0.2+9"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "libericafx",
-      "minimal-vm",
-      "javafx"
-    ],
-    "file_type": "rpm",
-    "filename": "bellsoft-jdk23.0.2+9-linux-amd64-full.rpm",
-    "image_type": "jdk",
-    "java_version": "23.0.2+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-03",
-    "md5": "2aa9d6fda8711b00202c7a08d02bcefb",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "efc410785f3d31666d5be394d68e0517953c3604",
-    "sha256": "9c2898e9eb6fd774ba62c6454ed6bae8b86eaffaf2782edcea04717f50966e52",
-    "sha512": "b9684caa54ee6067a0b5946e9df2ddd22d0038bc6d5b2f35a9283798d2f95ff30229b34ebd15552e2caad5cc817ccb76c87181b24b3229929daf39c4ba9fbac4",
-    "size": 320834164,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-amd64-full.rpm",
     "vendor": "bellsoft",
     "version": "23.0.2+9"
   },
@@ -141,6 +116,56 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "libericafx",
+      "minimal-vm",
+      "javafx"
+    ],
+    "file_type": "rpm",
+    "filename": "bellsoft-jdk23.0.2+9-linux-amd64-full.rpm",
+    "image_type": "jdk",
+    "java_version": "23.0.2+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-03",
+    "md5": "2aa9d6fda8711b00202c7a08d02bcefb",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "efc410785f3d31666d5be394d68e0517953c3604",
+    "sha256": "9c2898e9eb6fd774ba62c6454ed6bae8b86eaffaf2782edcea04717f50966e52",
+    "sha512": "b9684caa54ee6067a0b5946e9df2ddd22d0038bc6d5b2f35a9283798d2f95ff30229b34ebd15552e2caad5cc817ccb76c87181b24b3229929daf39c4ba9fbac4",
+    "size": 320834164,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-amd64-full.rpm",
+    "vendor": "bellsoft",
+    "version": "23.0.2+9"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "libericafx",
+      "minimal-vm",
+      "javafx"
+    ],
+    "file_type": "deb",
+    "filename": "bellsoft-jdk23.0.2+9-linux-amd64-full.deb",
+    "image_type": "jdk",
+    "java_version": "23.0.2+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-08",
+    "md5": "fefa26cf724e4e86d7d824a866bb0da0",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "8261b9ff5ccf21f9c05facf2ce3bfce0ac383b47",
+    "sha256": "53972d9daefe51fa7dd7fe3528af08a79dfb71c8a8e55075609b3d6bd72690c1",
+    "sha512": "d3e26e51a00be84009ec0de93a46db3e80f5e9d4a53fb8621da5c8b4ec81a32e586c296dfa6fa48a3ec89462102f1f163df2d0d434f8d6daeccd61d6e4c1d850",
+    "size": 305858504,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-amd64-full.deb",
+    "vendor": "bellsoft",
+    "version": "23.0.2+9"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite"
     ],
     "file_type": "deb",
@@ -178,31 +203,6 @@
     "sha512": "436116ab801c6724d02185d8a15abb915d11752a5b0da3a1544f31b723308be6068011bb7533199ac0164dd0e3edd546d7d646bac9aab4d1339c54142e8bc6f5",
     "size": 204252828,
     "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-amd64.deb",
-    "vendor": "bellsoft",
-    "version": "23.0.2+9"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "libericafx",
-      "minimal-vm",
-      "javafx"
-    ],
-    "file_type": "deb",
-    "filename": "bellsoft-jdk23.0.2+9-linux-amd64-full.deb",
-    "image_type": "jdk",
-    "java_version": "23.0.2+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "fefa26cf724e4e86d7d824a866bb0da0",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "8261b9ff5ccf21f9c05facf2ce3bfce0ac383b47",
-    "sha256": "53972d9daefe51fa7dd7fe3528af08a79dfb71c8a8e55075609b3d6bd72690c1",
-    "sha512": "d3e26e51a00be84009ec0de93a46db3e80f5e9d4a53fb8621da5c8b4ec81a32e586c296dfa6fa48a3ec89462102f1f163df2d0d434f8d6daeccd61d6e4c1d850",
-    "size": 305858504,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-amd64-full.deb",
     "vendor": "bellsoft",
     "version": "23.0.2+9"
   }

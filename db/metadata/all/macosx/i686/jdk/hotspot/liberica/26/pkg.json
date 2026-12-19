@@ -2,6 +2,27 @@
   {
     "architecture": "i686",
     "distro": "liberica",
+    "features": [ ],
+    "file_type": "pkg",
+    "filename": "bellsoft-jdk26.0.2.1+1-macos-amd64.pkg",
+    "image_type": "jdk",
+    "java_version": "26.0.2.1+1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-17",
+    "md5": "48bb1a83962d17354c3f25f6202d1898",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "e163523b9ead8efe83e57e78d4bf14b8533a3002",
+    "sha256": "2209428472480df1cdc837b8bf4a6acf6dace6ff7e7effa7ae9b4268d7ea5f48",
+    "sha512": "935a0fec53a49294a0232bd0b6b081fe69d44f1ef3dc8fe13a3ccf745bad0d5d4e72df635ce2bb937a79339fb89538fc8622f4f0a2d970a760a1fc817b9b4493",
+    "size": 253580386,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2.1+1/bellsoft-jdk26.0.2.1+1-macos-amd64.pkg",
+    "vendor": "bellsoft",
+    "version": "26.0.2.1+1"
+  },
+  {
+    "architecture": "i686",
+    "distro": "liberica",
     "features": [
       "lite"
     ],
@@ -48,23 +69,25 @@
   {
     "architecture": "i686",
     "distro": "liberica",
-    "features": [ ],
+    "features": [
+      "lite"
+    ],
     "file_type": "pkg",
-    "filename": "bellsoft-jdk26.0.2.1+1-macos-amd64.pkg",
+    "filename": "bellsoft-jdk26.0.2+13-macos-amd64-lite.pkg",
     "image_type": "jdk",
-    "java_version": "26.0.2.1+1",
+    "java_version": "26.0.2+13",
     "jvm_impl": "hotspot",
     "last_verified": "2026-09-17",
-    "md5": "48bb1a83962d17354c3f25f6202d1898",
+    "md5": "1e662fa6905260bc686a30505018a81b",
     "os": "macosx",
     "release_type": "ga",
-    "sha1": "e163523b9ead8efe83e57e78d4bf14b8533a3002",
-    "sha256": "2209428472480df1cdc837b8bf4a6acf6dace6ff7e7effa7ae9b4268d7ea5f48",
-    "sha512": "935a0fec53a49294a0232bd0b6b081fe69d44f1ef3dc8fe13a3ccf745bad0d5d4e72df635ce2bb937a79339fb89538fc8622f4f0a2d970a760a1fc817b9b4493",
-    "size": 253580386,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2.1+1/bellsoft-jdk26.0.2.1+1-macos-amd64.pkg",
+    "sha1": "8c649025394bfd3cc13ba88b04755fd5a6d1f9f2",
+    "sha256": "f451526d5ff9db703a82331fe553c89479ba1744a8a929e1b6496157214fdd1d",
+    "sha512": "e4885945ff9ccb8e9ebd9a7da50307a1b1b57d0f1d57289ef6fd3c75464496c8d0a4f55d6a2fdf7591ce18fd6412a67522f763eebe96ac6f5c7ad62b8ad05436",
+    "size": 83942872,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2+13/bellsoft-jdk26.0.2+13-macos-amd64-lite.pkg",
     "vendor": "bellsoft",
-    "version": "26.0.2.1+1"
+    "version": "26.0.2+13"
   },
   {
     "architecture": "i686",
@@ -92,29 +115,6 @@
   {
     "architecture": "i686",
     "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "pkg",
-    "filename": "bellsoft-jdk26.0.2+13-macos-amd64-lite.pkg",
-    "image_type": "jdk",
-    "java_version": "26.0.2+13",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-17",
-    "md5": "1e662fa6905260bc686a30505018a81b",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "8c649025394bfd3cc13ba88b04755fd5a6d1f9f2",
-    "sha256": "f451526d5ff9db703a82331fe553c89479ba1744a8a929e1b6496157214fdd1d",
-    "sha512": "e4885945ff9ccb8e9ebd9a7da50307a1b1b57d0f1d57289ef6fd3c75464496c8d0a4f55d6a2fdf7591ce18fd6412a67522f763eebe96ac6f5c7ad62b8ad05436",
-    "size": 83942872,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2+13/bellsoft-jdk26.0.2+13-macos-amd64-lite.pkg",
-    "vendor": "bellsoft",
-    "version": "26.0.2+13"
-  },
-  {
-    "architecture": "i686",
-    "distro": "liberica",
     "features": [ ],
     "file_type": "pkg",
     "filename": "bellsoft-jdk26.0.2+13-macos-amd64.pkg",
@@ -132,6 +132,29 @@
     "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.2+13/bellsoft-jdk26.0.2+13-macos-amd64.pkg",
     "vendor": "bellsoft",
     "version": "26.0.2+13"
+  },
+  {
+    "architecture": "i686",
+    "distro": "liberica",
+    "features": [
+      "javafx"
+    ],
+    "file_type": "pkg",
+    "filename": "bellsoft-jdk26.0.1+10-macos-amd64-full.pkg",
+    "image_type": "jdk",
+    "java_version": "26.0.1+10",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-17",
+    "md5": "5c032fc472a60d5b4e70043c7e2641d4",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "8ccbf91451ca79fd03fba53c4ff4fb79ef182da2",
+    "sha256": "26143beb260a7ce8e4c9381ed6286aaf549866608d80e2530edd914f3f0f7f26",
+    "sha512": "40d6a3a2b4ddb6ad0a7140b7a65d6cdc2cd3996537ac91513f4954a517ed160e2df98d1b7e7c5988f4c55c0a4aca8c6476a751daeedfcf827d0e4d3e400bb477",
+    "size": 369356233,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.1+10/bellsoft-jdk26.0.1+10-macos-amd64-full.pkg",
+    "vendor": "bellsoft",
+    "version": "26.0.1+10"
   },
   {
     "architecture": "i686",
@@ -181,52 +204,6 @@
     "architecture": "i686",
     "distro": "liberica",
     "features": [
-      "javafx"
-    ],
-    "file_type": "pkg",
-    "filename": "bellsoft-jdk26.0.1+10-macos-amd64-full.pkg",
-    "image_type": "jdk",
-    "java_version": "26.0.1+10",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-17",
-    "md5": "5c032fc472a60d5b4e70043c7e2641d4",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "8ccbf91451ca79fd03fba53c4ff4fb79ef182da2",
-    "sha256": "26143beb260a7ce8e4c9381ed6286aaf549866608d80e2530edd914f3f0f7f26",
-    "sha512": "40d6a3a2b4ddb6ad0a7140b7a65d6cdc2cd3996537ac91513f4954a517ed160e2df98d1b7e7c5988f4c55c0a4aca8c6476a751daeedfcf827d0e4d3e400bb477",
-    "size": 369356233,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/26.0.1+10/bellsoft-jdk26.0.1+10-macos-amd64-full.pkg",
-    "vendor": "bellsoft",
-    "version": "26.0.1+10"
-  },
-  {
-    "architecture": "i686",
-    "distro": "liberica",
-    "features": [
-      "javafx"
-    ],
-    "file_type": "pkg",
-    "filename": "bellsoft-jdk26+37-macos-amd64-full.pkg",
-    "image_type": "jdk",
-    "java_version": "26+37",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-17",
-    "md5": "c5b76af0cf6bf75b4d555fd796a7f835",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "ca2183422a1a2b6bccfdbb965c386cf9612564f8",
-    "sha256": "9fed6c4030158f08f3f693992df7b2fc6518afd6cc04ed6793edf6d6c59af2f6",
-    "sha512": "1872d93139f9eebcec6fd1a32a144d36fc4561092b09f49e5dd5bcc8aa266837a89b6d763c599dfff9377314687f0b6caae38b17d403c187af9fa939f0bbb41c",
-    "size": 366886278,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/26+37/bellsoft-jdk26+37-macos-amd64-full.pkg",
-    "vendor": "bellsoft",
-    "version": "26+37"
-  },
-  {
-    "architecture": "i686",
-    "distro": "liberica",
-    "features": [
       "lite"
     ],
     "file_type": "pkg",
@@ -264,6 +241,29 @@
     "sha512": "91e0e2a8f8fe9d94e7c27b9501eda000b051942f9bd97de31b276e7fa6610149cd9bcc8d6736a70e502d04c6f9d6da4cd11297d297642744dc35e710fbb996b9",
     "size": 253791417,
     "url": "https://github.com/bell-sw/Liberica/releases/download/26+37/bellsoft-jdk26+37-macos-amd64.pkg",
+    "vendor": "bellsoft",
+    "version": "26+37"
+  },
+  {
+    "architecture": "i686",
+    "distro": "liberica",
+    "features": [
+      "javafx"
+    ],
+    "file_type": "pkg",
+    "filename": "bellsoft-jdk26+37-macos-amd64-full.pkg",
+    "image_type": "jdk",
+    "java_version": "26+37",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-17",
+    "md5": "c5b76af0cf6bf75b4d555fd796a7f835",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "ca2183422a1a2b6bccfdbb965c386cf9612564f8",
+    "sha256": "9fed6c4030158f08f3f693992df7b2fc6518afd6cc04ed6793edf6d6c59af2f6",
+    "sha512": "1872d93139f9eebcec6fd1a32a144d36fc4561092b09f49e5dd5bcc8aa266837a89b6d763c599dfff9377314687f0b6caae38b17d403c187af9fa939f0bbb41c",
+    "size": 366886278,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/26+37/bellsoft-jdk26+37-macos-amd64-full.pkg",
     "vendor": "bellsoft",
     "version": "26+37"
   }

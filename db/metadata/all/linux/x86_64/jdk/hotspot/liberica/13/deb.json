@@ -24,29 +24,6 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
-      "lite"
-    ],
-    "file_type": "deb",
-    "filename": "bellsoft-jdk13.0.2+9-linux-amd64-lite.deb",
-    "image_type": "jdk",
-    "java_version": "13.0.2+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-06",
-    "md5": "5fb38fded27696e8e39f7fe2c662c4e1",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "3ce0746c2e6e5939e8728ef9625b9d551b53b56e",
-    "sha256": "8aead6f797e6e989c496e3b89be976bf3cdcffad404b99c3fa6c1e189bb67c0e",
-    "sha512": "616620fecd8179896f29cc9f4dfb8c0b5bdff5f62276a7f6de927dcd4932bc5198722fcd7da1071a47768e5d176c7e845388731e5cfe9754f6168723aef92987",
-    "size": 74138450,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.2+9/bellsoft-jdk13.0.2+9-linux-amd64-lite.deb",
-    "vendor": "bellsoft",
-    "version": "13.0.2+9"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
       "libericafx",
       "minimal-vm",
       "javafx"
@@ -65,6 +42,29 @@
     "sha512": "3b6a2b83c37a213ffd66c5a9873d02b71879837475d8ba5d4f01687b23cab3e4ff3b09ddbd25298e2397029e4ff5f1df9016326ca6e0017aaf62e4d4ce76a9a6",
     "size": 259720888,
     "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.2+9/bellsoft-jdk13.0.2+9-linux-amd64-full.deb",
+    "vendor": "bellsoft",
+    "version": "13.0.2+9"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "deb",
+    "filename": "bellsoft-jdk13.0.2+9-linux-amd64-lite.deb",
+    "image_type": "jdk",
+    "java_version": "13.0.2+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-06",
+    "md5": "5fb38fded27696e8e39f7fe2c662c4e1",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "3ce0746c2e6e5939e8728ef9625b9d551b53b56e",
+    "sha256": "8aead6f797e6e989c496e3b89be976bf3cdcffad404b99c3fa6c1e189bb67c0e",
+    "sha512": "616620fecd8179896f29cc9f4dfb8c0b5bdff5f62276a7f6de927dcd4932bc5198722fcd7da1071a47768e5d176c7e845388731e5cfe9754f6168723aef92987",
+    "size": 74138450,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.2+9/bellsoft-jdk13.0.2+9-linux-amd64-lite.deb",
     "vendor": "bellsoft",
     "version": "13.0.2+9"
   },
@@ -115,6 +115,27 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
+    "features": [ ],
+    "file_type": "deb",
+    "filename": "bellsoft-jdk13.0.1-linux-amd64.deb",
+    "image_type": "jdk",
+    "java_version": "13.0.1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-08",
+    "md5": "6475abe98fdd76253f93103e77cb6490",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "7701b85ce766c5a4869adefb59a1f42e82fd1325",
+    "sha256": "39df6f8e5daedce72d24cbff3b34d32941d1bb6459ded596fbbcf330ceb49d15",
+    "sha512": "10ab30d32ae53d93b6906eae0bd7dda8d02c87b8bd3acabdd1844a77e7a42ee47fd11991ac23375597c1bfcece01ac394d8811e8070eda81ee2b7eb37a8ba708",
+    "size": 255875536,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.1/bellsoft-jdk13.0.1-linux-amd64.deb",
+    "vendor": "bellsoft",
+    "version": "13.0.1"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
     "features": [
       "lite"
     ],
@@ -138,23 +159,25 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [ ],
+    "features": [
+      "lite"
+    ],
     "file_type": "deb",
-    "filename": "bellsoft-jdk13.0.1-linux-amd64.deb",
+    "filename": "bellsoft-jdk13-linux-amd64-lite.deb",
     "image_type": "jdk",
-    "java_version": "13.0.1",
+    "java_version": "13",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "6475abe98fdd76253f93103e77cb6490",
+    "last_verified": "2026-09-01",
+    "md5": "ec0e10d9108f05d99d7794b00591b96b",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "7701b85ce766c5a4869adefb59a1f42e82fd1325",
-    "sha256": "39df6f8e5daedce72d24cbff3b34d32941d1bb6459ded596fbbcf330ceb49d15",
-    "sha512": "10ab30d32ae53d93b6906eae0bd7dda8d02c87b8bd3acabdd1844a77e7a42ee47fd11991ac23375597c1bfcece01ac394d8811e8070eda81ee2b7eb37a8ba708",
-    "size": 255875536,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.1/bellsoft-jdk13.0.1-linux-amd64.deb",
+    "sha1": "6668c1c3463536396973cd3d4cb5bf2edeb846bc",
+    "sha256": "21ebfb476a45447c169bad172a40ed335b305809e36f7f9bdc67091e863a8f70",
+    "sha512": "d3909679badec91ef102420396a370a4666ea3714c3251f96abe61d56b4ac4d6e25b29c357d120a5a95796b3f981dac64d37e8eb12917889a56ceadefad5867e",
+    "size": 73816540,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-linux-amd64-lite.deb",
     "vendor": "bellsoft",
-    "version": "13.0.1"
+    "version": "13"
   },
   {
     "architecture": "x86_64",
@@ -174,29 +197,6 @@
     "sha512": "5112c2a4ba67d9da4a8bf4700d9361c33dab6762a83e0a029793dcde4ff1d122c86098ae8b8776b1b384e823f03840610c25c50fa66feb89b28fe76daad7c5a5",
     "size": 255275054,
     "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-linux-amd64.deb",
-    "vendor": "bellsoft",
-    "version": "13"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "deb",
-    "filename": "bellsoft-jdk13-linux-amd64-lite.deb",
-    "image_type": "jdk",
-    "java_version": "13",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-01",
-    "md5": "ec0e10d9108f05d99d7794b00591b96b",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "6668c1c3463536396973cd3d4cb5bf2edeb846bc",
-    "sha256": "21ebfb476a45447c169bad172a40ed335b305809e36f7f9bdc67091e863a8f70",
-    "sha512": "d3909679badec91ef102420396a370a4666ea3714c3251f96abe61d56b4ac4d6e25b29c357d120a5a95796b3f981dac64d37e8eb12917889a56ceadefad5867e",
-    "size": 73816540,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-linux-amd64-lite.deb",
     "vendor": "bellsoft",
     "version": "13"
   }
