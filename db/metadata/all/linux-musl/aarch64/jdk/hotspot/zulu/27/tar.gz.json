@@ -27,6 +27,31 @@
     "architecture": "aarch64",
     "distro": "zulu",
     "features": [
+      "crac",
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "zulu27.30.201-ca-crac-jdk27.0.1.1-linux_musl_aarch64.tar.gz",
+    "image_type": "jdk",
+    "java_version": "27.0.1.1+4",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-22",
+    "md5": "85139480ccbbaece804ae6298984892f",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "4b36e1294f2799b204312705744ff5ff1edf88f8",
+    "sha256": "bff2613824599187597741e44bec04ed320482f429b2a372d7c6dfe3b3319024",
+    "sha512": "8b9c34ad8254324986e8a46c54dc5f64422e16447d35c70045b6bf863cda0a1968b7eb3d68d901c614f7a369bdb04fbdcfe4baca6a892fae9b57d85bc8f97995",
+    "size": 241673084,
+    "unlisted_since": "2026-11-26",
+    "url": "https://static.azul.com/zulu/bin/zulu27.30.201-ca-crac-jdk27.0.1.1-linux_musl_aarch64.tar.gz",
+    "vendor": "azul",
+    "version": "27.30.201"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "zulu",
+    "features": [
       "musl"
     ],
     "file_type": "tar.gz",
@@ -50,26 +75,24 @@
     "architecture": "aarch64",
     "distro": "zulu",
     "features": [
-      "crac",
       "musl"
     ],
     "file_type": "tar.gz",
-    "filename": "zulu27.30.201-ca-crac-jdk27.0.1.1-linux_musl_aarch64.tar.gz",
+    "filename": "zulu27.30.109-ca-jdk27.0.1.0.3-linux_musl_aarch64.tar.gz",
     "image_type": "jdk",
-    "java_version": "27.0.1.1+4",
+    "java_version": "27.0.1.0.3+1",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-11-22",
-    "md5": "85139480ccbbaece804ae6298984892f",
+    "last_verified": "2026-10-30",
+    "md5": "f64a062b2261c39d26264c91f0a12003",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "4b36e1294f2799b204312705744ff5ff1edf88f8",
-    "sha256": "bff2613824599187597741e44bec04ed320482f429b2a372d7c6dfe3b3319024",
-    "sha512": "8b9c34ad8254324986e8a46c54dc5f64422e16447d35c70045b6bf863cda0a1968b7eb3d68d901c614f7a369bdb04fbdcfe4baca6a892fae9b57d85bc8f97995",
-    "size": 241673084,
-    "unlisted_since": "2026-11-26",
-    "url": "https://static.azul.com/zulu/bin/zulu27.30.201-ca-crac-jdk27.0.1.1-linux_musl_aarch64.tar.gz",
+    "sha1": "6c94889ab006c6079e4187a1d0df848645b25097",
+    "sha256": "ade9c4df26278415a6a5cd4fd2a35ad91e2a5effb8a14d2168c11c60154588b5",
+    "sha512": "445c7d9cae4f9674b099733b910a97d2de4c8070dc95b6e97b0c1161805b05b1b89e369290007561e6d690d884b171565af1d33f58b7bfc5babf26ed3a15fc22",
+    "size": 233315007,
+    "url": "https://static.azul.com/zulu/bin/zulu27.30.109-ca-jdk27.0.1.0.3-linux_musl_aarch64.tar.gz",
     "vendor": "azul",
-    "version": "27.30.201"
+    "version": "27.30.109"
   },
   {
     "architecture": "aarch64",
@@ -102,29 +125,6 @@
       "musl"
     ],
     "file_type": "tar.gz",
-    "filename": "zulu27.30.109-ca-jdk27.0.1.0.3-linux_musl_aarch64.tar.gz",
-    "image_type": "jdk",
-    "java_version": "27.0.1.0.3+1",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-10-30",
-    "md5": "f64a062b2261c39d26264c91f0a12003",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "6c94889ab006c6079e4187a1d0df848645b25097",
-    "sha256": "ade9c4df26278415a6a5cd4fd2a35ad91e2a5effb8a14d2168c11c60154588b5",
-    "sha512": "445c7d9cae4f9674b099733b910a97d2de4c8070dc95b6e97b0c1161805b05b1b89e369290007561e6d690d884b171565af1d33f58b7bfc5babf26ed3a15fc22",
-    "size": 233315007,
-    "url": "https://static.azul.com/zulu/bin/zulu27.30.109-ca-jdk27.0.1.0.3-linux_musl_aarch64.tar.gz",
-    "vendor": "azul",
-    "version": "27.30.109"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "zulu",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
     "filename": "zulu27.30.107-ca-jdk27.0.1-linux_musl_aarch64.tar.gz",
     "image_type": "jdk",
     "java_version": "27.0.1",
@@ -141,29 +141,6 @@
     "url": "https://static.azul.com/zulu/bin/zulu27.30.107-ca-jdk27.0.1-linux_musl_aarch64.tar.gz",
     "vendor": "azul",
     "version": "27.30.107"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "zulu",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "zulu27.28.101-ca-jdk27.0.0-linux_musl_aarch64.tar.gz",
-    "image_type": "jdk",
-    "java_version": "27.0.0",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-17",
-    "md5": "20c070dfcec5912ac925c9cc65d5ae4f",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "1c8993f911130d52313b34d6779fe45a6069b79c",
-    "sha256": "1aeb85a7f7aeae7608d4a1adfaf0768daff224a3bf46933773ea2d3a793b5057",
-    "sha512": "4e239c4f39978460cbeb578b4ff2404e53ff733c71f38a2e1ebbb4d88e1ea72f9bd22c84c9462123d98c26c804f300cb68a547d16c2c4214adf078164acaef45",
-    "size": 233116036,
-    "url": "https://static.azul.com/zulu/bin/zulu27.28.101-ca-jdk27.0.0-linux_musl_aarch64.tar.gz",
-    "vendor": "azul",
-    "version": "27.28.101"
   },
   {
     "architecture": "aarch64",
@@ -186,6 +163,29 @@
     "sha512": "0f45f652c5a2b76e3c38aa47eee19996d0c85b64d5b1faa0ecc218c98dfa3a741c649cebdcc17f526df8c572cd96b5219d546fb0c35eaefa8a28505814c96db6",
     "size": 241342540,
     "url": "https://static.azul.com/zulu/bin/zulu27.28.101-ca-crac-jdk27.0.0-linux_musl_aarch64.tar.gz",
+    "vendor": "azul",
+    "version": "27.28.101"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "zulu",
+    "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "zulu27.28.101-ca-jdk27.0.0-linux_musl_aarch64.tar.gz",
+    "image_type": "jdk",
+    "java_version": "27.0.0",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-17",
+    "md5": "20c070dfcec5912ac925c9cc65d5ae4f",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "1c8993f911130d52313b34d6779fe45a6069b79c",
+    "sha256": "1aeb85a7f7aeae7608d4a1adfaf0768daff224a3bf46933773ea2d3a793b5057",
+    "sha512": "4e239c4f39978460cbeb578b4ff2404e53ff733c71f38a2e1ebbb4d88e1ea72f9bd22c84c9462123d98c26c804f300cb68a547d16c2c4214adf078164acaef45",
+    "size": 233116036,
+    "url": "https://static.azul.com/zulu/bin/zulu27.28.101-ca-jdk27.0.0-linux_musl_aarch64.tar.gz",
     "vendor": "azul",
     "version": "27.28.101"
   }

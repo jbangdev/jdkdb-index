@@ -46,6 +46,27 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
+    "features": [ ],
+    "file_type": "tar.gz",
+    "filename": "zulu16.30.15-ca-jdk16.0.1-macosx_x64.tar.gz",
+    "image_type": "jdk",
+    "java_version": "16.0.1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-06",
+    "md5": "6859c3e1c61550261392237fb00c9325",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "bd853ad01cae6ead26e004215421f323866331fe",
+    "sha256": "1f403942ce9f0ba7bfd3f5e0b2f9cae68fcafd4f08cb048b4fb9d75644b030ca",
+    "sha512": "4e00cd9e8b1638f0ecc46f5a2e6a0ea4609f9a3fc83694f3216c96b4fadc4e4c31a62cb61a967ef371f374faba0f9521d6c9062b1450e9824c8ad4af76ffa140",
+    "size": 206494507,
+    "url": "https://static.azul.com/zulu/bin/zulu16.30.15-ca-jdk16.0.1-macosx_x64.tar.gz",
+    "vendor": "azul",
+    "version": "16.30.15"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "zulu",
     "features": [
       "javafx"
     ],
@@ -69,23 +90,25 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
-    "features": [ ],
+    "features": [
+      "javafx"
+    ],
     "file_type": "tar.gz",
-    "filename": "zulu16.30.15-ca-jdk16.0.1-macosx_x64.tar.gz",
+    "filename": "zulu16.28.11-ca-fx-jdk16.0.0-macosx_x64.tar.gz",
     "image_type": "jdk",
-    "java_version": "16.0.1",
+    "java_version": "16.0.0",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-06",
-    "md5": "6859c3e1c61550261392237fb00c9325",
+    "last_verified": "2026-09-05",
+    "md5": "57b5770b593626f9bd728845e29d247a",
     "os": "macosx",
     "release_type": "ga",
-    "sha1": "bd853ad01cae6ead26e004215421f323866331fe",
-    "sha256": "1f403942ce9f0ba7bfd3f5e0b2f9cae68fcafd4f08cb048b4fb9d75644b030ca",
-    "sha512": "4e00cd9e8b1638f0ecc46f5a2e6a0ea4609f9a3fc83694f3216c96b4fadc4e4c31a62cb61a967ef371f374faba0f9521d6c9062b1450e9824c8ad4af76ffa140",
-    "size": 206494507,
-    "url": "https://static.azul.com/zulu/bin/zulu16.30.15-ca-jdk16.0.1-macosx_x64.tar.gz",
+    "sha1": "61ed10567e31f7b3997dd3da0b2336b6998b212b",
+    "sha256": "6edc405fdb96984cd0081c7d0c2972690040686c18b293e0dec48b1d3f993e02",
+    "sha512": "e21638c2b241ed9683694592ac08ac5e1005bb709cd1e354b87174128bbf7dccd2b7896fd40ad3768ff6677b186bce06df24eb52a3c7a0eefb8fd76beb88a939",
+    "size": 287681701,
+    "url": "https://static.azul.com/zulu/bin/zulu16.28.11-ca-fx-jdk16.0.0-macosx_x64.tar.gz",
     "vendor": "azul",
-    "version": "16.30.15"
+    "version": "16.28.11"
   },
   {
     "architecture": "x86_64",
@@ -105,29 +128,6 @@
     "sha512": "156608e427014a72987aff88b79410234040ade8557029bd0fb80f36883e06815e6c86b1f73da79799ec2e3d522ee34cf55a538a3f61e85e6d8fe88c679d3b53",
     "size": 206457844,
     "url": "https://static.azul.com/zulu/bin/zulu16.28.11-ca-jdk16.0.0-macosx_x64.tar.gz",
-    "vendor": "azul",
-    "version": "16.28.11"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "zulu",
-    "features": [
-      "javafx"
-    ],
-    "file_type": "tar.gz",
-    "filename": "zulu16.28.11-ca-fx-jdk16.0.0-macosx_x64.tar.gz",
-    "image_type": "jdk",
-    "java_version": "16.0.0",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "57b5770b593626f9bd728845e29d247a",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "61ed10567e31f7b3997dd3da0b2336b6998b212b",
-    "sha256": "6edc405fdb96984cd0081c7d0c2972690040686c18b293e0dec48b1d3f993e02",
-    "sha512": "e21638c2b241ed9683694592ac08ac5e1005bb709cd1e354b87174128bbf7dccd2b7896fd40ad3768ff6677b186bce06df24eb52a3c7a0eefb8fd76beb88a939",
-    "size": 287681701,
-    "url": "https://static.azul.com/zulu/bin/zulu16.28.11-ca-fx-jdk16.0.0-macosx_x64.tar.gz",
     "vendor": "azul",
     "version": "16.28.11"
   }

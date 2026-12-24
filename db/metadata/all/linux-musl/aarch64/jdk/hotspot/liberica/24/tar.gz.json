@@ -3,29 +3,6 @@
     "architecture": "aarch64",
     "distro": "liberica",
     "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk24.0.2+12-linux-aarch64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "24.0.2+12",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-06",
-    "md5": "777ca7764ff65b29875e59a7465bb459",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "42f34ce48b66329bb8d2e0530b2ca6746f7c67f2",
-    "sha256": "ef8ba44b18cc710c5bffe6a3a775aa36f99f8341d7456210cc1e2f93b3b90285",
-    "sha512": "80292f5184792c77272a7f42e92f3295568ad40d486bcd4031fe0d9bb050049d8142ddac5ec1195ac4e33454eae62932f750831fe9a45936ecbe3cf157dadb80",
-    "size": 254185794,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.2+12/bellsoft-jdk24.0.2+12-linux-aarch64-musl.tar.gz",
-    "vendor": "bellsoft",
-    "version": "24.0.2+12"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "liberica",
-    "features": [
       "lite",
       "musl"
     ],
@@ -53,21 +30,21 @@
       "musl"
     ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk24.0.1+11-linux-aarch64-musl.tar.gz",
+    "filename": "bellsoft-jdk24.0.2+12-linux-aarch64-musl.tar.gz",
     "image_type": "jdk",
-    "java_version": "24.0.1+11",
+    "java_version": "24.0.2+12",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-09",
-    "md5": "99292b87bb19b21bedf4b35d2062d9b2",
+    "last_verified": "2026-09-06",
+    "md5": "777ca7764ff65b29875e59a7465bb459",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "63c251e94eac61e88adc59d5eb7977431fc5a67d",
-    "sha256": "8c9a2ba7ec229442f82b618216b71ad4b554df7dfa500c7d56c23caa98bbd5c1",
-    "sha512": "29fb10beb416e4e9d2aee2738978098d35ae195a89542b8358d0c1524305c8bea2b48fe1ec5e556a56cb23f1a53b639a45e3c40e801e7e8b87c3730a7443c8bf",
-    "size": 254109467,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.1+11/bellsoft-jdk24.0.1+11-linux-aarch64-musl.tar.gz",
+    "sha1": "42f34ce48b66329bb8d2e0530b2ca6746f7c67f2",
+    "sha256": "ef8ba44b18cc710c5bffe6a3a775aa36f99f8341d7456210cc1e2f93b3b90285",
+    "sha512": "80292f5184792c77272a7f42e92f3295568ad40d486bcd4031fe0d9bb050049d8142ddac5ec1195ac4e33454eae62932f750831fe9a45936ecbe3cf157dadb80",
+    "size": 254185794,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.2+12/bellsoft-jdk24.0.2+12-linux-aarch64-musl.tar.gz",
     "vendor": "bellsoft",
-    "version": "24.0.1+11"
+    "version": "24.0.2+12"
   },
   {
     "architecture": "aarch64",
@@ -90,6 +67,29 @@
     "sha512": "5e56827ae4fa3cb2b14114f24fa59e85463c61268701f768da732b71fe1634f399778ef026af3694685f3b29d0e2c7776254db4bdd847cb433af649675213057",
     "size": 81415710,
     "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.1+11/bellsoft-jdk24.0.1+11-linux-aarch64-musl-lite.tar.gz",
+    "vendor": "bellsoft",
+    "version": "24.0.1+11"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "liberica",
+    "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk24.0.1+11-linux-aarch64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "24.0.1+11",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-09",
+    "md5": "99292b87bb19b21bedf4b35d2062d9b2",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "63c251e94eac61e88adc59d5eb7977431fc5a67d",
+    "sha256": "8c9a2ba7ec229442f82b618216b71ad4b554df7dfa500c7d56c23caa98bbd5c1",
+    "sha512": "29fb10beb416e4e9d2aee2738978098d35ae195a89542b8358d0c1524305c8bea2b48fe1ec5e556a56cb23f1a53b639a45e3c40e801e7e8b87c3730a7443c8bf",
+    "size": 254109467,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/24.0.1+11/bellsoft-jdk24.0.1+11-linux-aarch64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "24.0.1+11"
   },
@@ -144,31 +144,6 @@
     "architecture": "aarch64",
     "distro": "liberica",
     "features": [
-      "musl",
-      "leyden"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk24+2-ea-linux-aarch64-musl-leyden.tar.gz",
-    "image_type": "jdk",
-    "java_version": "24+2-ea",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-08-26",
-    "md5": "2a9510a6ae69ba4382fd05ea0a428388",
-    "os": "linux",
-    "release_type": "ea",
-    "sha1": "f9beafbad5f2a9c643bc0f9647d245b3a3aac56e",
-    "sha256": "e4d360b5c138545953ca07d32349038a492bd7e39179a8a9763d1f5321b407b3",
-    "sha512": "55ddcb35a09a7b5fc11bd4290fe85482c03d3274b6727e6cd5caf606f4b0d8d874c8a2e4ba69f0eb4c1c590d83ef3488d4c357e22ada7a5e6f2f3e594029788f",
-    "size": 214524437,
-    "unlisted_since": "2026-08-12",
-    "url": "https://github.com/bell-sw/Liberica/releases/download/24+2-ea-leyden/bellsoft-jdk24+2-ea-linux-aarch64-musl-leyden.tar.gz",
-    "vendor": "bellsoft",
-    "version": "24+2-ea"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "liberica",
-    "features": [
       "lite",
       "musl",
       "leyden"
@@ -188,6 +163,31 @@
     "size": 81124145,
     "unlisted_since": "2026-08-12",
     "url": "https://github.com/bell-sw/Liberica/releases/download/24+2-ea-leyden/bellsoft-jdk24+2-ea-linux-aarch64-musl-lite-leyden.tar.gz",
+    "vendor": "bellsoft",
+    "version": "24+2-ea"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "liberica",
+    "features": [
+      "musl",
+      "leyden"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk24+2-ea-linux-aarch64-musl-leyden.tar.gz",
+    "image_type": "jdk",
+    "java_version": "24+2-ea",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-08-26",
+    "md5": "2a9510a6ae69ba4382fd05ea0a428388",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "f9beafbad5f2a9c643bc0f9647d245b3a3aac56e",
+    "sha256": "e4d360b5c138545953ca07d32349038a492bd7e39179a8a9763d1f5321b407b3",
+    "sha512": "55ddcb35a09a7b5fc11bd4290fe85482c03d3274b6727e6cd5caf606f4b0d8d874c8a2e4ba69f0eb4c1c590d83ef3488d4c357e22ada7a5e6f2f3e594029788f",
+    "size": 214524437,
+    "unlisted_since": "2026-08-12",
+    "url": "https://github.com/bell-sw/Liberica/releases/download/24+2-ea-leyden/bellsoft-jdk24+2-ea-linux-aarch64-musl-leyden.tar.gz",
     "vendor": "bellsoft",
     "version": "24+2-ea"
   }
