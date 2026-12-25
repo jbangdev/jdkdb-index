@@ -3,6 +3,29 @@
     "architecture": "s390x",
     "distro": "debian",
     "features": [
+      "zero"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre-zero_11.0.34~1ea-1_s390x.deb",
+    "image_type": "jre",
+    "java_version": "11.0.34",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-19",
+    "md5": "3f10dce300224b1c0ab7191d999763fa",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "aef0460305a3b0df4f4e01a422d9568ba75ad34d",
+    "sha256": "c0d747e70e68c1275cb8956ade4c08461718becafcfcb0ec595684c95caadded",
+    "sha512": "2de5341fddea5f18354240437917c52b969075b8316dc6f5a6ef5f59710d9f00626b501e7b4a481f4766d4a2d26f3f45fa608330f20216b3991ee8baca701c03",
+    "size": 2117348,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.34~1ea-1_s390x.deb",
+    "vendor": "debian",
+    "version": "11.0.34~1ea-1"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "debian",
+    "features": [
       "headless"
     ],
     "file_type": "deb",
@@ -47,29 +70,6 @@
     "architecture": "s390x",
     "distro": "debian",
     "features": [
-      "zero"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre-zero_11.0.34~1ea-1_s390x.deb",
-    "image_type": "jre",
-    "java_version": "11.0.34",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-12-19",
-    "md5": "3f10dce300224b1c0ab7191d999763fa",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "aef0460305a3b0df4f4e01a422d9568ba75ad34d",
-    "sha256": "c0d747e70e68c1275cb8956ade4c08461718becafcfcb0ec595684c95caadded",
-    "sha512": "2de5341fddea5f18354240437917c52b969075b8316dc6f5a6ef5f59710d9f00626b501e7b4a481f4766d4a2d26f3f45fa608330f20216b3991ee8baca701c03",
-    "size": 2117348,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.34~1ea-1_s390x.deb",
-    "vendor": "debian",
-    "version": "11.0.34~1ea-1"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "debian",
-    "features": [
       "headless"
     ],
     "file_type": "deb",
@@ -87,6 +87,28 @@
     "size": 33988364,
     "unlisted_since": "2026-12-21",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.33.1+1-1_s390x.deb",
+    "vendor": "debian",
+    "version": "11.0.33.1+1-1"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "debian",
+    "features": [ ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre_11.0.33.1+1-1_s390x.deb",
+    "image_type": "jre",
+    "java_version": "11.0.33.1+1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-22",
+    "md5": "ec5e099ab2a4433aeeff0e99da1f750b",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "73026fd6f93b2141dd1ffc7c2a9f17ff8c4ca59b",
+    "sha256": "d2034fae26dfac6c2ef24f22bdd019fd996482d18d3c9d04be3590d94f4f4ba2",
+    "sha512": "2291c749bf82ac82b89ba75412607dcad5da5216a66ba096e0e39c880ddaeac074f8cf2f309b8d16fe5c3f58e36a3689693680fadadf307111a186a6430f392c",
+    "size": 195460,
+    "unlisted_since": "2026-12-21",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.33.1+1-1_s390x.deb",
     "vendor": "debian",
     "version": "11.0.33.1+1-1"
   },
@@ -117,24 +139,26 @@
   {
     "architecture": "s390x",
     "distro": "debian",
-    "features": [ ],
+    "features": [
+      "zero"
+    ],
     "file_type": "deb",
-    "filename": "openjdk-11-jre_11.0.33.1+1-1_s390x.deb",
+    "filename": "openjdk-11-jre-zero_11.0.33~8ea-1_s390x.deb",
     "image_type": "jre",
-    "java_version": "11.0.33.1+1",
+    "java_version": "11.0.33",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-11-22",
-    "md5": "ec5e099ab2a4433aeeff0e99da1f750b",
+    "last_verified": "2026-10-09",
+    "md5": "b3e52ed6c3e588c59bc91db1ae0efca2",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "73026fd6f93b2141dd1ffc7c2a9f17ff8c4ca59b",
-    "sha256": "d2034fae26dfac6c2ef24f22bdd019fd996482d18d3c9d04be3590d94f4f4ba2",
-    "sha512": "2291c749bf82ac82b89ba75412607dcad5da5216a66ba096e0e39c880ddaeac074f8cf2f309b8d16fe5c3f58e36a3689693680fadadf307111a186a6430f392c",
-    "size": 195460,
-    "unlisted_since": "2026-12-21",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.33.1+1-1_s390x.deb",
+    "sha1": "426593117341df898e2d4b92594dbb171c1cfabc",
+    "sha256": "e7420f80af126808c29d9bb6ba686ad6df437688e5c5182ca6a1ca4f66700191",
+    "sha512": "a632bc680b21cb4748e87d44f295bcef3b9adf4fee78849e1720604da9931fdc6bef6e443ac4a86c325adba0bd26a7e77bd77965226ea9e0bba56e22317f1e51",
+    "size": 2119184,
+    "unlisted_since": "2026-11-04",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.33~8ea-1_s390x.deb",
     "vendor": "debian",
-    "version": "11.0.33.1+1-1"
+    "version": "11.0.33~8ea-1"
   },
   {
     "architecture": "s390x",
@@ -185,26 +209,24 @@
   {
     "architecture": "s390x",
     "distro": "debian",
-    "features": [
-      "zero"
-    ],
+    "features": [ ],
     "file_type": "deb",
-    "filename": "openjdk-11-jre-zero_11.0.33~8ea-1_s390x.deb",
+    "filename": "openjdk-11-jre_11.0.33~4ea-1_s390x.deb",
     "image_type": "jre",
     "java_version": "11.0.33",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-10-09",
-    "md5": "b3e52ed6c3e588c59bc91db1ae0efca2",
+    "last_verified": "2026-09-17",
+    "md5": "f4c9af70c343964df5754d5dfddd373b",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "426593117341df898e2d4b92594dbb171c1cfabc",
-    "sha256": "e7420f80af126808c29d9bb6ba686ad6df437688e5c5182ca6a1ca4f66700191",
-    "sha512": "a632bc680b21cb4748e87d44f295bcef3b9adf4fee78849e1720604da9931fdc6bef6e443ac4a86c325adba0bd26a7e77bd77965226ea9e0bba56e22317f1e51",
-    "size": 2119184,
-    "unlisted_since": "2026-11-04",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.33~8ea-1_s390x.deb",
+    "sha1": "61094496390b0fe792574467de9c72a263532c7b",
+    "sha256": "9f87d48ae0e7b243c608d900e707bfc93c68b9890c6570f66d2c5febf0ed0256",
+    "sha512": "e1d824b47602c9538b5fb96f88a82dc8559fe5e69164fbfc77636aa2c30a89e1f4fbc815295ede58d2f818c94f253bda984c2afbf5ab75c98579af24fa0d8d9d",
+    "size": 195116,
+    "unlisted_since": "2026-10-10",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.33~4ea-1_s390x.deb",
     "vendor": "debian",
-    "version": "11.0.33~8ea-1"
+    "version": "11.0.33~4ea-1"
   },
   {
     "architecture": "s390x",
@@ -233,28 +255,6 @@
   {
     "architecture": "s390x",
     "distro": "debian",
-    "features": [ ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre_11.0.33~4ea-1_s390x.deb",
-    "image_type": "jre",
-    "java_version": "11.0.33",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-17",
-    "md5": "f4c9af70c343964df5754d5dfddd373b",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "61094496390b0fe792574467de9c72a263532c7b",
-    "sha256": "9f87d48ae0e7b243c608d900e707bfc93c68b9890c6570f66d2c5febf0ed0256",
-    "sha512": "e1d824b47602c9538b5fb96f88a82dc8559fe5e69164fbfc77636aa2c30a89e1f4fbc815295ede58d2f818c94f253bda984c2afbf5ab75c98579af24fa0d8d9d",
-    "size": 195116,
-    "unlisted_since": "2026-10-10",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.33~4ea-1_s390x.deb",
-    "vendor": "debian",
-    "version": "11.0.33~4ea-1"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "debian",
     "features": [
       "zero"
     ],
@@ -275,30 +275,6 @@
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.33~4ea-1_s390x.deb",
     "vendor": "debian",
     "version": "11.0.33~4ea-1"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "debian",
-    "features": [
-      "headless"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre-headless_11.0.33+9-1_s390x.deb",
-    "image_type": "jre",
-    "java_version": "11.0.33+9-post-1-Debian",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-03",
-    "md5": "480c2b3a639382ab834c9c157385a779",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "552f48e0416a4d623d70a2c1b5ef1b303de7dd5f",
-    "sha256": "87fef9b1bc20a1700a5c9e40343582fc1d6267f2d8c1cbe8dc68078da87b3e15",
-    "sha512": "45af8564d96b483e950688e61fa94a0f2970e349e42c73e941901c600fa80b155d8b508003aca156597a0255e0f8ea1ccd4f35b7936c473d1d32728a34bf8927",
-    "size": 33982320,
-    "unlisted_since": "2026-11-23",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.33+9-1_s390x.deb",
-    "vendor": "debian",
-    "version": "11.0.33+9-1"
   },
   {
     "architecture": "s390x",
@@ -343,6 +319,30 @@
     "size": 195424,
     "unlisted_since": "2026-11-23",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.33+9-1_s390x.deb",
+    "vendor": "debian",
+    "version": "11.0.33+9-1"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "debian",
+    "features": [
+      "headless"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre-headless_11.0.33+9-1_s390x.deb",
+    "image_type": "jre",
+    "java_version": "11.0.33+9-post-1-Debian",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-03",
+    "md5": "480c2b3a639382ab834c9c157385a779",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "552f48e0416a4d623d70a2c1b5ef1b303de7dd5f",
+    "sha256": "87fef9b1bc20a1700a5c9e40343582fc1d6267f2d8c1cbe8dc68078da87b3e15",
+    "sha512": "45af8564d96b483e950688e61fa94a0f2970e349e42c73e941901c600fa80b155d8b508003aca156597a0255e0f8ea1ccd4f35b7936c473d1d32728a34bf8927",
+    "size": 33982320,
+    "unlisted_since": "2026-11-23",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.33+9-1_s390x.deb",
     "vendor": "debian",
     "version": "11.0.33+9-1"
   },
@@ -420,30 +420,6 @@
     "architecture": "s390x",
     "distro": "debian",
     "features": [
-      "zero"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre-zero_11.0.32.1+1-1_s390x.deb",
-    "image_type": "jre",
-    "java_version": "11.0.32.1+1",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "e194b849eb74dded4aa44be81b282e2f",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "38604a9f97506ebbe22ee41697551144d0a4c0fd",
-    "sha256": "8c48f13f8edc36ec5dc6a40b3d71312195a9636d8eaec2e025c17d4829b2eed0",
-    "sha512": "4a4d243ae4d7e3139422b3776fb30aa3402883a838a0355e3c62ea8462382276f9c55ce60199c21ac34d2a7448a2c38beb9f5c61a82a5b83399e6040e4303e79",
-    "size": 2116524,
-    "unlisted_since": "2026-09-14",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.32.1+1-1_s390x.deb",
-    "vendor": "debian",
-    "version": "11.0.32.1+1-1"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "debian",
-    "features": [
       "headless"
     ],
     "file_type": "deb",
@@ -461,6 +437,30 @@
     "size": 33974644,
     "unlisted_since": "2026-09-14",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.32.1+1-1_s390x.deb",
+    "vendor": "debian",
+    "version": "11.0.32.1+1-1"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "debian",
+    "features": [
+      "zero"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre-zero_11.0.32.1+1-1_s390x.deb",
+    "image_type": "jre",
+    "java_version": "11.0.32.1+1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-05",
+    "md5": "e194b849eb74dded4aa44be81b282e2f",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "38604a9f97506ebbe22ee41697551144d0a4c0fd",
+    "sha256": "8c48f13f8edc36ec5dc6a40b3d71312195a9636d8eaec2e025c17d4829b2eed0",
+    "sha512": "4a4d243ae4d7e3139422b3776fb30aa3402883a838a0355e3c62ea8462382276f9c55ce60199c21ac34d2a7448a2c38beb9f5c61a82a5b83399e6040e4303e79",
+    "size": 2116524,
+    "unlisted_since": "2026-09-14",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.32.1+1-1_s390x.deb",
     "vendor": "debian",
     "version": "11.0.32.1+1-1"
   },

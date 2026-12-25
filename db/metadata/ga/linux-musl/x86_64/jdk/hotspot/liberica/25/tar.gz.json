@@ -3,6 +3,29 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk25.0.2+12-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "25.0.2+12-LTS",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-05",
+    "md5": "14861b46b4fbad5c977500a8dcb08b9f",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "4dc3a125a32195a831dd601b768803dc3ea3d1fe",
+    "sha256": "942bcf01c749629fe0999087731f2fff265cff61e5dff7b5d85a840db50d623e",
+    "sha512": "b910bcdf9187cb4193fba8776becbdb90aeefc6fd69e361d9aec699c9d517c97309010e0c779b054179bbaf78f8171fcd54761a507e5fc6cbcb66e8ce9478bdf",
+    "size": 260055488,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.2+12/bellsoft-jdk25.0.2+12-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "25.0.2+12"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite",
       "musl"
     ],
@@ -20,29 +43,6 @@
     "sha512": "16ba4c2cf9dc4ec614493f54577e3401d6356165acbf2779e77d2050709d891ff3bdcc71038d759f21ae99cf612b5ceb318b6b7a3e60ca1e555ab3a860ddc613",
     "size": 82840067,
     "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.2+12/bellsoft-jdk25.0.2+12-linux-x64-musl-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "25.0.2+12"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk25.0.2+12-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "25.0.2+12-LTS",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "14861b46b4fbad5c977500a8dcb08b9f",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "4dc3a125a32195a831dd601b768803dc3ea3d1fe",
-    "sha256": "942bcf01c749629fe0999087731f2fff265cff61e5dff7b5d85a840db50d623e",
-    "sha512": "b910bcdf9187cb4193fba8776becbdb90aeefc6fd69e361d9aec699c9d517c97309010e0c779b054179bbaf78f8171fcd54761a507e5fc6cbcb66e8ce9478bdf",
-    "size": 260055488,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.2+12/bellsoft-jdk25.0.2+12-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "25.0.2+12"
   },
@@ -97,30 +97,6 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
-      "lite",
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk25.0.1+11-linux-x64-musl-lite.tar.gz",
-    "image_type": "jdk",
-    "java_version": "25.0.1+11-LTS",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-06",
-    "md5": "927e176f8b3813952ccd539e7e2fa950",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "0efe4a50829592392d56a18b05fd04afe060768a",
-    "sha256": "e5dd6623a7b9d98f1ede79b01e0ddce5cefaed9753bab31f931406f22e762b1b",
-    "sha512": "02a0258e59cd597aaacfdedf83a913ded6d269d820abb4e4799b3dfdbbb74ddba80ea50f3648c8ec838b2f678d0334c7c4a72d40d35432bd985a245e510ccc86",
-    "size": 82820148,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.1+11/bellsoft-jdk25.0.1+11-linux-x64-musl-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "25.0.1+11"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
       "musl"
     ],
     "file_type": "tar.gz",
@@ -148,21 +124,21 @@
       "musl"
     ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk25+37-linux-x64-musl-lite.tar.gz",
+    "filename": "bellsoft-jdk25.0.1+11-linux-x64-musl-lite.tar.gz",
     "image_type": "jdk",
-    "java_version": "25+37-LTS",
+    "java_version": "25.0.1+11-LTS",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "d60378eec932af1feb4fc73ca41ed092",
+    "last_verified": "2026-09-06",
+    "md5": "927e176f8b3813952ccd539e7e2fa950",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "28ddcfffc39fd07502c50c25de3891b21b87006e",
-    "sha256": "d87ca7a7df5ef1e0d9c267470d689f8064a2b7bdacf4de048a04715d7f89e001",
-    "sha512": "d45af128073b2c8c8c52070eaf2a5d17ffbf6746d5332608f5c19a4ebab678794cfdd3b3f17eae8ea49ad9cdc46247594976e4e65ae578bd5901f9c9c454fb44",
-    "size": 82877929,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/25+37/bellsoft-jdk25+37-linux-x64-musl-lite.tar.gz",
+    "sha1": "0efe4a50829592392d56a18b05fd04afe060768a",
+    "sha256": "e5dd6623a7b9d98f1ede79b01e0ddce5cefaed9753bab31f931406f22e762b1b",
+    "sha512": "02a0258e59cd597aaacfdedf83a913ded6d269d820abb4e4799b3dfdbbb74ddba80ea50f3648c8ec838b2f678d0334c7c4a72d40d35432bd985a245e510ccc86",
+    "size": 82820148,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/25.0.1+11/bellsoft-jdk25.0.1+11-linux-x64-musl-lite.tar.gz",
     "vendor": "bellsoft",
-    "version": "25+37"
+    "version": "25.0.1+11"
   },
   {
     "architecture": "x86_64",
@@ -184,6 +160,30 @@
     "sha512": "1d67d34bbe2383f1eaa36493e7f6416c31834fe0fd0f98749e58c8410ec026065cc5de82ac4a2d49c0cf0b36ed810c33b9f3adc498991ccdaa0763b3b65d25a8",
     "size": 259947017,
     "url": "https://github.com/bell-sw/Liberica/releases/download/25+37/bellsoft-jdk25+37-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "25+37"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite",
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk25+37-linux-x64-musl-lite.tar.gz",
+    "image_type": "jdk",
+    "java_version": "25+37-LTS",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-08",
+    "md5": "d60378eec932af1feb4fc73ca41ed092",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "28ddcfffc39fd07502c50c25de3891b21b87006e",
+    "sha256": "d87ca7a7df5ef1e0d9c267470d689f8064a2b7bdacf4de048a04715d7f89e001",
+    "sha512": "d45af128073b2c8c8c52070eaf2a5d17ffbf6746d5332608f5c19a4ebab678794cfdd3b3f17eae8ea49ad9cdc46247594976e4e65ae578bd5901f9c9c454fb44",
+    "size": 82877929,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/25+37/bellsoft-jdk25+37-linux-x64-musl-lite.tar.gz",
     "vendor": "bellsoft",
     "version": "25+37"
   }

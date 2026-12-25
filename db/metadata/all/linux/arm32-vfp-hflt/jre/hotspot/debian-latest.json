@@ -50,6 +50,30 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "debian",
     "features": [
+      "headless",
+      "hard-float"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-25-jre-headless_25.0.6~6ea-1_armhf.deb",
+    "image_type": "jre",
+    "java_version": "25.0.6-ea+6-1-Debian",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-19",
+    "md5": "4bce3908942a5552ee5753dda6910d6b",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "a92f97e408f226ec03fddc0e9a58c175dc8e344c",
+    "sha256": "3b4bb3583c32cd365cd7089048f27114f36b8055d1200bde42bdf0c002e05b0e",
+    "sha512": "b99b88b6f6fca09e7d8be69eaf6742d1755bba9dbadff53ae897a5d6753b707dd111c8d27ec19789da4cb96f78e137c33cf4d50795d1744fca5666b1a2162bfe",
+    "size": 37740524,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-25/openjdk-25-jre-headless_25.0.6~6ea-1_armhf.deb",
+    "vendor": "debian",
+    "version": "25.0.6~6ea-1"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "debian",
+    "features": [
       "hard-float"
     ],
     "file_type": "deb",
@@ -77,30 +101,6 @@
       "hard-float"
     ],
     "file_type": "deb",
-    "filename": "openjdk-25-jre-headless_25.0.6~6ea-1_armhf.deb",
-    "image_type": "jre",
-    "java_version": "25.0.6-ea+6-1-Debian",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-12-19",
-    "md5": "4bce3908942a5552ee5753dda6910d6b",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "a92f97e408f226ec03fddc0e9a58c175dc8e344c",
-    "sha256": "3b4bb3583c32cd365cd7089048f27114f36b8055d1200bde42bdf0c002e05b0e",
-    "sha512": "b99b88b6f6fca09e7d8be69eaf6742d1755bba9dbadff53ae897a5d6753b707dd111c8d27ec19789da4cb96f78e137c33cf4d50795d1744fca5666b1a2162bfe",
-    "size": 37740524,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-25/openjdk-25-jre-headless_25.0.6~6ea-1_armhf.deb",
-    "vendor": "debian",
-    "version": "25.0.6~6ea-1"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "debian",
-    "features": [
-      "headless",
-      "hard-float"
-    ],
-    "file_type": "deb",
     "filename": "openjdk-21-jre-headless_21.0.14~5ea-1_armhf.deb",
     "image_type": "jre",
     "java_version": "21.0.14-ea+5-1-Debian",
@@ -114,29 +114,6 @@
     "sha512": "2293b4ead46e9fe7fc57fade5fedfc86243b501151193f5eda05214c5585e8861801e0be4c9d4cfc329a06d98cc19b0c666a4cf28f86ae85a10d3c796fa3ab55",
     "size": 35974296,
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.14~5ea-1_armhf.deb",
-    "vendor": "debian",
-    "version": "21.0.14~5ea-1"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "debian",
-    "features": [
-      "hard-float"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-21-jre_21.0.14~5ea-1_armhf.deb",
-    "image_type": "jre",
-    "java_version": "21.0.14",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-12-19",
-    "md5": "2e538c3ca09cf1827d4374ec908dabde",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "ac3799481a2b4fd572eff8d32efe4de2d3b5a083",
-    "sha256": "f665f8801d578723c413fdf880cbb0c0ac531add603334e9355d47a32f70ac04",
-    "sha512": "e80673a2aa83dd2376b4abdda0a101736d41200b54e2147c94e04869ff2dabcbce9f639feb1d6e5b6de66b828c35a6820c8ae2ce9cfd09116305c59ac95287b8",
-    "size": 187252,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre_21.0.14~5ea-1_armhf.deb",
     "vendor": "debian",
     "version": "21.0.14~5ea-1"
   },
@@ -171,6 +148,29 @@
       "hard-float"
     ],
     "file_type": "deb",
+    "filename": "openjdk-21-jre_21.0.14~5ea-1_armhf.deb",
+    "image_type": "jre",
+    "java_version": "21.0.14",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-19",
+    "md5": "2e538c3ca09cf1827d4374ec908dabde",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "ac3799481a2b4fd572eff8d32efe4de2d3b5a083",
+    "sha256": "f665f8801d578723c413fdf880cbb0c0ac531add603334e9355d47a32f70ac04",
+    "sha512": "e80673a2aa83dd2376b4abdda0a101736d41200b54e2147c94e04869ff2dabcbce9f639feb1d6e5b6de66b828c35a6820c8ae2ce9cfd09116305c59ac95287b8",
+    "size": 187252,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre_21.0.14~5ea-1_armhf.deb",
+    "vendor": "debian",
+    "version": "21.0.14~5ea-1"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "debian",
+    "features": [
+      "hard-float"
+    ],
+    "file_type": "deb",
     "filename": "openjdk-17-jre_17.0.22~5ea-3_armhf.deb",
     "image_type": "jre",
     "java_version": "17.0.22",
@@ -184,30 +184,6 @@
     "sha512": "6ed4ac1816e37d6b17423949537e4f2d17dfd743c602471958cabbca0e80683768ca09ae46f7208988823f6b720a11548b99c9fb2b48b6c5cf00b926d6889a6e",
     "size": 188548,
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre_17.0.22~5ea-3_armhf.deb",
-    "vendor": "debian",
-    "version": "17.0.22~5ea-3"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "debian",
-    "features": [
-      "zero",
-      "hard-float"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-17-jre-zero_17.0.22~5ea-3_armhf.deb",
-    "image_type": "jre",
-    "java_version": "17.0.22",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-12-21",
-    "md5": "205c8e2bae2064e6d33eef7feed323d6",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "bb886202a766eb1df1ea0e9967a70e93b2138a94",
-    "sha256": "0256286f9c4f62d18a8d51307540c9a7900345bce6a523be869285885a0b824e",
-    "sha512": "52aeb2983bc59290ee8def070bcd5c1645f928f4d75f9d98ccc37fa8085cc1deb7e3dd0e2f3cd03752485a122b86319a95478907e01e75a548ff6df6e2f8ace4",
-    "size": 2225068,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.22~5ea-3_armhf.deb",
     "vendor": "debian",
     "version": "17.0.22~5ea-3"
   },
@@ -232,6 +208,30 @@
     "sha512": "7b786b5fd53b7fb614ead936c7f2b555e91a0ed9418519d776e9fa73bf3c89debe3b17815dc07cb5546a03b88224acad0bc97cc49a087cc164d4dcddc0b3a6be",
     "size": 38686388,
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-headless_17.0.22~5ea-3_armhf.deb",
+    "vendor": "debian",
+    "version": "17.0.22~5ea-3"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "debian",
+    "features": [
+      "zero",
+      "hard-float"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-17-jre-zero_17.0.22~5ea-3_armhf.deb",
+    "image_type": "jre",
+    "java_version": "17.0.22",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-21",
+    "md5": "205c8e2bae2064e6d33eef7feed323d6",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "bb886202a766eb1df1ea0e9967a70e93b2138a94",
+    "sha256": "0256286f9c4f62d18a8d51307540c9a7900345bce6a523be869285885a0b824e",
+    "sha512": "52aeb2983bc59290ee8def070bcd5c1645f928f4d75f9d98ccc37fa8085cc1deb7e3dd0e2f3cd03752485a122b86319a95478907e01e75a548ff6df6e2f8ace4",
+    "size": 2225068,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.22~5ea-3_armhf.deb",
     "vendor": "debian",
     "version": "17.0.22~5ea-3"
   },

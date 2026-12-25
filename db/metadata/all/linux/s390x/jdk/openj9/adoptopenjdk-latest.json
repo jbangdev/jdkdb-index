@@ -68,27 +68,6 @@
   {
     "architecture": "s390x",
     "distro": "adoptopenjdk",
-    "features": [ ],
-    "file_type": "tar.gz",
-    "filename": "OpenJDK14U-jdk_s390x_linux_openj9_14.0.2_12_openj9-0.21.0.tar.gz",
-    "image_type": "jdk",
-    "java_version": "14.0.2+12",
-    "jvm_impl": "openj9",
-    "last_verified": "2026-09-01",
-    "md5": "553efb1f2ae975e1cf4f15f05281cdc8",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "4821f9647fc843995e83953bee52e19a29d8559f",
-    "sha256": "4757dc2009a0c31604be4631e02a5a3aac53ebe9b6a2046ae8995ec0e453dc1a",
-    "sha512": "23d885c75930bc495a4dfe887680cef899634fb4647497192a66969667f27cb560b82c386202e3f3bb4fb89734d281fe267542bd147342fc2efa94b74312f93c",
-    "size": 201073502,
-    "url": "https://github.com/AdoptOpenJDK/openjdk14-binaries/releases/download/jdk-14.0.2%2B12_openj9-0.21.0/OpenJDK14U-jdk_s390x_linux_openj9_14.0.2_12_openj9-0.21.0.tar.gz",
-    "vendor": "adoptopenjdk",
-    "version": "14.0.2+12.openj9-0.21.0"
-  },
-  {
-    "architecture": "s390x",
-    "distro": "adoptopenjdk",
     "features": [
       "large_heap"
     ],
@@ -112,25 +91,23 @@
   {
     "architecture": "s390x",
     "distro": "adoptopenjdk",
-    "features": [
-      "large_heap"
-    ],
+    "features": [ ],
     "file_type": "tar.gz",
-    "filename": "OpenJDK13U-jdk_s390x_linux_openj9_linuxXL_13.0.2_8_openj9-0.18.0.tar.gz",
+    "filename": "OpenJDK14U-jdk_s390x_linux_openj9_14.0.2_12_openj9-0.21.0.tar.gz",
     "image_type": "jdk",
-    "java_version": "13.0.2+8",
+    "java_version": "14.0.2+12",
     "jvm_impl": "openj9",
-    "last_verified": "2026-09-11",
-    "md5": "9282b6cadbccac5313fe47a9c7398d96",
+    "last_verified": "2026-09-01",
+    "md5": "553efb1f2ae975e1cf4f15f05281cdc8",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "a97a12fd35ec13aae9b9661b9b73c863665bf4c4",
-    "sha256": "edf75d6d71499fa675a3e7da5df626801b960c13ba4113146343f558113d0553",
-    "sha512": "cb0e18f4193e4d7d8eb1a1e7d302efc6d796b121c230ef1ae08d8b65b278b4b6fd3b67945ac1d21afde12c746a66335ef05a8bafef23e02a7c9d6aac844e747e",
-    "size": 206042371,
-    "url": "https://github.com/AdoptOpenJDK/openjdk13-binaries/releases/download/jdk-13.0.2%2B8_openj9-0.18.0/OpenJDK13U-jdk_s390x_linux_openj9_linuxXL_13.0.2_8_openj9-0.18.0.tar.gz",
+    "sha1": "4821f9647fc843995e83953bee52e19a29d8559f",
+    "sha256": "4757dc2009a0c31604be4631e02a5a3aac53ebe9b6a2046ae8995ec0e453dc1a",
+    "sha512": "23d885c75930bc495a4dfe887680cef899634fb4647497192a66969667f27cb560b82c386202e3f3bb4fb89734d281fe267542bd147342fc2efa94b74312f93c",
+    "size": 201073502,
+    "url": "https://github.com/AdoptOpenJDK/openjdk14-binaries/releases/download/jdk-14.0.2%2B12_openj9-0.21.0/OpenJDK14U-jdk_s390x_linux_openj9_14.0.2_12_openj9-0.21.0.tar.gz",
     "vendor": "adoptopenjdk",
-    "version": "13.0.2+8.1.openj9-0.18.0"
+    "version": "14.0.2+12.openj9-0.21.0"
   },
   {
     "architecture": "s390x",
@@ -150,6 +127,29 @@
     "sha512": "7bc959bf23062a0bc5495b6c865203264156e01f94bdddb146c9cdbf5f62ce8f2da81d26fc2968af27f6cdc719fef93e312274e850745acc341974566b7e6242",
     "size": 206066409,
     "url": "https://github.com/AdoptOpenJDK/openjdk13-binaries/releases/download/jdk-13.0.2%2B8_openj9-0.18.0/OpenJDK13U-jdk_s390x_linux_openj9_13.0.2_8_openj9-0.18.0.tar.gz",
+    "vendor": "adoptopenjdk",
+    "version": "13.0.2+8.1.openj9-0.18.0"
+  },
+  {
+    "architecture": "s390x",
+    "distro": "adoptopenjdk",
+    "features": [
+      "large_heap"
+    ],
+    "file_type": "tar.gz",
+    "filename": "OpenJDK13U-jdk_s390x_linux_openj9_linuxXL_13.0.2_8_openj9-0.18.0.tar.gz",
+    "image_type": "jdk",
+    "java_version": "13.0.2+8",
+    "jvm_impl": "openj9",
+    "last_verified": "2026-09-11",
+    "md5": "9282b6cadbccac5313fe47a9c7398d96",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "a97a12fd35ec13aae9b9661b9b73c863665bf4c4",
+    "sha256": "edf75d6d71499fa675a3e7da5df626801b960c13ba4113146343f558113d0553",
+    "sha512": "cb0e18f4193e4d7d8eb1a1e7d302efc6d796b121c230ef1ae08d8b65b278b4b6fd3b67945ac1d21afde12c746a66335ef05a8bafef23e02a7c9d6aac844e747e",
+    "size": 206042371,
+    "url": "https://github.com/AdoptOpenJDK/openjdk13-binaries/releases/download/jdk-13.0.2%2B8_openj9-0.18.0/OpenJDK13U-jdk_s390x_linux_openj9_linuxXL_13.0.2_8_openj9-0.18.0.tar.gz",
     "vendor": "adoptopenjdk",
     "version": "13.0.2+8.1.openj9-0.18.0"
   },

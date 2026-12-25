@@ -5,29 +5,6 @@
     "features": [
       "native-image"
     ],
-    "file_type": "deb",
-    "filename": "bellsoft-liberica-vm-full-openjdk24.0.2+13-24.2.2+1-linux-amd64.deb",
-    "image_type": "jdk",
-    "java_version": "24.0.2+13",
-    "jvm_impl": "graalvm",
-    "last_verified": "2026-09-03",
-    "md5": "c7f1c3194f9b34a25f193f36f174dd2d",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "e624b154a7d9d1d74edd687bf18661b7408a2d29",
-    "sha256": "679b723a4d224e3ae0d551d89c5a30a6769ee0742e5fca678878e9009bd53d13",
-    "sha512": "c830828789271e891b0952657abb60d9e1ccd79691e83aa944ec5a3b8ffc6c79a6e8ce5f1947e667a54bc7bef54f380e7fc1066618da4d84be7bdcffd970f250",
-    "size": 290330660,
-    "url": "https://github.com/bell-sw/LibericaNIK/releases/download/24.2.2+1-24.0.2+13/bellsoft-liberica-vm-full-openjdk24.0.2+13-24.2.2+1-linux-amd64.deb",
-    "vendor": "bellsoft",
-    "version": "24.2.2+1"
-  },
-  {
-    "architecture": "i686",
-    "distro": "liberica-native",
-    "features": [
-      "native-image"
-    ],
     "file_type": "tar.gz",
     "filename": "bellsoft-liberica-vm-full-openjdk24.0.2+13-24.2.2+1-linux-amd64.tar.gz",
     "image_type": "jdk",
@@ -74,22 +51,22 @@
     "features": [
       "native-image"
     ],
-    "file_type": "rpm",
-    "filename": "bellsoft-liberica-vm-full-openjdk24.0.1+11-24.2.1+3-linux-amd64.rpm",
+    "file_type": "deb",
+    "filename": "bellsoft-liberica-vm-full-openjdk24.0.2+13-24.2.2+1-linux-amd64.deb",
     "image_type": "jdk",
-    "java_version": "24.0.1+11",
+    "java_version": "24.0.2+13",
     "jvm_impl": "graalvm",
     "last_verified": "2026-09-03",
-    "md5": "1629f3c3995c7ffcece1075fd79a4484",
+    "md5": "c7f1c3194f9b34a25f193f36f174dd2d",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "4fd1b9bcef3808a881960c994ae345128e6dc6bb",
-    "sha256": "2e08c83d4910904063c0698c6a03e8bfb91b7fb7a10e8d8b181583f78a29c404",
-    "sha512": "73de5bc7e42888d8c98da919223b638334b5bbb6196b8538af69d47e18913508b67f7bcbac2146580ed9089387f19da0eb79e286c94594a6de5394b4a71e4d1e",
-    "size": 304233600,
-    "url": "https://github.com/bell-sw/LibericaNIK/releases/download/24.2.1+3-24.0.1+11/bellsoft-liberica-vm-full-openjdk24.0.1+11-24.2.1+3-linux-amd64.rpm",
+    "sha1": "e624b154a7d9d1d74edd687bf18661b7408a2d29",
+    "sha256": "679b723a4d224e3ae0d551d89c5a30a6769ee0742e5fca678878e9009bd53d13",
+    "sha512": "c830828789271e891b0952657abb60d9e1ccd79691e83aa944ec5a3b8ffc6c79a6e8ce5f1947e667a54bc7bef54f380e7fc1066618da4d84be7bdcffd970f250",
+    "size": 290330660,
+    "url": "https://github.com/bell-sw/LibericaNIK/releases/download/24.2.2+1-24.0.2+13/bellsoft-liberica-vm-full-openjdk24.0.2+13-24.2.2+1-linux-amd64.deb",
     "vendor": "bellsoft",
-    "version": "24.2.1+3"
+    "version": "24.2.2+1"
   },
   {
     "architecture": "i686",
@@ -111,6 +88,29 @@
     "sha512": "c2f0766f2a3d6bd472b7237663475c8527aa2d9855483728e0d2e83e210ffcc9c1e62506ec98e8128af1b4acec171baa6b050ddc3259db30ab8d722d188a0f56",
     "size": 289723932,
     "url": "https://github.com/bell-sw/LibericaNIK/releases/download/24.2.1+3-24.0.1+11/bellsoft-liberica-vm-full-openjdk24.0.1+11-24.2.1+3-linux-amd64.deb",
+    "vendor": "bellsoft",
+    "version": "24.2.1+3"
+  },
+  {
+    "architecture": "i686",
+    "distro": "liberica-native",
+    "features": [
+      "native-image"
+    ],
+    "file_type": "rpm",
+    "filename": "bellsoft-liberica-vm-full-openjdk24.0.1+11-24.2.1+3-linux-amd64.rpm",
+    "image_type": "jdk",
+    "java_version": "24.0.1+11",
+    "jvm_impl": "graalvm",
+    "last_verified": "2026-09-03",
+    "md5": "1629f3c3995c7ffcece1075fd79a4484",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "4fd1b9bcef3808a881960c994ae345128e6dc6bb",
+    "sha256": "2e08c83d4910904063c0698c6a03e8bfb91b7fb7a10e8d8b181583f78a29c404",
+    "sha512": "73de5bc7e42888d8c98da919223b638334b5bbb6196b8538af69d47e18913508b67f7bcbac2146580ed9089387f19da0eb79e286c94594a6de5394b4a71e4d1e",
+    "size": 304233600,
+    "url": "https://github.com/bell-sw/LibericaNIK/releases/download/24.2.1+3-24.0.1+11/bellsoft-liberica-vm-full-openjdk24.0.1+11-24.2.1+3-linux-amd64.rpm",
     "vendor": "bellsoft",
     "version": "24.2.1+3"
   },
@@ -235,29 +235,6 @@
     "features": [
       "native-image"
     ],
-    "file_type": "deb",
-    "filename": "bellsoft-liberica-vm-full-openjdk24+37-24.2.0+1-linux-amd64.deb",
-    "image_type": "jdk",
-    "java_version": "24+37",
-    "jvm_impl": "graalvm",
-    "last_verified": "2026-09-03",
-    "md5": "5b339b6148dde8cd1c5fd25020801cea",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "290e4cc276e8be1eaf74ec3921a8da8b11669004",
-    "sha256": "16b1a2dd54f8935db8094fd7c921a17c2b9b649b104856100525bc107863a2e3",
-    "sha512": "6fefcd1b10628ebdf35cc379fb77393a505476f4cf0352a659a2e0705ad6fafe30f65027b9eca0c496538884deeec2c06140b66ba0d617baa0c0725a752bf268",
-    "size": 289490948,
-    "url": "https://github.com/bell-sw/LibericaNIK/releases/download/24.2.0+1-24+37/bellsoft-liberica-vm-full-openjdk24+37-24.2.0+1-linux-amd64.deb",
-    "vendor": "bellsoft",
-    "version": "24.2.0+1"
-  },
-  {
-    "architecture": "i686",
-    "distro": "liberica-native",
-    "features": [
-      "native-image"
-    ],
     "file_type": "tar.gz",
     "filename": "bellsoft-liberica-vm-full-openjdk24+37-24.2.0+1-linux-amd64.tar.gz",
     "image_type": "jdk",
@@ -272,6 +249,29 @@
     "sha512": "515af591f37f0c85b114da8b0858cd706f6a6f2419e1e04daa1c26c861f7edcefdfadac86a585a1b5220a3929116b9269f0a74cf0bbb6e27baddba779048a066",
     "size": 346703574,
     "url": "https://github.com/bell-sw/LibericaNIK/releases/download/24.2.0+1-24+37/bellsoft-liberica-vm-full-openjdk24+37-24.2.0+1-linux-amd64.tar.gz",
+    "vendor": "bellsoft",
+    "version": "24.2.0+1"
+  },
+  {
+    "architecture": "i686",
+    "distro": "liberica-native",
+    "features": [
+      "native-image"
+    ],
+    "file_type": "deb",
+    "filename": "bellsoft-liberica-vm-full-openjdk24+37-24.2.0+1-linux-amd64.deb",
+    "image_type": "jdk",
+    "java_version": "24+37",
+    "jvm_impl": "graalvm",
+    "last_verified": "2026-09-03",
+    "md5": "5b339b6148dde8cd1c5fd25020801cea",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "290e4cc276e8be1eaf74ec3921a8da8b11669004",
+    "sha256": "16b1a2dd54f8935db8094fd7c921a17c2b9b649b104856100525bc107863a2e3",
+    "sha512": "6fefcd1b10628ebdf35cc379fb77393a505476f4cf0352a659a2e0705ad6fafe30f65027b9eca0c496538884deeec2c06140b66ba0d617baa0c0725a752bf268",
+    "size": 289490948,
+    "url": "https://github.com/bell-sw/LibericaNIK/releases/download/24.2.0+1-24+37/bellsoft-liberica-vm-full-openjdk24+37-24.2.0+1-linux-amd64.deb",
     "vendor": "bellsoft",
     "version": "24.2.0+1"
   }
