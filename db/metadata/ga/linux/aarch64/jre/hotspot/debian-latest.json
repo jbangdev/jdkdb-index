@@ -3,29 +3,6 @@
     "architecture": "aarch64",
     "distro": "debian",
     "features": [
-      "zero"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-26-jre-zero_26.0.2.1+1-1_arm64.deb",
-    "image_type": "jre",
-    "java_version": "26.0.2.1+1",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-08-31",
-    "md5": "0b883443d1a02da96d33883d44f40895",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "8caa802d52b2c8dad7620f0175ea6d562f6e77cd",
-    "sha256": "b2d8be2bb1fba0c07ec1cddb0504c602b7265921e44e4354bc4926ea9b1a390c",
-    "sha512": "ddc0b385dba11ffe80db486b32bd566de91e24dd161ecd4155dbb3b3a00e436119c0a4a7541b0f289fd7286c424cafda705e9410bfe93c79a06c76aa592da617",
-    "size": 16153508,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-26/openjdk-26-jre-zero_26.0.2.1+1-1_arm64.deb",
-    "vendor": "debian",
-    "version": "26.0.2.1+1-1"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "debian",
-    "features": [
       "headless"
     ],
     "file_type": "deb",
@@ -42,6 +19,29 @@
     "sha512": "5a6b35354d97c7a007bd69950b40f990ddae9845f08896616730d54141dd16fff84f97b7f0802b14bcd88c4efe7b60ebfab1c80c0d97607d6bba73064ad6b955",
     "size": 53554944,
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-26/openjdk-26-jre-headless_26.0.2.1+1-1_arm64.deb",
+    "vendor": "debian",
+    "version": "26.0.2.1+1-1"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "debian",
+    "features": [
+      "zero"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-26-jre-zero_26.0.2.1+1-1_arm64.deb",
+    "image_type": "jre",
+    "java_version": "26.0.2.1+1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-08-31",
+    "md5": "0b883443d1a02da96d33883d44f40895",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "8caa802d52b2c8dad7620f0175ea6d562f6e77cd",
+    "sha256": "b2d8be2bb1fba0c07ec1cddb0504c602b7265921e44e4354bc4926ea9b1a390c",
+    "sha512": "ddc0b385dba11ffe80db486b32bd566de91e24dd161ecd4155dbb3b3a00e436119c0a4a7541b0f289fd7286c424cafda705e9410bfe93c79a06c76aa592da617",
+    "size": 16153508,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-26/openjdk-26-jre-zero_26.0.2.1+1-1_arm64.deb",
     "vendor": "debian",
     "version": "26.0.2.1+1-1"
   },
@@ -136,6 +136,29 @@
   {
     "architecture": "aarch64",
     "distro": "debian",
+    "features": [
+      "headless"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-21-jre-headless_21.0.14~5ea-1_arm64.deb",
+    "image_type": "jre",
+    "java_version": "21.0.14-ea+5-1-Debian",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-19",
+    "md5": "6a21fa37b485cd0ee4701dea46c67b6c",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "41a537bf4775b806d990d3f79ee564148daf3494",
+    "sha256": "3c57fe4a0ceae99bf262e63e5bf2f8b4b9f8dc5cf125f025bf8e7c803749114b",
+    "sha512": "e1ca4b188ebf17809c0e90c5996cb6bc55dca6949be5eed6fa52c50b70b6ca1bcbdb2b79a28d49e5d50e13f6364e31ffb391e2cb3c5c00ba4720f0dd764598b4",
+    "size": 41178960,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.14~5ea-1_arm64.deb",
+    "vendor": "debian",
+    "version": "21.0.14~5ea-1"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "debian",
     "features": [ ],
     "file_type": "deb",
     "filename": "openjdk-21-jre_21.0.14~5ea-1_arm64.deb",
@@ -184,52 +207,6 @@
       "headless"
     ],
     "file_type": "deb",
-    "filename": "openjdk-21-jre-headless_21.0.14~5ea-1_arm64.deb",
-    "image_type": "jre",
-    "java_version": "21.0.14-ea+5-1-Debian",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-12-19",
-    "md5": "6a21fa37b485cd0ee4701dea46c67b6c",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "41a537bf4775b806d990d3f79ee564148daf3494",
-    "sha256": "3c57fe4a0ceae99bf262e63e5bf2f8b4b9f8dc5cf125f025bf8e7c803749114b",
-    "sha512": "e1ca4b188ebf17809c0e90c5996cb6bc55dca6949be5eed6fa52c50b70b6ca1bcbdb2b79a28d49e5d50e13f6364e31ffb391e2cb3c5c00ba4720f0dd764598b4",
-    "size": 41178960,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-21/openjdk-21-jre-headless_21.0.14~5ea-1_arm64.deb",
-    "vendor": "debian",
-    "version": "21.0.14~5ea-1"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "debian",
-    "features": [
-      "zero"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-17-jre-zero_17.0.22~5ea-3_arm64.deb",
-    "image_type": "jre",
-    "java_version": "17.0.22",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-12-21",
-    "md5": "ef27ce5e47e0ad78170edc40171c8b2d",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "d0641c2c5a62d8e9b1b44ee3888be021f0a74264",
-    "sha256": "6f8bfe82f91cf210aae65eed3ece5e0f916058ee97170c401d2c5211f56c7288",
-    "sha512": "11e9a568bbedab7a88195ccbc2c5b3f34af766ff38559dd6fd39e7ab537a0d894fe77693f49da230bbf14da6c9d789628753856d01b5ac0b1b1113b4838a16f4",
-    "size": 2638196,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.22~5ea-3_arm64.deb",
-    "vendor": "debian",
-    "version": "17.0.22~5ea-3"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "debian",
-    "features": [
-      "headless"
-    ],
-    "file_type": "deb",
     "filename": "openjdk-17-jre-headless_17.0.22~5ea-3_arm64.deb",
     "image_type": "jre",
     "java_version": "17.0.22-ea+5-3-Debian",
@@ -266,6 +243,52 @@
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre_17.0.22~5ea-3_arm64.deb",
     "vendor": "debian",
     "version": "17.0.22~5ea-3"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "debian",
+    "features": [
+      "zero"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-17-jre-zero_17.0.22~5ea-3_arm64.deb",
+    "image_type": "jre",
+    "java_version": "17.0.22",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-21",
+    "md5": "ef27ce5e47e0ad78170edc40171c8b2d",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "d0641c2c5a62d8e9b1b44ee3888be021f0a74264",
+    "sha256": "6f8bfe82f91cf210aae65eed3ece5e0f916058ee97170c401d2c5211f56c7288",
+    "sha512": "11e9a568bbedab7a88195ccbc2c5b3f34af766ff38559dd6fd39e7ab537a0d894fe77693f49da230bbf14da6c9d789628753856d01b5ac0b1b1113b4838a16f4",
+    "size": 2638196,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-17/openjdk-17-jre-zero_17.0.22~5ea-3_arm64.deb",
+    "vendor": "debian",
+    "version": "17.0.22~5ea-3"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "debian",
+    "features": [
+      "zero"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre-zero_11.0.34~1ea-1_arm64.deb",
+    "image_type": "jre",
+    "java_version": "11.0.34",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-19",
+    "md5": "c81ee1413b0ca6b3db271ad7eaa868dd",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "4807dde086be9bef3b6bee40ef2b9b92c1b420e3",
+    "sha256": "8dcc1da292bc02932beed40c731868407c05275ee0088869073d7c9b3457badd",
+    "sha512": "bdbc38024ebf5a2115828d35dbb5b07ae9bdce4e8f87949c82b4363438285db7e5d1320e6354031ed585f5ee1801cdbf77cc0d1c5d0d4332b785f5df77d31388",
+    "size": 2293944,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.34~1ea-1_arm64.deb",
+    "vendor": "debian",
+    "version": "11.0.34~1ea-1"
   },
   {
     "architecture": "aarch64",
@@ -318,21 +341,21 @@
       "zero"
     ],
     "file_type": "deb",
-    "filename": "openjdk-11-jre-zero_11.0.34~1ea-1_arm64.deb",
+    "filename": "openjdk-8-jre-zero_8u514-ga-1_arm64.deb",
     "image_type": "jre",
-    "java_version": "11.0.34",
+    "java_version": "8u514",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-12-19",
-    "md5": "c81ee1413b0ca6b3db271ad7eaa868dd",
+    "last_verified": "2026-11-20",
+    "md5": "e540c07593a9d4e20c3983cf61703bf8",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "4807dde086be9bef3b6bee40ef2b9b92c1b420e3",
-    "sha256": "8dcc1da292bc02932beed40c731868407c05275ee0088869073d7c9b3457badd",
-    "sha512": "bdbc38024ebf5a2115828d35dbb5b07ae9bdce4e8f87949c82b4363438285db7e5d1320e6354031ed585f5ee1801cdbf77cc0d1c5d0d4332b785f5df77d31388",
-    "size": 2293944,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-zero_11.0.34~1ea-1_arm64.deb",
+    "sha1": "c84421da75eae6f954332808690cdb233cc99827",
+    "sha256": "bc368d7f2341f96529f0042aaa8724ce07f38581770800aca5464b9d953ceb2d",
+    "sha512": "943474582b568c3c179e27e4db2862edb73ed4c75d0e1047607ca016bf01abf5d853433c33dd0b66f206aba7b5d219621c7fdb81ed93e8ea123586b7312bd545",
+    "size": 1969648,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre-zero_8u514-ga-1_arm64.deb",
     "vendor": "debian",
-    "version": "11.0.34~1ea-1"
+    "version": "8u514-ga-1"
   },
   {
     "architecture": "aarch64",
@@ -375,29 +398,6 @@
     "sha512": "75afea6a32c4d1b2653162bcb3e43c7a1f1e5483c12795f894ee68943a2ed11ba34075339798d4fce49580167364c6b8a1fcb1076e3012ccc6c7637242adbec2",
     "size": 28002592,
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre-headless_8u514-ga-1_arm64.deb",
-    "vendor": "debian",
-    "version": "8u514-ga-1"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "debian",
-    "features": [
-      "zero"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-8-jre-zero_8u514-ga-1_arm64.deb",
-    "image_type": "jre",
-    "java_version": "8u514",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-20",
-    "md5": "e540c07593a9d4e20c3983cf61703bf8",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "c84421da75eae6f954332808690cdb233cc99827",
-    "sha256": "bc368d7f2341f96529f0042aaa8724ce07f38581770800aca5464b9d953ceb2d",
-    "sha512": "943474582b568c3c179e27e4db2862edb73ed4c75d0e1047607ca016bf01abf5d853433c33dd0b66f206aba7b5d219621c7fdb81ed93e8ea123586b7312bd545",
-    "size": 1969648,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-8/openjdk-8-jre-zero_8u514-ga-1_arm64.deb",
     "vendor": "debian",
     "version": "8u514-ga-1"
   }

@@ -3,6 +3,29 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "lite"
+    ],
+    "file_type": "msi",
+    "filename": "bellsoft-jdk13.0.2+9-windows-amd64-lite.msi",
+    "image_type": "jdk",
+    "java_version": "13.0.2+9",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-02",
+    "md5": "dcae79af6f5215fdfa2d143e6330a249",
+    "os": "windows",
+    "release_type": "ga",
+    "sha1": "41da12e1ad3d038b2538b7d9e400c3e4a96d6ddb",
+    "sha256": "e189f12a7ca2ecd8f53158213b607c1e89a07fa5db92464f1814e93197afca4c",
+    "sha512": "a6374e8f3cbc215aa14e59f90e6593b763ceb1ad8cf028d5518f409631e9c31d6626aee1f65323794cbeb525b17124f1d04d61924c24a05c65c91190c52840a8",
+    "size": 76492800,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.2+9/bellsoft-jdk13.0.2+9-windows-amd64-lite.msi",
+    "vendor": "bellsoft",
+    "version": "13.0.2+9"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "libericafx",
       "minimal-vm",
       "javafx"
@@ -42,29 +65,6 @@
     "sha512": "2c9cab4a46c4bd84a2ce61a2d8e8763d0f4ff0232f8533e4c8c74b34e2d3e4bde7b949a233481b5bf3957040622b1ab683165791de7cc692b0345cbf53aa4900",
     "size": 200794112,
     "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.2+9/bellsoft-jdk13.0.2+9-windows-amd64.msi",
-    "vendor": "bellsoft",
-    "version": "13.0.2+9"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "msi",
-    "filename": "bellsoft-jdk13.0.2+9-windows-amd64-lite.msi",
-    "image_type": "jdk",
-    "java_version": "13.0.2+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-02",
-    "md5": "dcae79af6f5215fdfa2d143e6330a249",
-    "os": "windows",
-    "release_type": "ga",
-    "sha1": "41da12e1ad3d038b2538b7d9e400c3e4a96d6ddb",
-    "sha256": "e189f12a7ca2ecd8f53158213b607c1e89a07fa5db92464f1814e93197afca4c",
-    "sha512": "a6374e8f3cbc215aa14e59f90e6593b763ceb1ad8cf028d5518f409631e9c31d6626aee1f65323794cbeb525b17124f1d04d61924c24a05c65c91190c52840a8",
-    "size": 76492800,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/13.0.2+9/bellsoft-jdk13.0.2+9-windows-amd64-lite.msi",
     "vendor": "bellsoft",
     "version": "13.0.2+9"
   },
@@ -159,27 +159,6 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [ ],
-    "file_type": "msi",
-    "filename": "bellsoft-jdk13-windows-amd64.msi",
-    "image_type": "jdk",
-    "java_version": "13",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-11",
-    "md5": "0ce62b1d38d8f3184a6d47cf14fecd2d",
-    "os": "windows",
-    "release_type": "ga",
-    "sha1": "3b06271bad06d874592229ff556ec85815997972",
-    "sha256": "a15710498af1365838f6c98e4f0391537f097fb3efd9757b5289bec1cf363547",
-    "sha512": "00d3159b593ce9daad621b7d84a37d2f8e3ab8b101f67e9cc19669ed343e196ce0f07c90a2fea5d35f816ac30b90c2b3570acce1853e68ac1de2e425d9eda1f3",
-    "size": 271036416,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-windows-amd64.msi",
-    "vendor": "bellsoft",
-    "version": "13"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
     "features": [
       "lite"
     ],
@@ -197,6 +176,27 @@
     "sha512": "2bdda91b59b51e8378004c889945b0c0643e5ea41f51cb216a366838119ac229373049487b3f79dc48634b8e0250f5201fa64de4dd37e513cc3a0d259b6fa919",
     "size": 76468224,
     "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-windows-amd64-lite.msi",
+    "vendor": "bellsoft",
+    "version": "13"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [ ],
+    "file_type": "msi",
+    "filename": "bellsoft-jdk13-windows-amd64.msi",
+    "image_type": "jdk",
+    "java_version": "13",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-11",
+    "md5": "0ce62b1d38d8f3184a6d47cf14fecd2d",
+    "os": "windows",
+    "release_type": "ga",
+    "sha1": "3b06271bad06d874592229ff556ec85815997972",
+    "sha256": "a15710498af1365838f6c98e4f0391537f097fb3efd9757b5289bec1cf363547",
+    "sha512": "00d3159b593ce9daad621b7d84a37d2f8e3ab8b101f67e9cc19669ed343e196ce0f07c90a2fea5d35f816ac30b90c2b3570acce1853e68ac1de2e425d9eda1f3",
+    "size": 271036416,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/13/bellsoft-jdk13-windows-amd64.msi",
     "vendor": "bellsoft",
     "version": "13"
   }

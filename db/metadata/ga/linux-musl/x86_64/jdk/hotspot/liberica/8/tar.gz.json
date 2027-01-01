@@ -3,30 +3,6 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
-      "lite",
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u482+10-linux-x64-musl-lite.tar.gz",
-    "image_type": "jdk",
-    "java_version": "1.8.0_482",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "2ef48925e967a0f8d8b088c28bf8673e",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "ae1b6146585d9dde7fcf4b7a38218965d5c1cd89",
-    "sha256": "f2bea39108b5e0b3ef7915ecacee5920385b3c1ba2ec8e49718555ce6dfe1810",
-    "sha512": "22a4ef64cbdaa6202342c8fa75d7fa28a37cba84a01b4306b22cd091e13f6a28b2e8f762af127718a369b2f059b8d195d095d4b72ee1c8b98133b5e0bceeae63",
-    "size": 52072893,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u482+10/bellsoft-jdk8u482+10-linux-x64-musl-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "8u482+10"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
       "musl"
     ],
     "file_type": "tar.gz",
@@ -54,21 +30,21 @@
       "musl"
     ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u472+11-linux-x64-musl-lite.tar.gz",
+    "filename": "bellsoft-jdk8u482+10-linux-x64-musl-lite.tar.gz",
     "image_type": "jdk",
-    "java_version": "1.8.0_472",
+    "java_version": "1.8.0_482",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-01",
-    "md5": "687ef029ced633ff2b8eee073a89a9db",
+    "last_verified": "2026-09-08",
+    "md5": "2ef48925e967a0f8d8b088c28bf8673e",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "b087a67d71ea2581e56dd733c16ddb016c2d7d44",
-    "sha256": "3b1d6c9d422e03bd27c87c17bb1012532df4ed6ade86182c3bf3133e98d9a27f",
-    "sha512": "aa8a81b64cac76f0997e5aed1c6ea5d74affba7964107e003c59b7b5d02b08358c11b3d39d1693e8132a0f17d55d049dfa53b2304c76748319d1dac29c217064",
-    "size": 52031405,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u472+11/bellsoft-jdk8u472+11-linux-x64-musl-lite.tar.gz",
+    "sha1": "ae1b6146585d9dde7fcf4b7a38218965d5c1cd89",
+    "sha256": "f2bea39108b5e0b3ef7915ecacee5920385b3c1ba2ec8e49718555ce6dfe1810",
+    "sha512": "22a4ef64cbdaa6202342c8fa75d7fa28a37cba84a01b4306b22cd091e13f6a28b2e8f762af127718a369b2f059b8d195d095d4b72ee1c8b98133b5e0bceeae63",
+    "size": 52072893,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u482+10/bellsoft-jdk8u482+10-linux-x64-musl-lite.tar.gz",
     "vendor": "bellsoft",
-    "version": "8u472+11"
+    "version": "8u482+10"
   },
   {
     "architecture": "x86_64",
@@ -90,6 +66,30 @@
     "sha512": "f161bee81e46cf4ff94075234bfef42e9daa571771ae27dce9f32c62e28a4dbba30676aa4c309ae0186ed2b4d805f935d955d21bd78aaf264eeb1e78dd5e1c99",
     "size": 105138661,
     "url": "https://github.com/bell-sw/Liberica/releases/download/8u472+11/bellsoft-jdk8u472+11-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "8u472+11"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite",
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk8u472+11-linux-x64-musl-lite.tar.gz",
+    "image_type": "jdk",
+    "java_version": "1.8.0_472",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-01",
+    "md5": "687ef029ced633ff2b8eee073a89a9db",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "b087a67d71ea2581e56dd733c16ddb016c2d7d44",
+    "sha256": "3b1d6c9d422e03bd27c87c17bb1012532df4ed6ade86182c3bf3133e98d9a27f",
+    "sha512": "aa8a81b64cac76f0997e5aed1c6ea5d74affba7964107e003c59b7b5d02b08358c11b3d39d1693e8132a0f17d55d049dfa53b2304c76748319d1dac29c217064",
+    "size": 52031405,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u472+11/bellsoft-jdk8u472+11-linux-x64-musl-lite.tar.gz",
     "vendor": "bellsoft",
     "version": "8u472+11"
   },
@@ -144,29 +144,6 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u462+11-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "1.8.0_462",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-02",
-    "md5": "9321e584160ae2f0668802977751b54b",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "48e1575dfec18fb5472ca6640625bdb55964294c",
-    "sha256": "a5998a0311334773d0859c41ef5db16f04499f6418fff7fe7bdbdf63f8494b5f",
-    "sha512": "33bba51938cc74ee4c9f9a5941c6b16bbce5e85f79dd28c34ffa51d6a2c4db2968cbc64a6fb0886f3878d39624a3d0b19faa690dbf79ccf767367f1a9590345c",
-    "size": 105119768,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u462+11/bellsoft-jdk8u462+11-linux-x64-musl.tar.gz",
-    "vendor": "bellsoft",
-    "version": "8u462+11"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
       "lite",
       "musl"
     ],
@@ -184,6 +161,29 @@
     "sha512": "12a1e95652f2d985f3618233445506b00935bd3d2e12ecb6c7dd6c9b2aefd80cc47e9ac78171e8832f5d33d0b6fdf37a507c85299c41194221b332ec420221a3",
     "size": 52024888,
     "url": "https://github.com/bell-sw/Liberica/releases/download/8u462+11/bellsoft-jdk8u462+11-linux-x64-musl-lite.tar.gz",
+    "vendor": "bellsoft",
+    "version": "8u462+11"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk8u462+11-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "1.8.0_462",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-02",
+    "md5": "9321e584160ae2f0668802977751b54b",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "48e1575dfec18fb5472ca6640625bdb55964294c",
+    "sha256": "a5998a0311334773d0859c41ef5db16f04499f6418fff7fe7bdbdf63f8494b5f",
+    "sha512": "33bba51938cc74ee4c9f9a5941c6b16bbce5e85f79dd28c34ffa51d6a2c4db2968cbc64a6fb0886f3878d39624a3d0b19faa690dbf79ccf767367f1a9590345c",
+    "size": 105119768,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u462+11/bellsoft-jdk8u462+11-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "8u462+11"
   },
@@ -238,6 +238,29 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk8u442+7-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "1.8.0_442",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-03",
+    "md5": "c607d13e9286552e40912d72818158d7",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "a14938d5b9b358805acd785fde9aff7312646ddf",
+    "sha256": "598e6717eabb8a4d866e32c8767df1df363d80ed658d4900155ba1a8f91180e9",
+    "sha512": "2dc76062d50c85e28623b8a36d838e2ef4a5820376f6dce2cb2697332912be86265c8fb01bacd93bd5f2f23eda83386b875ef338e4d60135a5f48fa8e00a41c9",
+    "size": 104934754,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u442+7/bellsoft-jdk8u442+7-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "8u442+7"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite",
       "musl"
     ],
@@ -262,24 +285,25 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "lite",
       "musl"
     ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u442+7-linux-x64-musl.tar.gz",
+    "filename": "bellsoft-jdk8u432+7-linux-x64-musl-lite.tar.gz",
     "image_type": "jdk",
-    "java_version": "1.8.0_442",
+    "java_version": "1.8.0_432",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-03",
-    "md5": "c607d13e9286552e40912d72818158d7",
+    "last_verified": "2026-09-04",
+    "md5": "eb1b7976c8cee2bdc3c31295b41e310e",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "a14938d5b9b358805acd785fde9aff7312646ddf",
-    "sha256": "598e6717eabb8a4d866e32c8767df1df363d80ed658d4900155ba1a8f91180e9",
-    "sha512": "2dc76062d50c85e28623b8a36d838e2ef4a5820376f6dce2cb2697332912be86265c8fb01bacd93bd5f2f23eda83386b875ef338e4d60135a5f48fa8e00a41c9",
-    "size": 104934754,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u442+7/bellsoft-jdk8u442+7-linux-x64-musl.tar.gz",
+    "sha1": "536c40f3105830f01438cdb680c93fb947039299",
+    "sha256": "4a957a17334083e791ba70911535653ff5f8166b1889b22c8d170cae6796fd7c",
+    "sha512": "c9441c6593fd63f4643f38c0aba86258239a75d37820bf34fc2864d3a9fc1bc8fa480f0746854779377ec1bf5f5bf9e0317d408100d295ea204d3fbc9b0e2ac9",
+    "size": 51931032,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u432+7/bellsoft-jdk8u432+7-linux-x64-musl-lite.tar.gz",
     "vendor": "bellsoft",
-    "version": "8u442+7"
+    "version": "8u432+7"
   },
   {
     "architecture": "x86_64",
@@ -301,30 +325,6 @@
     "sha512": "1eb4fe8d8d11bc59ffb7c5ead652f95668276c81bfd396cf24a63f0ccfef4c0f97be4fd85353e84eb3d045696e64d7414edab0aa20e37c16f91c6b24fe1442ac",
     "size": 104900699,
     "url": "https://github.com/bell-sw/Liberica/releases/download/8u432+7/bellsoft-jdk8u432+7-linux-x64-musl.tar.gz",
-    "vendor": "bellsoft",
-    "version": "8u432+7"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite",
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u432+7-linux-x64-musl-lite.tar.gz",
-    "image_type": "jdk",
-    "java_version": "1.8.0_432",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-04",
-    "md5": "eb1b7976c8cee2bdc3c31295b41e310e",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "536c40f3105830f01438cdb680c93fb947039299",
-    "sha256": "4a957a17334083e791ba70911535653ff5f8166b1889b22c8d170cae6796fd7c",
-    "sha512": "c9441c6593fd63f4643f38c0aba86258239a75d37820bf34fc2864d3a9fc1bc8fa480f0746854779377ec1bf5f5bf9e0317d408100d295ea204d3fbc9b0e2ac9",
-    "size": 51931032,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u432+7/bellsoft-jdk8u432+7-linux-x64-musl-lite.tar.gz",
     "vendor": "bellsoft",
     "version": "8u432+7"
   },
@@ -426,6 +426,29 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk8u402+7-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "1.8.0_402",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-09",
+    "md5": "fbebccb86e21c3bbaaa00168db5ff15c",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "bd6ddfd1f9ac104f4f9606a5d49997e8630ef8f3",
+    "sha256": "472525ead6208998e340e2a1b8493cc3caf832bccc71689208c64452eb774c66",
+    "sha512": "fd950b02e063d2460faf4cefbce8741ca067cfa4c8c726dcef7354ae18d441ee7b61d1f6c1b5f86dc3505b36d30bfe0ab273c17baf789bedc5179f03beea8c59",
+    "size": 104859757,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u402+7/bellsoft-jdk8u402+7-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "8u402+7"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite",
       "musl"
     ],
@@ -443,29 +466,6 @@
     "sha512": "44fe0af44d078f594ecbc0fc9f39ea6568d53e0fd0f69e13db899b0565832fa542deabc5e5d03d64cab70c021681c7e36063749ff5cf611aafa2c59d02c88c34",
     "size": 51907849,
     "url": "https://github.com/bell-sw/Liberica/releases/download/8u402+7/bellsoft-jdk8u402+7-linux-x64-musl-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "8u402+7"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u402+7-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "1.8.0_402",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-09",
-    "md5": "fbebccb86e21c3bbaaa00168db5ff15c",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "bd6ddfd1f9ac104f4f9606a5d49997e8630ef8f3",
-    "sha256": "472525ead6208998e340e2a1b8493cc3caf832bccc71689208c64452eb774c66",
-    "sha512": "fd950b02e063d2460faf4cefbce8741ca067cfa4c8c726dcef7354ae18d441ee7b61d1f6c1b5f86dc3505b36d30bfe0ab273c17baf789bedc5179f03beea8c59",
-    "size": 104859757,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u402+7/bellsoft-jdk8u402+7-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "8u402+7"
   },
@@ -520,6 +520,29 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk8u382+6-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "1.8.0_382",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-05",
+    "md5": "506ffc1fc41a9a5fe1b11cd769991b76",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "8adf5a1c064f04b21b71443013954850854c5fea",
+    "sha256": "7c0a8bae5966e3fc13ace7534d9ac7a07bd16e591283713be96e32150255c697",
+    "sha512": "5240341a4e0d07ba1be137f232db4b42f94e4db75a0cce75cdc06043949ec3b70655bc65e4f74a83d8d7bb1143b8533f19685f5918f0e78489153389e52894dc",
+    "size": 104846372,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u382+6/bellsoft-jdk8u382+6-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "8u382+6"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite",
       "musl"
     ],
@@ -537,29 +560,6 @@
     "sha512": "6c94b0e9758f401c2dc350a9b7861db2ed5e2936291fffe6a072089dbcf258f98d650c59ddf73657563aa88e9b8b28d10c287fff8bfb2ea1a810a96bd509c978",
     "size": 51898419,
     "url": "https://github.com/bell-sw/Liberica/releases/download/8u382+6/bellsoft-jdk8u382+6-linux-x64-musl-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "8u382+6"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u382+6-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "1.8.0_382",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "506ffc1fc41a9a5fe1b11cd769991b76",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "8adf5a1c064f04b21b71443013954850854c5fea",
-    "sha256": "7c0a8bae5966e3fc13ace7534d9ac7a07bd16e591283713be96e32150255c697",
-    "sha512": "5240341a4e0d07ba1be137f232db4b42f94e4db75a0cce75cdc06043949ec3b70655bc65e4f74a83d8d7bb1143b8533f19685f5918f0e78489153389e52894dc",
-    "size": 104846372,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u382+6/bellsoft-jdk8u382+6-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "8u382+6"
   },
@@ -614,6 +614,29 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk8u362+9-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "1.8.0_362",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-04",
+    "md5": "0055b70427528b87fb8810f3f8e121b5",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "94785ea1ad26105074793c19652551993c4acc65",
+    "sha256": "f9fd568a4a46ac0418dc1cf9c9aec2335ca5633703a9c70dafd4ff7ec69b0547",
+    "sha512": "338d8d1336c0b9d03a33f074e915e688e0f5f2ac6dc84f321460d9c8a1f2f7dd648f5384942005aba0e13103528c81ab62979b4cd12d47a272e6210fb26b3324",
+    "size": 104768949,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u362+9/bellsoft-jdk8u362+9-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "8u362+9"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite",
       "musl"
     ],
@@ -631,29 +654,6 @@
     "sha512": "f706cdd81d4dc4b7ebabfbb60728e6b3617f2049153bb94a01b4cf92460cb6cb5b1ccade6beeb0aab8159c8dbce5a3415e840036dd172d0c6b42faabe79059a6",
     "size": 51831008,
     "url": "https://github.com/bell-sw/Liberica/releases/download/8u362+9/bellsoft-jdk8u362+9-linux-x64-musl-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "8u362+9"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u362+9-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "1.8.0_362",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-04",
-    "md5": "0055b70427528b87fb8810f3f8e121b5",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "94785ea1ad26105074793c19652551993c4acc65",
-    "sha256": "f9fd568a4a46ac0418dc1cf9c9aec2335ca5633703a9c70dafd4ff7ec69b0547",
-    "sha512": "338d8d1336c0b9d03a33f074e915e688e0f5f2ac6dc84f321460d9c8a1f2f7dd648f5384942005aba0e13103528c81ab62979b4cd12d47a272e6210fb26b3324",
-    "size": 104768949,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u362+9/bellsoft-jdk8u362+9-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "8u362+9"
   },
@@ -708,29 +708,6 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u345+1-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "1.8.0_345",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "10f450a7da2fa554ea4995c813a31f5c",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "3431b676764e6ca4cbb0f6cfdfa772cb4beb0117",
-    "sha256": "d297a997414e416238eb401b206cb876a4dd9768ddef4e880b8cd9c899bf24de",
-    "sha512": "57e4f97f09224739cc191855668cff70b03ece4639cc1c664f7435992435d345895120e5aa209a9111934baebc9a9b14d70a1955aee01f35a8401208d83a5b66",
-    "size": 104755468,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u345+1/bellsoft-jdk8u345+1-linux-x64-musl.tar.gz",
-    "vendor": "bellsoft",
-    "version": "8u345+1"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
       "lite",
       "musl"
     ],
@@ -748,6 +725,29 @@
     "sha512": "a356e2c4abbca6788e82eea94b23ae33407c8e7c81eccdd65b291ec8473f5b16adbb84d6a59f0b03b8aa4bb229a00fe4308933fbe4b6cb262a25a5ce923b7992",
     "size": 51827097,
     "url": "https://github.com/bell-sw/Liberica/releases/download/8u345+1/bellsoft-jdk8u345+1-linux-x64-musl-lite.tar.gz",
+    "vendor": "bellsoft",
+    "version": "8u345+1"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk8u345+1-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "1.8.0_345",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-08",
+    "md5": "10f450a7da2fa554ea4995c813a31f5c",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "3431b676764e6ca4cbb0f6cfdfa772cb4beb0117",
+    "sha256": "d297a997414e416238eb401b206cb876a4dd9768ddef4e880b8cd9c899bf24de",
+    "sha512": "57e4f97f09224739cc191855668cff70b03ece4639cc1c664f7435992435d345895120e5aa209a9111934baebc9a9b14d70a1955aee01f35a8401208d83a5b66",
+    "size": 104755468,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u345+1/bellsoft-jdk8u345+1-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "8u345+1"
   },
@@ -943,6 +943,29 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk8u312+7-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "1.8.0_312",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-04",
+    "md5": "19145e511a7e9eb1ae22af6768d89f6c",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "1f97989c02b087e9e26df8dc6338267465ff62d3",
+    "sha256": "e7df1addb542c503341913934530dab0dc4515cca8c86b2fb1acc00503b57711",
+    "sha512": "03c6a4b6965b45c8dd4554a6407092706cb4d901811c46d3bdaa55ede069026dd20b03085dec421bd00a2e8f98558e1d7f53398b60799514d88dcf6a4127edd6",
+    "size": 104882444,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/8u312+7/bellsoft-jdk8u312+7-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "8u312+7"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite",
       "musl"
     ],
@@ -960,29 +983,6 @@
     "sha512": "eea0b14e9ac21c418b9d4e4af480d381e2087b0caaff4eccf6d51d1e56488d62f9b5030d29e6a5f4ffc60145601ebbb0fab908f001368ac4eeb7b256638aa8eb",
     "size": 51787351,
     "url": "https://github.com/bell-sw/Liberica/releases/download/8u312+7/bellsoft-jdk8u312+7-linux-x64-musl-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "8u312+7"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk8u312+7-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "1.8.0_312",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-04",
-    "md5": "19145e511a7e9eb1ae22af6768d89f6c",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "1f97989c02b087e9e26df8dc6338267465ff62d3",
-    "sha256": "e7df1addb542c503341913934530dab0dc4515cca8c86b2fb1acc00503b57711",
-    "sha512": "03c6a4b6965b45c8dd4554a6407092706cb4d901811c46d3bdaa55ede069026dd20b03085dec421bd00a2e8f98558e1d7f53398b60799514d88dcf6a4127edd6",
-    "size": 104882444,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/8u312+7/bellsoft-jdk8u312+7-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "8u312+7"
   },

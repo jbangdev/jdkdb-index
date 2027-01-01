@@ -71,6 +71,27 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
+    "features": [ ],
+    "file_type": "rpm",
+    "filename": "bellsoft-jdk23.0.1+13-linux-amd64.rpm",
+    "image_type": "jdk",
+    "java_version": "23.0.1+13",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-08-31",
+    "md5": "d4bb9ddcd70b3d25d48fbfb7da70b49e",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "ab4c01eb3dd4d907b329eceece245beb0aa50fd7",
+    "sha256": "c054f1fa088b6693fbef22eddcb11344227d11f3ffed358576fefbaa5be2a836",
+    "sha512": "dc5d9da43cb1cfde82d0e2deb02ee88a7316568ae969a0bfe1aa664d54e4e23e5b847e570f84e1e04420f0b52db52d27f7b189c535c71e9430658a5b68db7d89",
+    "size": 213564764,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-amd64.rpm",
+    "vendor": "bellsoft",
+    "version": "23.0.1+13"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
     "features": [
       "libericafx",
       "minimal-vm",
@@ -96,27 +117,6 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [ ],
-    "file_type": "rpm",
-    "filename": "bellsoft-jdk23.0.1+13-linux-amd64.rpm",
-    "image_type": "jdk",
-    "java_version": "23.0.1+13",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-08-31",
-    "md5": "d4bb9ddcd70b3d25d48fbfb7da70b49e",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "ab4c01eb3dd4d907b329eceece245beb0aa50fd7",
-    "sha256": "c054f1fa088b6693fbef22eddcb11344227d11f3ffed358576fefbaa5be2a836",
-    "sha512": "dc5d9da43cb1cfde82d0e2deb02ee88a7316568ae969a0bfe1aa664d54e4e23e5b847e570f84e1e04420f0b52db52d27f7b189c535c71e9430658a5b68db7d89",
-    "size": 213564764,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-amd64.rpm",
-    "vendor": "bellsoft",
-    "version": "23.0.1+13"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
     "features": [
       "lite"
     ],
@@ -136,6 +136,27 @@
     "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-amd64-lite.rpm",
     "vendor": "bellsoft",
     "version": "23.0.1+13"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [ ],
+    "file_type": "rpm",
+    "filename": "bellsoft-jdk23+38-linux-amd64.rpm",
+    "image_type": "jdk",
+    "java_version": "23+38",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-01",
+    "md5": "1773d7e157b30e55c0da9ba6ad1af509",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "68ce0b8c39606e2779e3e28f94048d3ffcfaa996",
+    "sha256": "2f89c401490af6fcbf21c9778861c47514ca2e999210b12cd2b565c2635bac42",
+    "sha512": "45baaa273f261394a3400cc190fe192d45058aab59c84557a4238da5f46847f6cfebdeb167adca0760343e2e9e6dd785b210602d4f4343cf3654157c119c6193",
+    "size": 213524628,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/23+38/bellsoft-jdk23+38-linux-amd64.rpm",
+    "vendor": "bellsoft",
+    "version": "23+38"
   },
   {
     "architecture": "x86_64",
@@ -188,23 +209,26 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [ ],
+    "features": [
+      "leyden"
+    ],
     "file_type": "rpm",
-    "filename": "bellsoft-jdk23+38-linux-amd64.rpm",
+    "filename": "bellsoft-jdk23+25-ea-linux-amd64-leyden.rpm",
     "image_type": "jdk",
-    "java_version": "23+38",
+    "java_version": "23+25-ea",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-01",
-    "md5": "1773d7e157b30e55c0da9ba6ad1af509",
+    "last_verified": "2026-08-26",
+    "md5": "5e9d94b73fbb0c958a6ca6a61de164f2",
     "os": "linux",
-    "release_type": "ga",
-    "sha1": "68ce0b8c39606e2779e3e28f94048d3ffcfaa996",
-    "sha256": "2f89c401490af6fcbf21c9778861c47514ca2e999210b12cd2b565c2635bac42",
-    "sha512": "45baaa273f261394a3400cc190fe192d45058aab59c84557a4238da5f46847f6cfebdeb167adca0760343e2e9e6dd785b210602d4f4343cf3654157c119c6193",
-    "size": 213524628,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/23+38/bellsoft-jdk23+38-linux-amd64.rpm",
+    "release_type": "ea",
+    "sha1": "e01ad2e9aae00d5cf6ae552912a2e9ebe8226b09",
+    "sha256": "23ae7756ba2f77ad1f6729a4aa23f0e695e2d7e7e7b0f88d31d17d35d7b2801f",
+    "sha512": "c721d92329c547f7f26d35fd4b63d516d2c4e8110bb8a4b9d8bcb843daefe6a6cc141d815c4ede0809f12053bed71918fe4a589597d7d51230960391d16bfdac",
+    "size": 193695904,
+    "unlisted_since": "2026-08-12",
+    "url": "https://github.com/bell-sw/Liberica/releases/download/23+25-ea-leyden/bellsoft-jdk23+25-ea-linux-amd64-leyden.rpm",
     "vendor": "bellsoft",
-    "version": "23+38"
+    "version": "23+25-ea"
   },
   {
     "architecture": "x86_64",
@@ -228,30 +252,6 @@
     "size": 78331844,
     "unlisted_since": "2026-08-12",
     "url": "https://github.com/bell-sw/Liberica/releases/download/23+25-ea-leyden/bellsoft-jdk23+25-ea-linux-amd64-lite-leyden.rpm",
-    "vendor": "bellsoft",
-    "version": "23+25-ea"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "leyden"
-    ],
-    "file_type": "rpm",
-    "filename": "bellsoft-jdk23+25-ea-linux-amd64-leyden.rpm",
-    "image_type": "jdk",
-    "java_version": "23+25-ea",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-08-26",
-    "md5": "5e9d94b73fbb0c958a6ca6a61de164f2",
-    "os": "linux",
-    "release_type": "ea",
-    "sha1": "e01ad2e9aae00d5cf6ae552912a2e9ebe8226b09",
-    "sha256": "23ae7756ba2f77ad1f6729a4aa23f0e695e2d7e7e7b0f88d31d17d35d7b2801f",
-    "sha512": "c721d92329c547f7f26d35fd4b63d516d2c4e8110bb8a4b9d8bcb843daefe6a6cc141d815c4ede0809f12053bed71918fe4a589597d7d51230960391d16bfdac",
-    "size": 193695904,
-    "unlisted_since": "2026-08-12",
-    "url": "https://github.com/bell-sw/Liberica/releases/download/23+25-ea-leyden/bellsoft-jdk23+25-ea-linux-amd64-leyden.rpm",
     "vendor": "bellsoft",
     "version": "23+25-ea"
   }

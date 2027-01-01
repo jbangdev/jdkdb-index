@@ -46,6 +46,27 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
+    "features": [ ],
+    "file_type": "zip",
+    "filename": "zulu19.30.11-ca-jdk19.0.1-macosx_x64.zip",
+    "image_type": "jdk",
+    "java_version": "19.0.1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-07",
+    "md5": "6d47a9d74ecd44be70b693a4af200099",
+    "os": "macosx",
+    "release_type": "ga",
+    "sha1": "b45a9855f5ebc836113eecbda482acf24c10dbbe",
+    "sha256": "f30d7a7799a3b8fc21953b1bf2d9379ffec869128ac4828021f7303d42a221ca",
+    "sha512": "a56a3ff9b7b5d89ede0d1fa46ee44c8eaeb9b2ebadcae130d0c3a9a71fb3d5ccd82e1656507bf31d97e3958905a59c4ae84cd33d867941229dd078b3de10f5e5",
+    "size": 205440874,
+    "url": "https://static.azul.com/zulu/bin/zulu19.30.11-ca-jdk19.0.1-macosx_x64.zip",
+    "vendor": "azul",
+    "version": "19.30.11"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "zulu",
     "features": [
       "javafx"
     ],
@@ -69,23 +90,25 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
-    "features": [ ],
+    "features": [
+      "javafx"
+    ],
     "file_type": "zip",
-    "filename": "zulu19.30.11-ca-jdk19.0.1-macosx_x64.zip",
+    "filename": "zulu19.28.81-ca-fx-jdk19.0.0-macosx_x64.zip",
     "image_type": "jdk",
-    "java_version": "19.0.1",
+    "java_version": "19.0.0",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-07",
-    "md5": "6d47a9d74ecd44be70b693a4af200099",
+    "last_verified": "2026-09-10",
+    "md5": "877f4385a2eff2518b4fbdda1a4c1fc0",
     "os": "macosx",
     "release_type": "ga",
-    "sha1": "b45a9855f5ebc836113eecbda482acf24c10dbbe",
-    "sha256": "f30d7a7799a3b8fc21953b1bf2d9379ffec869128ac4828021f7303d42a221ca",
-    "sha512": "a56a3ff9b7b5d89ede0d1fa46ee44c8eaeb9b2ebadcae130d0c3a9a71fb3d5ccd82e1656507bf31d97e3958905a59c4ae84cd33d867941229dd078b3de10f5e5",
-    "size": 205440874,
-    "url": "https://static.azul.com/zulu/bin/zulu19.30.11-ca-jdk19.0.1-macosx_x64.zip",
+    "sha1": "f8f922747ed8533dcac8475526cc179e3c3a30e9",
+    "sha256": "0bc4175e2dec6ed245470e91bbf870e2ad34375d0d4df57a12a4b79b289dcc2f",
+    "sha512": "2d94746e7c8ea4c5b80e61f706c4c62404597f0303f1e01a7349ed79391f785fe78988fa03efd475e7096edc533747bf3025b834e08e9f4b01618a294924c69b",
+    "size": 287563324,
+    "url": "https://static.azul.com/zulu/bin/zulu19.28.81-ca-fx-jdk19.0.0-macosx_x64.zip",
     "vendor": "azul",
-    "version": "19.30.11"
+    "version": "19.28.81"
   },
   {
     "architecture": "x86_64",
@@ -105,29 +128,6 @@
     "sha512": "27fb4a4a641e6501faf2bf3ed6f0ac6455c3605f0ecda71ce61f2fd5b98bb5944add14cb90e1fba9dd8e3e1ca18b27a42c2f9e20c8fb0f9a3e6b17f48f99696e",
     "size": 205177485,
     "url": "https://static.azul.com/zulu/bin/zulu19.28.81-ca-jdk19.0.0-macosx_x64.zip",
-    "vendor": "azul",
-    "version": "19.28.81"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "zulu",
-    "features": [
-      "javafx"
-    ],
-    "file_type": "zip",
-    "filename": "zulu19.28.81-ca-fx-jdk19.0.0-macosx_x64.zip",
-    "image_type": "jdk",
-    "java_version": "19.0.0",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-10",
-    "md5": "877f4385a2eff2518b4fbdda1a4c1fc0",
-    "os": "macosx",
-    "release_type": "ga",
-    "sha1": "f8f922747ed8533dcac8475526cc179e3c3a30e9",
-    "sha256": "0bc4175e2dec6ed245470e91bbf870e2ad34375d0d4df57a12a4b79b289dcc2f",
-    "sha512": "2d94746e7c8ea4c5b80e61f706c4c62404597f0303f1e01a7349ed79391f785fe78988fa03efd475e7096edc533747bf3025b834e08e9f4b01618a294924c69b",
-    "size": 287563324,
-    "url": "https://static.azul.com/zulu/bin/zulu19.28.81-ca-fx-jdk19.0.0-macosx_x64.zip",
     "vendor": "azul",
     "version": "19.28.81"
   },

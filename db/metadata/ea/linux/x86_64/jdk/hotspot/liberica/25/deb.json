@@ -2,6 +2,28 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
+    "features": [ ],
+    "file_type": "deb",
+    "filename": "bellsoft-jdk25+26-ea-linux-amd64.deb",
+    "image_type": "jdk",
+    "java_version": "25+26-ea",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-08-29",
+    "md5": "6a55e3f99b90ef2d4faf75f2ad55aa4d",
+    "os": "linux",
+    "release_type": "ea",
+    "sha1": "ceb5554b2e3f4a69bf7195d5b103c4d98e9def9d",
+    "sha256": "0f9de530e8ba2067459711ba7a92b8977765920055425fe7dbdf409d8b94907f",
+    "sha512": "a00f970550fe40e7b5fef6955cb66cad489453ce3cf8d0c8a3275dfc2ad554c0394d94a7b1796b4ed95e2054ea88e063915669bc72a0a10b35cedf048eb86fcd",
+    "size": 220253836,
+    "unlisted_since": "2026-08-12",
+    "url": "https://github.com/bell-sw/Liberica/releases/download/25+26-ea/bellsoft-jdk25+26-ea-linux-amd64.deb",
+    "vendor": "bellsoft",
+    "version": "25+26-ea"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
     "features": [
       "lite"
     ],
@@ -26,24 +48,27 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [ ],
+    "features": [
+      "lite",
+      "leyden"
+    ],
     "file_type": "deb",
-    "filename": "bellsoft-jdk25+26-ea-linux-amd64.deb",
+    "filename": "bellsoft-jdk25+21-ea-linux-amd64-lite-leyden.deb",
     "image_type": "jdk",
-    "java_version": "25+26-ea",
+    "java_version": "25+21-ea",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-08-29",
-    "md5": "6a55e3f99b90ef2d4faf75f2ad55aa4d",
+    "last_verified": "2026-08-27",
+    "md5": "43f3767b66b45d57559d37acfee18b80",
     "os": "linux",
     "release_type": "ea",
-    "sha1": "ceb5554b2e3f4a69bf7195d5b103c4d98e9def9d",
-    "sha256": "0f9de530e8ba2067459711ba7a92b8977765920055425fe7dbdf409d8b94907f",
-    "sha512": "a00f970550fe40e7b5fef6955cb66cad489453ce3cf8d0c8a3275dfc2ad554c0394d94a7b1796b4ed95e2054ea88e063915669bc72a0a10b35cedf048eb86fcd",
-    "size": 220253836,
+    "sha1": "651a46fc1aa7ea1239bd9ed91fcc02f59ae74661",
+    "sha256": "b2eb1abc7e98017585e1ca35db8937fbf40958ecf838a5aba567248e2598a993",
+    "sha512": "9440b4f7dffa6088e89ec4b29ab1df7ea2c35dfcf46a5ae7884365cafa2e6bf2c1444a67d17fce43cfb589cbf3a2372559ec7713356cb57a9b08871eb1b2a6d0",
+    "size": 77471928,
     "unlisted_since": "2026-08-12",
-    "url": "https://github.com/bell-sw/Liberica/releases/download/25+26-ea/bellsoft-jdk25+26-ea-linux-amd64.deb",
+    "url": "https://github.com/bell-sw/Liberica/releases/download/25+21-ea-leyden/bellsoft-jdk25+21-ea-linux-amd64-lite-leyden.deb",
     "vendor": "bellsoft",
-    "version": "25+26-ea"
+    "version": "25+21-ea"
   },
   {
     "architecture": "x86_64",
@@ -66,31 +91,6 @@
     "size": 193488402,
     "unlisted_since": "2026-08-12",
     "url": "https://github.com/bell-sw/Liberica/releases/download/25+21-ea-leyden/bellsoft-jdk25+21-ea-linux-amd64-leyden.deb",
-    "vendor": "bellsoft",
-    "version": "25+21-ea"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite",
-      "leyden"
-    ],
-    "file_type": "deb",
-    "filename": "bellsoft-jdk25+21-ea-linux-amd64-lite-leyden.deb",
-    "image_type": "jdk",
-    "java_version": "25+21-ea",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-08-27",
-    "md5": "43f3767b66b45d57559d37acfee18b80",
-    "os": "linux",
-    "release_type": "ea",
-    "sha1": "651a46fc1aa7ea1239bd9ed91fcc02f59ae74661",
-    "sha256": "b2eb1abc7e98017585e1ca35db8937fbf40958ecf838a5aba567248e2598a993",
-    "sha512": "9440b4f7dffa6088e89ec4b29ab1df7ea2c35dfcf46a5ae7884365cafa2e6bf2c1444a67d17fce43cfb589cbf3a2372559ec7713356cb57a9b08871eb1b2a6d0",
-    "size": 77471928,
-    "unlisted_since": "2026-08-12",
-    "url": "https://github.com/bell-sw/Liberica/releases/download/25+21-ea-leyden/bellsoft-jdk25+21-ea-linux-amd64-lite-leyden.deb",
     "vendor": "bellsoft",
     "version": "25+21-ea"
   }

@@ -3,6 +3,29 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "debian",
     "features": [
+      "hard-float"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre_11.0.34~1ea-1_armhf.deb",
+    "image_type": "jre",
+    "java_version": "11.0.34",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-12-19",
+    "md5": "3e2149b65817630e0f9f6834ebf3a710",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "ed9c50c706182daf4f80987f81cee64c693c9836",
+    "sha256": "b1bc2ba114085a2da32fb9c051f2d110773d776cd006819115fcb044f04d0588",
+    "sha512": "034a3f16b004886a1898054a9caeecf7b126c6f3e00f3b051e2eafe3acec6cda9db9f3f7bbed37f8c63463bd6c3c834cd5477ff45ad130cd0aaf072f605e5ab2",
+    "size": 174324,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.34~1ea-1_armhf.deb",
+    "vendor": "debian",
+    "version": "11.0.34~1ea-1"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "debian",
+    "features": [
       "headless",
       "hard-float"
     ],
@@ -20,29 +43,6 @@
     "sha512": "99586cfb401ee72fe31ea74b921729e7c43a5ce3d198b808009e17ac4865240c499cc8a9ba1f8db586e04e2ae2b314a3c10dc0fdc6836cae28ceab56024d11c5",
     "size": 34083560,
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.34~1ea-1_armhf.deb",
-    "vendor": "debian",
-    "version": "11.0.34~1ea-1"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "debian",
-    "features": [
-      "hard-float"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre_11.0.34~1ea-1_armhf.deb",
-    "image_type": "jre",
-    "java_version": "11.0.34",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-12-19",
-    "md5": "3e2149b65817630e0f9f6834ebf3a710",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "ed9c50c706182daf4f80987f81cee64c693c9836",
-    "sha256": "b1bc2ba114085a2da32fb9c051f2d110773d776cd006819115fcb044f04d0588",
-    "sha512": "034a3f16b004886a1898054a9caeecf7b126c6f3e00f3b051e2eafe3acec6cda9db9f3f7bbed37f8c63463bd6c3c834cd5477ff45ad130cd0aaf072f605e5ab2",
-    "size": 174324,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.34~1ea-1_armhf.deb",
     "vendor": "debian",
     "version": "11.0.34~1ea-1"
   },
@@ -197,30 +197,6 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "debian",
     "features": [
-      "hard-float"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre_11.0.33+9-1_armhf.deb",
-    "image_type": "jre",
-    "java_version": "11.0.33+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-11-03",
-    "md5": "9b6b70f484f966295580cdf95308e07f",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "8444a8ed4a5feabdf6212693d0fcb3c4ec109817",
-    "sha256": "adbdc9c22cd5fe588c8a26aaf020ab71d68975ed970751d8a109887e9f9a82a3",
-    "sha512": "6f20d65ffe3f80cd6c89e4933f04e27215c8aeb53964b59661f0bbfe9981e35d52c752e6533e4665fb47e281c17d2ac17a4b36b647f873f9135c7f1f38467fa7",
-    "size": 174340,
-    "unlisted_since": "2026-11-23",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.33+9-1_armhf.deb",
-    "vendor": "debian",
-    "version": "11.0.33+9-1"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "debian",
-    "features": [
       "headless",
       "hard-float"
     ],
@@ -249,22 +225,22 @@
       "hard-float"
     ],
     "file_type": "deb",
-    "filename": "openjdk-11-jre_11.0.32.1+1-2_armhf.deb",
+    "filename": "openjdk-11-jre_11.0.33+9-1_armhf.deb",
     "image_type": "jre",
-    "java_version": "11.0.32.1+1",
+    "java_version": "11.0.33+9",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-12",
-    "md5": "be481b092693cde05fe640995cfacddc",
+    "last_verified": "2026-11-03",
+    "md5": "9b6b70f484f966295580cdf95308e07f",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "06a4f45c51b92b1877dcb09269f76506b20e2ff2",
-    "sha256": "e77e325aa15a4620d1bcff6e388a18bffa3b291b3ec139fdc078c44038e7478a",
-    "sha512": "0bf87575647d70c98bbd46481ba89d5dd1e8f02668bf30703e2d9f991bf07b5fb7bc2b0f849d724b1da7593a481ef7a471a4b7735d5c255bb36d95830db8ffe1",
-    "size": 174344,
-    "unlisted_since": "2026-09-18",
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.32.1+1-2_armhf.deb",
+    "sha1": "8444a8ed4a5feabdf6212693d0fcb3c4ec109817",
+    "sha256": "adbdc9c22cd5fe588c8a26aaf020ab71d68975ed970751d8a109887e9f9a82a3",
+    "sha512": "6f20d65ffe3f80cd6c89e4933f04e27215c8aeb53964b59661f0bbfe9981e35d52c752e6533e4665fb47e281c17d2ac17a4b36b647f873f9135c7f1f38467fa7",
+    "size": 174340,
+    "unlisted_since": "2026-11-23",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.33+9-1_armhf.deb",
     "vendor": "debian",
-    "version": "11.0.32.1+1-2"
+    "version": "11.0.33+9-1"
   },
   {
     "architecture": "arm32-vfp-hflt",
@@ -288,6 +264,30 @@
     "size": 34064556,
     "unlisted_since": "2026-09-18",
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.32.1+1-2_armhf.deb",
+    "vendor": "debian",
+    "version": "11.0.32.1+1-2"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "debian",
+    "features": [
+      "hard-float"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre_11.0.32.1+1-2_armhf.deb",
+    "image_type": "jre",
+    "java_version": "11.0.32.1+1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-12",
+    "md5": "be481b092693cde05fe640995cfacddc",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "06a4f45c51b92b1877dcb09269f76506b20e2ff2",
+    "sha256": "e77e325aa15a4620d1bcff6e388a18bffa3b291b3ec139fdc078c44038e7478a",
+    "sha512": "0bf87575647d70c98bbd46481ba89d5dd1e8f02668bf30703e2d9f991bf07b5fb7bc2b0f849d724b1da7593a481ef7a471a4b7735d5c255bb36d95830db8ffe1",
+    "size": 174344,
+    "unlisted_since": "2026-09-18",
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.32.1+1-2_armhf.deb",
     "vendor": "debian",
     "version": "11.0.32.1+1-2"
   },
@@ -344,6 +344,29 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "debian",
     "features": [
+      "hard-float"
+    ],
+    "file_type": "deb",
+    "filename": "openjdk-11-jre_11.0.24+8-2~deb11u1_armhf.deb",
+    "image_type": "jre",
+    "java_version": "11.0.24+8",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-08-31",
+    "md5": "4af48f48b638728cd7371470a1dfa7d6",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "109986074a41b83af37d8f02d9de6dd0af1b8a72",
+    "sha256": "6035194c3b1ab63630a06198d77cb27830697488ac08974b8a1fcca7096d0236",
+    "sha512": "0410a9702f2a28bab314af7e80d2420d9ebdb5bbcb80a5298ea977295d16843078b81a0cf05c484282885231b8a5dd44cd9d2a51085fbe0395c78c7f4afe954f",
+    "size": 171392,
+    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.24+8-2~deb11u1_armhf.deb",
+    "vendor": "debian",
+    "version": "11.0.24+8-2~deb11u1"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "debian",
+    "features": [
       "headless",
       "hard-float"
     ],
@@ -361,29 +384,6 @@
     "sha512": "5d27d5e83762d624636450102afc3dfdb4d92b38c45f22d0b7673d3d9f4315f080d91fa90ea8cb8b2c8152220c9882d502e831ac17f1765426ae5984eab3d829",
     "size": 33825180,
     "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre-headless_11.0.24+8-2~deb11u1_armhf.deb",
-    "vendor": "debian",
-    "version": "11.0.24+8-2~deb11u1"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "debian",
-    "features": [
-      "hard-float"
-    ],
-    "file_type": "deb",
-    "filename": "openjdk-11-jre_11.0.24+8-2~deb11u1_armhf.deb",
-    "image_type": "jre",
-    "java_version": "11.0.24+8",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-08-31",
-    "md5": "4af48f48b638728cd7371470a1dfa7d6",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "109986074a41b83af37d8f02d9de6dd0af1b8a72",
-    "sha256": "6035194c3b1ab63630a06198d77cb27830697488ac08974b8a1fcca7096d0236",
-    "sha512": "0410a9702f2a28bab314af7e80d2420d9ebdb5bbcb80a5298ea977295d16843078b81a0cf05c484282885231b8a5dd44cd9d2a51085fbe0395c78c7f4afe954f",
-    "size": 171392,
-    "url": "http://ftp.debian.org/debian/pool/main/o/openjdk-11/openjdk-11-jre_11.0.24+8-2~deb11u1_armhf.deb",
     "vendor": "debian",
     "version": "11.0.24+8-2~deb11u1"
   },

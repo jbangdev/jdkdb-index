@@ -71,31 +71,6 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
-    "features": [
-      "libericafx",
-      "minimal-vm",
-      "javafx"
-    ],
-    "file_type": "rpm",
-    "filename": "bellsoft-jdk14.0.1+8-linux-amd64-full.rpm",
-    "image_type": "jdk",
-    "java_version": "14.0.1+8",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-08-31",
-    "md5": "232270ac19a280cb23fd10d3a371837a",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "b0a133595cf0d49ff0653b1a9db87fdb53da323a",
-    "sha256": "8cd77227e3ac424bcf7ddcb96cca5190de1c632530cdf5e4d775175cccc1e1fd",
-    "sha512": "eabd813bd15d9368a52dd73d4e10ace3ad67e8919043e8f2ad51fdf0d185a73eb1a7e9730499349cb2c53fd70c48a3073724095e90f67b4965795e50424b6b4c",
-    "size": 275005252,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/14.0.1+8/bellsoft-jdk14.0.1+8-linux-amd64-full.rpm",
-    "vendor": "bellsoft",
-    "version": "14.0.1+8"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
     "features": [ ],
     "file_type": "rpm",
     "filename": "bellsoft-jdk14.0.1+8-linux-amd64.rpm",
@@ -140,6 +115,54 @@
   {
     "architecture": "x86_64",
     "distro": "liberica",
+    "features": [
+      "libericafx",
+      "minimal-vm",
+      "javafx"
+    ],
+    "file_type": "rpm",
+    "filename": "bellsoft-jdk14.0.1+8-linux-amd64-full.rpm",
+    "image_type": "jdk",
+    "java_version": "14.0.1+8",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-08-31",
+    "md5": "232270ac19a280cb23fd10d3a371837a",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "b0a133595cf0d49ff0653b1a9db87fdb53da323a",
+    "sha256": "8cd77227e3ac424bcf7ddcb96cca5190de1c632530cdf5e4d775175cccc1e1fd",
+    "sha512": "eabd813bd15d9368a52dd73d4e10ace3ad67e8919043e8f2ad51fdf0d185a73eb1a7e9730499349cb2c53fd70c48a3073724095e90f67b4965795e50424b6b4c",
+    "size": 275005252,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/14.0.1+8/bellsoft-jdk14.0.1+8-linux-amd64-full.rpm",
+    "vendor": "bellsoft",
+    "version": "14.0.1+8"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "rpm",
+    "filename": "bellsoft-jdk14+36-linux-amd64-lite.rpm",
+    "image_type": "jdk",
+    "java_version": "14+36",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-06",
+    "md5": "b149866b9c9725aa2ab0fb9c16fd838a",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "53602070a5ec30f8037e761f814175e368f4d7ea",
+    "sha256": "bc6e8e6566bd29bf83895d45ebb8ff868248007f75eb3030be9edc61381e0078",
+    "sha512": "baddc07afb7cc7ee843c7972f238ba36ee48d3715c482ad2eaf4864bd4201a5510bbe0e125ab41fd2e8bef14a7f93fb247c6079c2d7fd7d6ca418e84fed9523f",
+    "size": 77170452,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/14+36/bellsoft-jdk14+36-linux-amd64-lite.rpm",
+    "vendor": "bellsoft",
+    "version": "14+36"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
     "features": [ ],
     "file_type": "rpm",
     "filename": "bellsoft-jdk14+36-linux-amd64.rpm",
@@ -180,29 +203,6 @@
     "sha512": "498014d2345cf47203bbba7cc8a4d38833201606628d1ad97848a7fc726b85c8a661ca2ed466871f97b92b9b7026f817e90b3c736b53a1bf17136f49106f351d",
     "size": 274983916,
     "url": "https://github.com/bell-sw/Liberica/releases/download/14+36/bellsoft-jdk14+36-linux-amd64-full.rpm",
-    "vendor": "bellsoft",
-    "version": "14+36"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "rpm",
-    "filename": "bellsoft-jdk14+36-linux-amd64-lite.rpm",
-    "image_type": "jdk",
-    "java_version": "14+36",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-06",
-    "md5": "b149866b9c9725aa2ab0fb9c16fd838a",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "53602070a5ec30f8037e761f814175e368f4d7ea",
-    "sha256": "bc6e8e6566bd29bf83895d45ebb8ff868248007f75eb3030be9edc61381e0078",
-    "sha512": "baddc07afb7cc7ee843c7972f238ba36ee48d3715c482ad2eaf4864bd4201a5510bbe0e125ab41fd2e8bef14a7f93fb247c6079c2d7fd7d6ca418e84fed9523f",
-    "size": 77170452,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/14+36/bellsoft-jdk14+36-linux-amd64-lite.rpm",
     "vendor": "bellsoft",
     "version": "14+36"
   }

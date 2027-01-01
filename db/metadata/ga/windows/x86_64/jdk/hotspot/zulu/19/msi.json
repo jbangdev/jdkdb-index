@@ -46,6 +46,27 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
+    "features": [ ],
+    "file_type": "msi",
+    "filename": "zulu19.30.11-ca-jdk19.0.1-win_x64.msi",
+    "image_type": "jdk",
+    "java_version": "19.0.1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-08",
+    "md5": "0a822ab47cfd9140c2a3f738608c21dc",
+    "os": "windows",
+    "release_type": "ga",
+    "sha1": "0c31d2f95e9aa4f59852b5687593a8a82767ada8",
+    "sha256": "387ce5f4b283ef6552f1efd56f901d7f17c891101ab743a3df66d12de50a9cd3",
+    "sha512": "1923a009b7763a96000a442d463e290459bbe27edcbd3e3ce2b1ff6a0f375abc95458496f1eb9dc03a3a604a248ee866f0c70c9f750b9c8e53da8457a5f58fd4",
+    "size": 179240960,
+    "url": "https://static.azul.com/zulu/bin/zulu19.30.11-ca-jdk19.0.1-win_x64.msi",
+    "vendor": "azul",
+    "version": "19.30.11"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "zulu",
     "features": [
       "javafx"
     ],
@@ -69,23 +90,25 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
-    "features": [ ],
+    "features": [
+      "javafx"
+    ],
     "file_type": "msi",
-    "filename": "zulu19.30.11-ca-jdk19.0.1-win_x64.msi",
+    "filename": "zulu19.28.81-ca-fx-jdk19.0.0-win_x64.msi",
     "image_type": "jdk",
-    "java_version": "19.0.1",
+    "java_version": "19.0.0",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "0a822ab47cfd9140c2a3f738608c21dc",
+    "last_verified": "2026-09-03",
+    "md5": "cf2cdd89c6e91bb6e668ba42a0c2bf37",
     "os": "windows",
     "release_type": "ga",
-    "sha1": "0c31d2f95e9aa4f59852b5687593a8a82767ada8",
-    "sha256": "387ce5f4b283ef6552f1efd56f901d7f17c891101ab743a3df66d12de50a9cd3",
-    "sha512": "1923a009b7763a96000a442d463e290459bbe27edcbd3e3ce2b1ff6a0f375abc95458496f1eb9dc03a3a604a248ee866f0c70c9f750b9c8e53da8457a5f58fd4",
-    "size": 179240960,
-    "url": "https://static.azul.com/zulu/bin/zulu19.30.11-ca-jdk19.0.1-win_x64.msi",
+    "sha1": "8198031ee97d59f7928a3551ecb361494f7ebfd0",
+    "sha256": "c1a0bcdddc35562c9355f18879e80d53c47bf9d669a49f1ea2bc9bacad754373",
+    "sha512": "d56e7c31150549265443869aae52032e34ca9bde13a5382c0213b4ea8c19b3ef34f4134a8d1968a40a379abaf62cdb8d56b78b2f804d1b087b30d094afb6a014",
+    "size": 245719040,
+    "url": "https://static.azul.com/zulu/bin/zulu19.28.81-ca-fx-jdk19.0.0-win_x64.msi",
     "vendor": "azul",
-    "version": "19.30.11"
+    "version": "19.28.81"
   },
   {
     "architecture": "x86_64",
@@ -105,29 +128,6 @@
     "sha512": "6bb7972f7c278e1da31c92aa8aff7a950e52e66f36b81a25bb3166909f50bb2d50c8cd577b9edd0639ffae550aeb56fae826c6a0a66146d2c38c23eab766cd94",
     "size": 179179520,
     "url": "https://static.azul.com/zulu/bin/zulu19.28.81-ca-jdk19.0.0-win_x64.msi",
-    "vendor": "azul",
-    "version": "19.28.81"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "zulu",
-    "features": [
-      "javafx"
-    ],
-    "file_type": "msi",
-    "filename": "zulu19.28.81-ca-fx-jdk19.0.0-win_x64.msi",
-    "image_type": "jdk",
-    "java_version": "19.0.0",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-03",
-    "md5": "cf2cdd89c6e91bb6e668ba42a0c2bf37",
-    "os": "windows",
-    "release_type": "ga",
-    "sha1": "8198031ee97d59f7928a3551ecb361494f7ebfd0",
-    "sha256": "c1a0bcdddc35562c9355f18879e80d53c47bf9d669a49f1ea2bc9bacad754373",
-    "sha512": "d56e7c31150549265443869aae52032e34ca9bde13a5382c0213b4ea8c19b3ef34f4134a8d1968a40a379abaf62cdb8d56b78b2f804d1b087b30d094afb6a014",
-    "size": 245719040,
-    "url": "https://static.azul.com/zulu/bin/zulu19.28.81-ca-fx-jdk19.0.0-win_x64.msi",
     "vendor": "azul",
     "version": "19.28.81"
   }

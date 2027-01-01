@@ -3,6 +3,29 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk22.0.2+11-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "22.0.2+11",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-05",
+    "md5": "c84b4a87d60dcdf3f27555ec21dd5a09",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "3c6541e9d8c1218e723218b78fdf0240cf0a9a0a",
+    "sha256": "868b1e9d71747cf27843accfd3687abe9c5416fc1862f747522fd9b693e2d4e2",
+    "sha512": "7645ce0510a060788bbc1f0337503308e6e7b94f04964055ee796127a7fb1604ab42afc04f0b2bfbb130f7b9677f96cf5ec8f700dffc38d1f878331f8524170b",
+    "size": 229159287,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.2+11/bellsoft-jdk22.0.2+11-linux-x64-musl.tar.gz",
+    "vendor": "bellsoft",
+    "version": "22.0.2+11"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite",
       "musl"
     ],
@@ -20,29 +43,6 @@
     "sha512": "239b92b06025a8791161ecc9fdc56bf7f745e53fa8cd4d2538b861774514e44429f378f84833f6b2f369ec565e6ef0041b432727285bce4a688001bedaff32e5",
     "size": 77413887,
     "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.2+11/bellsoft-jdk22.0.2+11-linux-x64-musl-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "22.0.2+11"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk22.0.2+11-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "22.0.2+11",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "c84b4a87d60dcdf3f27555ec21dd5a09",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "3c6541e9d8c1218e723218b78fdf0240cf0a9a0a",
-    "sha256": "868b1e9d71747cf27843accfd3687abe9c5416fc1862f747522fd9b693e2d4e2",
-    "sha512": "7645ce0510a060788bbc1f0337503308e6e7b94f04964055ee796127a7fb1604ab42afc04f0b2bfbb130f7b9677f96cf5ec8f700dffc38d1f878331f8524170b",
-    "size": 229159287,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.2+11/bellsoft-jdk22.0.2+11-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "22.0.2+11"
   },
@@ -97,53 +97,6 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk22.0.1+12-linux-x64-musl.tar.gz",
-    "image_type": "jdk",
-    "java_version": "22.0.1+12",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "62f77aeaf9386b0cdad1925d1b1ed59f",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "fa4f8e3a89dcb4b9f442b2fb72ba2aa990a6abd7",
-    "sha256": "04180eb8dfdeb57e32db35eb70158a92a7ed5570d665a3e21f70bfeb5cc8e427",
-    "sha512": "e123eb5c478903400e56e9ec67bf351ccfb3d4b3fae7fbe8bfd580e381761e301b69f1868db201367dc3829f00a6470132f91c10dc00a686a1675e7c11163f05",
-    "size": 229380943,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jdk22.0.1+12-linux-x64-musl.tar.gz",
-    "vendor": "bellsoft",
-    "version": "22.0.1+12"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite",
-      "musl"
-    ],
-    "file_type": "apk",
-    "filename": "bellsoft-jdk22.0.1+12-linux-x64-musl-lite.apk",
-    "image_type": "jdk",
-    "java_version": "22.0.1+12",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "7d6b0a3fb567a74ecf0bbac3c5d69892",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "21bd496c9322b7fe97ab962f0bce625503e30358",
-    "sha256": "109adcc90765d9e85102d56f483f8c6def7d13aa99527841a36b130f8c9a12b2",
-    "sha512": "030ee1f62361ccef9e6c7a4223ce112fe19f7fff0a778650aa7d266efa09b47dafbfe00678d88047ad7c2b94835c30d178ccdf047726f76d939dda6575d668c8",
-    "size": 77337005,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jdk22.0.1+12-linux-x64-musl-lite.apk",
-    "vendor": "bellsoft",
-    "version": "22.0.1+12"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
       "lite",
       "musl"
     ],
@@ -161,6 +114,29 @@
     "sha512": "86769e5d903c0e037ba41fd412441862e2b3e9176007c13c74882da0ef940a09580a3c87b7fa1654a14896bcd542b13745b1c649144ea175d55d60881ccabedc",
     "size": 77412809,
     "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jdk22.0.1+12-linux-x64-musl-lite.tar.gz",
+    "vendor": "bellsoft",
+    "version": "22.0.1+12"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk22.0.1+12-linux-x64-musl.tar.gz",
+    "image_type": "jdk",
+    "java_version": "22.0.1+12",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-08",
+    "md5": "62f77aeaf9386b0cdad1925d1b1ed59f",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "fa4f8e3a89dcb4b9f442b2fb72ba2aa990a6abd7",
+    "sha256": "04180eb8dfdeb57e32db35eb70158a92a7ed5570d665a3e21f70bfeb5cc8e427",
+    "sha512": "e123eb5c478903400e56e9ec67bf351ccfb3d4b3fae7fbe8bfd580e381761e301b69f1868db201367dc3829f00a6470132f91c10dc00a686a1675e7c11163f05",
+    "size": 229380943,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jdk22.0.1+12-linux-x64-musl.tar.gz",
     "vendor": "bellsoft",
     "version": "22.0.1+12"
   },
@@ -195,6 +171,30 @@
       "musl"
     ],
     "file_type": "apk",
+    "filename": "bellsoft-jdk22.0.1+12-linux-x64-musl-lite.apk",
+    "image_type": "jdk",
+    "java_version": "22.0.1+12",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-08",
+    "md5": "7d6b0a3fb567a74ecf0bbac3c5d69892",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "21bd496c9322b7fe97ab962f0bce625503e30358",
+    "sha256": "109adcc90765d9e85102d56f483f8c6def7d13aa99527841a36b130f8c9a12b2",
+    "sha512": "030ee1f62361ccef9e6c7a4223ce112fe19f7fff0a778650aa7d266efa09b47dafbfe00678d88047ad7c2b94835c30d178ccdf047726f76d939dda6575d668c8",
+    "size": 77337005,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+12/bellsoft-jdk22.0.1+12-linux-x64-musl-lite.apk",
+    "vendor": "bellsoft",
+    "version": "22.0.1+12"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
+      "lite",
+      "musl"
+    ],
+    "file_type": "apk",
     "filename": "bellsoft-jdk22.0.1+10-linux-x64-musl-lite.apk",
     "image_type": "jdk",
     "java_version": "22.0.1+10",
@@ -208,29 +208,6 @@
     "sha512": "4907ed28cea78bf88bc44dc4c74ab31c2a2da7fe569fdce59f5051afd8e8ee74c29203b875c3b9fb56effe0f53a95a89adf761e6fdd88e33ac5984330b25cf5f",
     "size": 77335513,
     "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+10/bellsoft-jdk22.0.1+10-linux-x64-musl-lite.apk",
-    "vendor": "bellsoft",
-    "version": "22.0.1+10"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "musl"
-    ],
-    "file_type": "apk",
-    "filename": "bellsoft-jdk22.0.1+10-linux-x64-musl.apk",
-    "image_type": "jdk",
-    "java_version": "22.0.1+10",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-08",
-    "md5": "d6261ef5844bcc86d0edb8920e011f48",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "103a9fc6c7e5e79c72af042d03d0cd24975b132d",
-    "sha256": "db46d3bc4822f12e9fe69049a6fd7f03bc747a172140894c33c767ae5b74cb7b",
-    "sha512": "73c9747428ed166490a5f7f58b8e127da0d25276af4f79ecc4445eb779bae14553bcde6b77f993c959c54df60450b3da38bed914ae79ab5948d1a5b84eee7ea6",
-    "size": 229850041,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+10/bellsoft-jdk22.0.1+10-linux-x64-musl.apk",
     "vendor": "bellsoft",
     "version": "22.0.1+10"
   },
@@ -285,23 +262,46 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "musl"
+    ],
+    "file_type": "apk",
+    "filename": "bellsoft-jdk22.0.1+10-linux-x64-musl.apk",
+    "image_type": "jdk",
+    "java_version": "22.0.1+10",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-08",
+    "md5": "d6261ef5844bcc86d0edb8920e011f48",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "103a9fc6c7e5e79c72af042d03d0cd24975b132d",
+    "sha256": "db46d3bc4822f12e9fe69049a6fd7f03bc747a172140894c33c767ae5b74cb7b",
+    "sha512": "73c9747428ed166490a5f7f58b8e127da0d25276af4f79ecc4445eb779bae14553bcde6b77f993c959c54df60450b3da38bed914ae79ab5948d1a5b84eee7ea6",
+    "size": 229850041,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/22.0.1+10/bellsoft-jdk22.0.1+10-linux-x64-musl.apk",
+    "vendor": "bellsoft",
+    "version": "22.0.1+10"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "lite",
       "musl"
     ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk22+37-linux-x64-musl-lite.tar.gz",
+    "file_type": "apk",
+    "filename": "bellsoft-jdk22+37-linux-x64-musl-lite.apk",
     "image_type": "jdk",
     "java_version": "22+37",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "9fad81c1ab5160b1a872234c03e6ae4b",
+    "last_verified": "2026-09-04",
+    "md5": "893f7d030196520cce3ef82539a75ae9",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "03a2cf4d57f6a3b8b80839fcddf033c0648ab865",
-    "sha256": "760d5bb6613f7a710eb899ead699fdfaf777faac579f836c0629a442d201cdc0",
-    "sha512": "183e2e4b27b792ad221cf7125cf6c9783097a58309fa5d331b4987abb455c8db35125aca3d2f7fa5fa9f557f6d3693fc43a8948a275be7bc59458739a0b47a63",
-    "size": 77423261,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/22+37/bellsoft-jdk22+37-linux-x64-musl-lite.tar.gz",
+    "sha1": "1ac2dacde7d2adfb1b3b5e93a581343633e14156",
+    "sha256": "ab8795f8260eafbb0b00894ae0cc46ecaad40adc677695b6d6ed600423b628b0",
+    "sha512": "5e8ce4e23e0dfa2c4ad7080e7fb5bbbcaef354c41addcdc5b1e0b44a98d461eb7b758b399e62d46b9229d7f548360b2115866a1c1797965ea82dc10a42d473e1",
+    "size": 77348079,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/22+37/bellsoft-jdk22+37-linux-x64-musl-lite.apk",
     "vendor": "bellsoft",
     "version": "22+37"
   },
@@ -332,6 +332,30 @@
     "architecture": "x86_64",
     "distro": "liberica",
     "features": [
+      "lite",
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk22+37-linux-x64-musl-lite.tar.gz",
+    "image_type": "jdk",
+    "java_version": "22+37",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-05",
+    "md5": "9fad81c1ab5160b1a872234c03e6ae4b",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "03a2cf4d57f6a3b8b80839fcddf033c0648ab865",
+    "sha256": "760d5bb6613f7a710eb899ead699fdfaf777faac579f836c0629a442d201cdc0",
+    "sha512": "183e2e4b27b792ad221cf7125cf6c9783097a58309fa5d331b4987abb455c8db35125aca3d2f7fa5fa9f557f6d3693fc43a8948a275be7bc59458739a0b47a63",
+    "size": 77423261,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/22+37/bellsoft-jdk22+37-linux-x64-musl-lite.tar.gz",
+    "vendor": "bellsoft",
+    "version": "22+37"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "liberica",
+    "features": [
       "musl"
     ],
     "file_type": "apk",
@@ -348,30 +372,6 @@
     "sha512": "8098341395b83941572668e7a4b5a417f25f43f635cc9d36251792ae027a7adc9af578f537c6ba0a82675241e696287511da96573f9c1786fd929aeb1da5cfa7",
     "size": 229829638,
     "url": "https://github.com/bell-sw/Liberica/releases/download/22+37/bellsoft-jdk22+37-linux-x64-musl.apk",
-    "vendor": "bellsoft",
-    "version": "22+37"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "liberica",
-    "features": [
-      "lite",
-      "musl"
-    ],
-    "file_type": "apk",
-    "filename": "bellsoft-jdk22+37-linux-x64-musl-lite.apk",
-    "image_type": "jdk",
-    "java_version": "22+37",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-04",
-    "md5": "893f7d030196520cce3ef82539a75ae9",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "1ac2dacde7d2adfb1b3b5e93a581343633e14156",
-    "sha256": "ab8795f8260eafbb0b00894ae0cc46ecaad40adc677695b6d6ed600423b628b0",
-    "sha512": "5e8ce4e23e0dfa2c4ad7080e7fb5bbbcaef354c41addcdc5b1e0b44a98d461eb7b758b399e62d46b9229d7f548360b2115866a1c1797965ea82dc10a42d473e1",
-    "size": 77348079,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/22+37/bellsoft-jdk22+37-linux-x64-musl-lite.apk",
     "vendor": "bellsoft",
     "version": "22+37"
   }
