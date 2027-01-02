@@ -24,29 +24,6 @@
     "architecture": "aarch64",
     "distro": "liberica",
     "features": [
-      "lite"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk15.0.2+10-linux-aarch64-lite.tar.gz",
-    "image_type": "jdk",
-    "java_version": "15.0.2+10",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-09",
-    "md5": "9a42e91a879e6b26b246ee5f00dc70f8",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "f978882dd1133dd2cf514ba2ac6f57110eca7f88",
-    "sha256": "8f6b1c3bdfd281d7a12f5c925a65acf9d6cfadd24436b847409a963161fd6f6f",
-    "sha512": "8e758acd0040c56defa7459ee57e624f1253c831218cf0afa309249230918c98912fb0f011e9973e440614b9f51d1f8506556de77f1859158b7419d767f81600",
-    "size": 76168938,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/15.0.2+10/bellsoft-jdk15.0.2+10-linux-aarch64-lite.tar.gz",
-    "vendor": "bellsoft",
-    "version": "15.0.2+10"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "liberica",
-    "features": [
       "libericafx",
       "minimal-vm",
       "javafx"
@@ -71,23 +48,25 @@
   {
     "architecture": "aarch64",
     "distro": "liberica",
-    "features": [ ],
+    "features": [
+      "lite"
+    ],
     "file_type": "tar.gz",
-    "filename": "bellsoft-jdk15.0.2+8-linux-aarch64.tar.gz",
+    "filename": "bellsoft-jdk15.0.2+10-linux-aarch64-lite.tar.gz",
     "image_type": "jdk",
-    "java_version": "15.0.2+8",
+    "java_version": "15.0.2+10",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-10",
-    "md5": "f1daad9dcd891dc5e8cb6604e2da7bb0",
+    "last_verified": "2026-09-09",
+    "md5": "9a42e91a879e6b26b246ee5f00dc70f8",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "f50fe948883c889e24ca26574766cde0b2193c45",
-    "sha256": "ba22004ca624bc43936f4d854a2e08224521306696079ca7178e681f7c637281",
-    "sha512": "8fb9873ce804916cb4d8004292169fa7dc4ad8edf619f7bc2bd59c294113b3fd44c07b6041d49093db95f4b86a20b4f7ac85707f93435d362cb98738b0b986e0",
-    "size": 204812437,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/15.0.2+8/bellsoft-jdk15.0.2+8-linux-aarch64.tar.gz",
+    "sha1": "f978882dd1133dd2cf514ba2ac6f57110eca7f88",
+    "sha256": "8f6b1c3bdfd281d7a12f5c925a65acf9d6cfadd24436b847409a963161fd6f6f",
+    "sha512": "8e758acd0040c56defa7459ee57e624f1253c831218cf0afa309249230918c98912fb0f011e9973e440614b9f51d1f8506556de77f1859158b7419d767f81600",
+    "size": 76168938,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/15.0.2+10/bellsoft-jdk15.0.2+10-linux-aarch64-lite.tar.gz",
     "vendor": "bellsoft",
-    "version": "15.0.2+8"
+    "version": "15.0.2+10"
   },
   {
     "architecture": "aarch64",
@@ -109,6 +88,27 @@
     "sha512": "754ee8e2fa7efdb833e1e192da287b321638074d50a79e294fd759bb556f7bb6b0aea5ee1a10dea21a38e940308b690178fc67cc23c3de26d8b06dad369fadf1",
     "size": 76171038,
     "url": "https://github.com/bell-sw/Liberica/releases/download/15.0.2+8/bellsoft-jdk15.0.2+8-linux-aarch64-lite.tar.gz",
+    "vendor": "bellsoft",
+    "version": "15.0.2+8"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "liberica",
+    "features": [ ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk15.0.2+8-linux-aarch64.tar.gz",
+    "image_type": "jdk",
+    "java_version": "15.0.2+8",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-10",
+    "md5": "f1daad9dcd891dc5e8cb6604e2da7bb0",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "f50fe948883c889e24ca26574766cde0b2193c45",
+    "sha256": "ba22004ca624bc43936f4d854a2e08224521306696079ca7178e681f7c637281",
+    "sha512": "8fb9873ce804916cb4d8004292169fa7dc4ad8edf619f7bc2bd59c294113b3fd44c07b6041d49093db95f4b86a20b4f7ac85707f93435d362cb98738b0b986e0",
+    "size": 204812437,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/15.0.2+8/bellsoft-jdk15.0.2+8-linux-aarch64.tar.gz",
     "vendor": "bellsoft",
     "version": "15.0.2+8"
   },
@@ -210,6 +210,29 @@
     "architecture": "aarch64",
     "distro": "liberica",
     "features": [
+      "lite"
+    ],
+    "file_type": "tar.gz",
+    "filename": "bellsoft-jdk15+36-linux-aarch64-lite.tar.gz",
+    "image_type": "jdk",
+    "java_version": "15+36",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-03",
+    "md5": "8f88a813611fe8fcedd52dd50e4c2a53",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "a57f2760ce855d2960e57114b7c94788610218f2",
+    "sha256": "a2303b53fad0225de41278459534411a71f72c25a982d1554aa63c9593bdc94f",
+    "sha512": "b825365d31a2e7ec10fb1b73508442cd6c2ced48f5211618fdc0b14e89bec094cccb479590f0b26cc442a0f4e23af06a60e8d0d634b24e84a0b3eea2939d7a4b",
+    "size": 69252266,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/15+36/bellsoft-jdk15+36-linux-aarch64-lite.tar.gz",
+    "vendor": "bellsoft",
+    "version": "15+36"
+  },
+  {
+    "architecture": "aarch64",
+    "distro": "liberica",
+    "features": [
       "libericafx",
       "minimal-vm",
       "javafx"
@@ -228,29 +251,6 @@
     "sha512": "a12d9ed38d7160411a8c8058329fac3750f30e1a0db21fec00400f2666c266c77a5fd87b994b62509c7be4d44723cf73c0d1550f33059f6503373e8f7f84d703",
     "size": 271392639,
     "url": "https://github.com/bell-sw/Liberica/releases/download/15+36/bellsoft-jdk15+36-linux-aarch64-full.tar.gz",
-    "vendor": "bellsoft",
-    "version": "15+36"
-  },
-  {
-    "architecture": "aarch64",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "tar.gz",
-    "filename": "bellsoft-jdk15+36-linux-aarch64-lite.tar.gz",
-    "image_type": "jdk",
-    "java_version": "15+36",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-03",
-    "md5": "8f88a813611fe8fcedd52dd50e4c2a53",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "a57f2760ce855d2960e57114b7c94788610218f2",
-    "sha256": "a2303b53fad0225de41278459534411a71f72c25a982d1554aa63c9593bdc94f",
-    "sha512": "b825365d31a2e7ec10fb1b73508442cd6c2ced48f5211618fdc0b14e89bec094cccb479590f0b26cc442a0f4e23af06a60e8d0d634b24e84a0b3eea2939d7a4b",
-    "size": 69252266,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/15+36/bellsoft-jdk15+36-linux-aarch64-lite.tar.gz",
     "vendor": "bellsoft",
     "version": "15+36"
   },

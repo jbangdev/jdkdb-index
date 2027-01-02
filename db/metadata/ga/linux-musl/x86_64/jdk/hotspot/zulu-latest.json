@@ -27,30 +27,6 @@
     "architecture": "x86_64",
     "distro": "zulu",
     "features": [
-      "crac",
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "zulu26.32.203-ca-crac-jdk26.0.2.1-linux_musl_x64.tar.gz",
-    "image_type": "jdk",
-    "java_version": "26.0.2.1+1",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-08-29",
-    "md5": "11c4af10478b8d4a632b237c8f48fce4",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "aec9193745e17b8e1fefa5a6a880e09fe42832f9",
-    "sha256": "c39f8f23bd2314c15676827a42432e023c86abe8d120bfe902b93707f8655122",
-    "sha512": "24385d575af2b7a401f301d5345f62bbb25287744aede536ff2ab87b5ae3e4cb08d2335a7002e30914ec81408f3f0ede9bd33204ea57d0d8c9f6b1256442d4ae",
-    "size": 246850773,
-    "url": "https://static.azul.com/zulu/bin/zulu26.32.203-ca-crac-jdk26.0.2.1-linux_musl_x64.tar.gz",
-    "vendor": "azul",
-    "version": "26.32.203"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "zulu",
-    "features": [
       "musl"
     ],
     "file_type": "tar.gz",
@@ -78,6 +54,30 @@
       "musl"
     ],
     "file_type": "tar.gz",
+    "filename": "zulu26.32.203-ca-crac-jdk26.0.2.1-linux_musl_x64.tar.gz",
+    "image_type": "jdk",
+    "java_version": "26.0.2.1+1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-08-29",
+    "md5": "11c4af10478b8d4a632b237c8f48fce4",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "aec9193745e17b8e1fefa5a6a880e09fe42832f9",
+    "sha256": "c39f8f23bd2314c15676827a42432e023c86abe8d120bfe902b93707f8655122",
+    "sha512": "24385d575af2b7a401f301d5345f62bbb25287744aede536ff2ab87b5ae3e4cb08d2335a7002e30914ec81408f3f0ede9bd33204ea57d0d8c9f6b1256442d4ae",
+    "size": 246850773,
+    "url": "https://static.azul.com/zulu/bin/zulu26.32.203-ca-crac-jdk26.0.2.1-linux_musl_x64.tar.gz",
+    "vendor": "azul",
+    "version": "26.32.203"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "zulu",
+    "features": [
+      "crac",
+      "musl"
+    ],
+    "file_type": "tar.gz",
     "filename": "zulu25.38.203-ca-crac-jdk25.0.5.1.1-linux_musl_x64.tar.gz",
     "image_type": "jdk",
     "java_version": "25.0.5.1.1+1-LTS",
@@ -93,29 +93,6 @@
     "url": "https://static.azul.com/zulu/bin/zulu25.38.203-ca-crac-jdk25.0.5.1.1-linux_musl_x64.tar.gz",
     "vendor": "azul",
     "version": "25.38.203"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "zulu",
-    "features": [
-      "musl"
-    ],
-    "file_type": "tar.gz",
-    "filename": "zulu24.32.13-ca-jdk24.0.2-linux_musl_x64.tar.gz",
-    "image_type": "jdk",
-    "java_version": "24.0.2+12",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "6ff7f997ce966d548df894102bf2291c",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "ea789336375b77e5bcb58019c1f2acef7c667992",
-    "sha256": "46f6439677ede421f43c427be6c9c6a1c5fe1b823634138a1d2a4ba3755a081a",
-    "sha512": "304c73063f634f3d30a8897663bff5935d6ad8bab0b4137e4a45f810e7f6962321b6fc4d08703bd6ea40b6d2ca33e747359fc57b715ecafdeb8943c7d4e295a8",
-    "size": 231782968,
-    "url": "https://static.azul.com/zulu/bin/zulu24.32.13-ca-jdk24.0.2-linux_musl_x64.tar.gz",
-    "vendor": "azul",
-    "version": "24.32.13"
   },
   {
     "architecture": "x86_64",
@@ -148,21 +125,21 @@
       "musl"
     ],
     "file_type": "tar.gz",
-    "filename": "zulu23.32.11-ca-jdk23.0.2-linux_musl_x64.tar.gz",
+    "filename": "zulu24.32.13-ca-jdk24.0.2-linux_musl_x64.tar.gz",
     "image_type": "jdk",
-    "java_version": "23.0.2",
+    "java_version": "24.0.2+12",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-06",
-    "md5": "3818f8a11d7383e82c9962f01c767523",
+    "last_verified": "2026-09-05",
+    "md5": "6ff7f997ce966d548df894102bf2291c",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "6a2d5ac467a7eda3b1b364bffc1e081cc14e68b1",
-    "sha256": "93d44fd72aced77a2997f50fea896b5dc0e46576bd25f2606e2b1ea9a166a9d1",
-    "sha512": "a7cde8b108659160fcbf32207441b0c210b3aab333c2e7c3ff34e40e1b91fb294a116048ecdf8c14a4396f93f47313a1711d3a3351a5c8219b1c6123ce271e31",
-    "size": 221125113,
-    "url": "https://static.azul.com/zulu/bin/zulu23.32.11-ca-jdk23.0.2-linux_musl_x64.tar.gz",
+    "sha1": "ea789336375b77e5bcb58019c1f2acef7c667992",
+    "sha256": "46f6439677ede421f43c427be6c9c6a1c5fe1b823634138a1d2a4ba3755a081a",
+    "sha512": "304c73063f634f3d30a8897663bff5935d6ad8bab0b4137e4a45f810e7f6962321b6fc4d08703bd6ea40b6d2ca33e747359fc57b715ecafdeb8943c7d4e295a8",
+    "size": 231782968,
+    "url": "https://static.azul.com/zulu/bin/zulu24.32.13-ca-jdk24.0.2-linux_musl_x64.tar.gz",
     "vendor": "azul",
-    "version": "23.32.11"
+    "version": "24.32.13"
   },
   {
     "architecture": "x86_64",
@@ -185,6 +162,29 @@
     "sha512": "2eeccc9e67f1c901663485ad610d8089f91db2b39c560dc5b8fcd227de74cae1d33719680a285c806aa36b2b4612dd37bec4807932c0e28fbdadd3b0e855c9fc",
     "size": 228685035,
     "url": "https://static.azul.com/zulu/bin/zulu23.32.11-ca-crac-jdk23.0.2-linux_musl_x64.tar.gz",
+    "vendor": "azul",
+    "version": "23.32.11"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "zulu",
+    "features": [
+      "musl"
+    ],
+    "file_type": "tar.gz",
+    "filename": "zulu23.32.11-ca-jdk23.0.2-linux_musl_x64.tar.gz",
+    "image_type": "jdk",
+    "java_version": "23.0.2",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-06",
+    "md5": "3818f8a11d7383e82c9962f01c767523",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "6a2d5ac467a7eda3b1b364bffc1e081cc14e68b1",
+    "sha256": "93d44fd72aced77a2997f50fea896b5dc0e46576bd25f2606e2b1ea9a166a9d1",
+    "sha512": "a7cde8b108659160fcbf32207441b0c210b3aab333c2e7c3ff34e40e1b91fb294a116048ecdf8c14a4396f93f47313a1711d3a3351a5c8219b1c6123ce271e31",
+    "size": 221125113,
+    "url": "https://static.azul.com/zulu/bin/zulu23.32.11-ca-jdk23.0.2-linux_musl_x64.tar.gz",
     "vendor": "azul",
     "version": "23.32.11"
   },

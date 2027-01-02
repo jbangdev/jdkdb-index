@@ -46,6 +46,27 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
+    "features": [ ],
+    "file_type": "tar.gz",
+    "filename": "zulu16.30.15-ca-jre16.0.1-win_x64.tar.gz",
+    "image_type": "jre",
+    "java_version": "16.0.1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-11",
+    "md5": "9ceddf9a087cd02fcb20184e7b0aba66",
+    "os": "windows",
+    "release_type": "ga",
+    "sha1": "fcf5888a4eae482b24b707e65e9bd5d5e83ccd7d",
+    "sha256": "dde4a76bd086bdd2907d677b5091a0ee7559f87897d48e73e1e5caeda7c64e9c",
+    "sha512": "96801d94a77fed9c837301dd4e07119adbc489771b8b3fc1fd7dfb619512f0ab05e2ce268a9488ec1eca0022e26711c915a2f6dad67792b8479ae5bd949c6804",
+    "size": 45445664,
+    "url": "https://static.azul.com/zulu/bin/zulu16.30.15-ca-jre16.0.1-win_x64.tar.gz",
+    "vendor": "azul",
+    "version": "16.30.15"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "zulu",
     "features": [
       "javafx"
     ],
@@ -69,23 +90,25 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
-    "features": [ ],
+    "features": [
+      "javafx"
+    ],
     "file_type": "tar.gz",
-    "filename": "zulu16.30.15-ca-jre16.0.1-win_x64.tar.gz",
+    "filename": "zulu16.28.11-ca-fx-jre16.0.0-win_x64.tar.gz",
     "image_type": "jre",
-    "java_version": "16.0.1",
+    "java_version": "16.0.0",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-11",
-    "md5": "9ceddf9a087cd02fcb20184e7b0aba66",
+    "last_verified": "2026-09-05",
+    "md5": "f2c302cda6f8d97e3e5e5ffe69e0e174",
     "os": "windows",
     "release_type": "ga",
-    "sha1": "fcf5888a4eae482b24b707e65e9bd5d5e83ccd7d",
-    "sha256": "dde4a76bd086bdd2907d677b5091a0ee7559f87897d48e73e1e5caeda7c64e9c",
-    "sha512": "96801d94a77fed9c837301dd4e07119adbc489771b8b3fc1fd7dfb619512f0ab05e2ce268a9488ec1eca0022e26711c915a2f6dad67792b8479ae5bd949c6804",
-    "size": 45445664,
-    "url": "https://static.azul.com/zulu/bin/zulu16.30.15-ca-jre16.0.1-win_x64.tar.gz",
+    "sha1": "7df5f12629df7779165bf78d893c9a855b8f7c52",
+    "sha256": "66db35c8cc16d9006d8a058c4522b932ee78d787b11dedffaf6a275287c67995",
+    "sha512": "8fa79a8372ee1db224d91f2ffe5a2fed071e2642b708b7b63e46d5f851bc0f515122d7a9e8bdea9dbaeaaf62d624bcaedaab4867c9a692ad94c889dcad2fb324",
+    "size": 75136129,
+    "url": "https://static.azul.com/zulu/bin/zulu16.28.11-ca-fx-jre16.0.0-win_x64.tar.gz",
     "vendor": "azul",
-    "version": "16.30.15"
+    "version": "16.28.11"
   },
   {
     "architecture": "x86_64",
@@ -105,29 +128,6 @@
     "sha512": "0aa948e84c357aa6e6cd47a1c6feb280643749810e65f57fc6c9e3c125487c5d86dbc416b56073b66049c014c206c9480687898ec1a7da4103a196b30e10a77f",
     "size": 45365327,
     "url": "https://static.azul.com/zulu/bin/zulu16.28.11-ca-jre16.0.0-win_x64.tar.gz",
-    "vendor": "azul",
-    "version": "16.28.11"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "zulu",
-    "features": [
-      "javafx"
-    ],
-    "file_type": "tar.gz",
-    "filename": "zulu16.28.11-ca-fx-jre16.0.0-win_x64.tar.gz",
-    "image_type": "jre",
-    "java_version": "16.0.0",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "f2c302cda6f8d97e3e5e5ffe69e0e174",
-    "os": "windows",
-    "release_type": "ga",
-    "sha1": "7df5f12629df7779165bf78d893c9a855b8f7c52",
-    "sha256": "66db35c8cc16d9006d8a058c4522b932ee78d787b11dedffaf6a275287c67995",
-    "sha512": "8fa79a8372ee1db224d91f2ffe5a2fed071e2642b708b7b63e46d5f851bc0f515122d7a9e8bdea9dbaeaaf62d624bcaedaab4867c9a692ad94c889dcad2fb324",
-    "size": 75136129,
-    "url": "https://static.azul.com/zulu/bin/zulu16.28.11-ca-fx-jre16.0.0-win_x64.tar.gz",
     "vendor": "azul",
     "version": "16.28.11"
   }

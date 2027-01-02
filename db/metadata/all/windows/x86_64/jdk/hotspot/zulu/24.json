@@ -3,27 +3,6 @@
     "architecture": "x86_64",
     "distro": "zulu",
     "features": [ ],
-    "file_type": "zip",
-    "filename": "zulu24.32.13-ca-jdk24.0.2-win_x64.zip",
-    "image_type": "jdk",
-    "java_version": "24.0.2+12",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-10",
-    "md5": "341635c7cda04f7981c35cac71400de8",
-    "os": "windows",
-    "release_type": "ga",
-    "sha1": "f98a24cfc4c79585de7798deeb6998a9638620a6",
-    "sha256": "4805783d38332ab9d2144b49f51858dc56bc26eb3a810131f385229c8f2614db",
-    "sha512": "091c33d8cff4728e1227f0c8da0bd46fc2a0c5453482fee12787e4ed7e151d1adac046c60bd9b5d38ae9dcc45573f0f78df3966eeb36f505e9d563280927961e",
-    "size": 228502916,
-    "url": "https://static.azul.com/zulu/bin/zulu24.32.13-ca-jdk24.0.2-win_x64.zip",
-    "vendor": "azul",
-    "version": "24.32.13"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "zulu",
-    "features": [ ],
     "file_type": "msi",
     "filename": "zulu24.32.13-ca-jdk24.0.2-win_x64.msi",
     "image_type": "jdk",
@@ -113,6 +92,27 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
+    "features": [ ],
+    "file_type": "zip",
+    "filename": "zulu24.32.13-ca-jdk24.0.2-win_x64.zip",
+    "image_type": "jdk",
+    "java_version": "24.0.2+12",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-10",
+    "md5": "341635c7cda04f7981c35cac71400de8",
+    "os": "windows",
+    "release_type": "ga",
+    "sha1": "f98a24cfc4c79585de7798deeb6998a9638620a6",
+    "sha256": "4805783d38332ab9d2144b49f51858dc56bc26eb3a810131f385229c8f2614db",
+    "sha512": "091c33d8cff4728e1227f0c8da0bd46fc2a0c5453482fee12787e4ed7e151d1adac046c60bd9b5d38ae9dcc45573f0f78df3966eeb36f505e9d563280927961e",
+    "size": 228502916,
+    "url": "https://static.azul.com/zulu/bin/zulu24.32.13-ca-jdk24.0.2-win_x64.zip",
+    "vendor": "azul",
+    "version": "24.32.13"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "zulu",
     "features": [
       "crac"
     ],
@@ -132,29 +132,6 @@
     "url": "https://static.azul.com/zulu/bin/zulu24.30.15-ca-crac-jdk24.0.1-win_x64.zip",
     "vendor": "azul",
     "version": "24.30.15"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "zulu",
-    "features": [
-      "javafx"
-    ],
-    "file_type": "msi",
-    "filename": "zulu24.30.13-ca-fx-jdk24.0.1-win_x64.msi",
-    "image_type": "jdk",
-    "java_version": "24.0.1",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-05",
-    "md5": "6542a865bd86a3bdafc01c21f317c99d",
-    "os": "windows",
-    "release_type": "ga",
-    "sha1": "6da6f4a27ec6ff50b4cd7c212902952b5bef1c49",
-    "sha256": "2bf52da488c9a1434e5c0291ff663b8602641dc682d8973e1ce6d6d6dc622fe8",
-    "sha512": "4e83d0d4c2a7dcba4c8349cee3b3b465a2b67d8712092f0dde0f853288ee6773d20f50da5011958eafd53e7039767271206cf54e2251002610ff5df649a4b0f1",
-    "size": 284913664,
-    "url": "https://static.azul.com/zulu/bin/zulu24.30.13-ca-fx-jdk24.0.1-win_x64.msi",
-    "vendor": "azul",
-    "version": "24.30.13"
   },
   {
     "architecture": "x86_64",
@@ -182,23 +159,25 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
-    "features": [ ],
-    "file_type": "zip",
-    "filename": "zulu24.30.11-ca-jdk24.0.1-win_x64.zip",
+    "features": [
+      "javafx"
+    ],
+    "file_type": "msi",
+    "filename": "zulu24.30.13-ca-fx-jdk24.0.1-win_x64.msi",
     "image_type": "jdk",
     "java_version": "24.0.1",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-03",
-    "md5": "3c9d870e0e61c623fe8c2d29b9887af9",
+    "last_verified": "2026-09-05",
+    "md5": "6542a865bd86a3bdafc01c21f317c99d",
     "os": "windows",
     "release_type": "ga",
-    "sha1": "4ae2bb6517e411e59bdbc236f15ebb3609924852",
-    "sha256": "5bc4ee65329d533dea2d28b3773097f0f1b506f8e55c04c14fe64a8032929f7f",
-    "sha512": "2d52881897b68c1191d478263fdd93a9a16f09cff10f74c222e158721a5a4f46e0dacd821511a21d80e5cef22deaaaff7e28b4289460da09c8d5cec7e139e80b",
-    "size": 228442085,
-    "url": "https://static.azul.com/zulu/bin/zulu24.30.11-ca-jdk24.0.1-win_x64.zip",
+    "sha1": "6da6f4a27ec6ff50b4cd7c212902952b5bef1c49",
+    "sha256": "2bf52da488c9a1434e5c0291ff663b8602641dc682d8973e1ce6d6d6dc622fe8",
+    "sha512": "4e83d0d4c2a7dcba4c8349cee3b3b465a2b67d8712092f0dde0f853288ee6773d20f50da5011958eafd53e7039767271206cf54e2251002610ff5df649a4b0f1",
+    "size": 284913664,
+    "url": "https://static.azul.com/zulu/bin/zulu24.30.13-ca-fx-jdk24.0.1-win_x64.msi",
     "vendor": "azul",
-    "version": "24.30.11"
+    "version": "24.30.13"
   },
   {
     "architecture": "x86_64",
@@ -224,6 +203,27 @@
   {
     "architecture": "x86_64",
     "distro": "zulu",
+    "features": [ ],
+    "file_type": "zip",
+    "filename": "zulu24.30.11-ca-jdk24.0.1-win_x64.zip",
+    "image_type": "jdk",
+    "java_version": "24.0.1",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-03",
+    "md5": "3c9d870e0e61c623fe8c2d29b9887af9",
+    "os": "windows",
+    "release_type": "ga",
+    "sha1": "4ae2bb6517e411e59bdbc236f15ebb3609924852",
+    "sha256": "5bc4ee65329d533dea2d28b3773097f0f1b506f8e55c04c14fe64a8032929f7f",
+    "sha512": "2d52881897b68c1191d478263fdd93a9a16f09cff10f74c222e158721a5a4f46e0dacd821511a21d80e5cef22deaaaff7e28b4289460da09c8d5cec7e139e80b",
+    "size": 228442085,
+    "url": "https://static.azul.com/zulu/bin/zulu24.30.11-ca-jdk24.0.1-win_x64.zip",
+    "vendor": "azul",
+    "version": "24.30.11"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "zulu",
     "features": [
       "crac"
     ],
@@ -243,6 +243,29 @@
     "url": "https://static.azul.com/zulu/bin/zulu24.28.87-ca-crac-jdk24.0.0-win_x64.zip",
     "vendor": "azul",
     "version": "24.28.87"
+  },
+  {
+    "architecture": "x86_64",
+    "distro": "zulu",
+    "features": [
+      "javafx"
+    ],
+    "file_type": "zip",
+    "filename": "zulu24.28.85-ca-fx-jdk24.0.0-win_x64.zip",
+    "image_type": "jdk",
+    "java_version": "24.0.0",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-01",
+    "md5": "a08ffe0ed8c7298aa5e27e78fe3aeda5",
+    "os": "windows",
+    "release_type": "ga",
+    "sha1": "3d38db29292d1df399b1361588457573d67c1f17",
+    "sha256": "9b82500b1bc2224072dd93e0437d0dff59c8de19e65976cd13c9acddb5f33c5d",
+    "sha512": "2fc3a7304982f5c8dfef716f933e28f9e52af1cdc298a611bff56a14c7ece21c80cb56b35f16026b375907993194115c85c54b2bb8e38825328f94dfd7cc9c35",
+    "size": 318790611,
+    "url": "https://static.azul.com/zulu/bin/zulu24.28.85-ca-fx-jdk24.0.0-win_x64.zip",
+    "vendor": "azul",
+    "version": "24.28.85"
   },
   {
     "architecture": "x86_64",
@@ -287,29 +310,6 @@
     "sha512": "2b058270e056e6ed0a51433c383e6f9eb8c99c057508be6c3718c95ba5919733895f8e8fa4173abc5bacc240d4bd6e1c98f9357458ce3a4b3e786d6b60dd3e6d",
     "size": 228996677,
     "url": "https://static.azul.com/zulu/bin/zulu24.28.85-ca-crac-jdk24.0.0-win_x64.zip",
-    "vendor": "azul",
-    "version": "24.28.85"
-  },
-  {
-    "architecture": "x86_64",
-    "distro": "zulu",
-    "features": [
-      "javafx"
-    ],
-    "file_type": "zip",
-    "filename": "zulu24.28.85-ca-fx-jdk24.0.0-win_x64.zip",
-    "image_type": "jdk",
-    "java_version": "24.0.0",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-01",
-    "md5": "a08ffe0ed8c7298aa5e27e78fe3aeda5",
-    "os": "windows",
-    "release_type": "ga",
-    "sha1": "3d38db29292d1df399b1361588457573d67c1f17",
-    "sha256": "9b82500b1bc2224072dd93e0437d0dff59c8de19e65976cd13c9acddb5f33c5d",
-    "sha512": "2fc3a7304982f5c8dfef716f933e28f9e52af1cdc298a611bff56a14c7ece21c80cb56b35f16026b375907993194115c85c54b2bb8e38825328f94dfd7cc9c35",
-    "size": 318790611,
-    "url": "https://static.azul.com/zulu/bin/zulu24.28.85-ca-fx-jdk24.0.0-win_x64.zip",
     "vendor": "azul",
     "version": "24.28.85"
   },

@@ -3,29 +3,6 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "liberica",
     "features": [
-      "lite"
-    ],
-    "file_type": "rpm",
-    "filename": "bellsoft-jdk23.0.2+9-linux-arm32-vfp-hflt-lite.rpm",
-    "image_type": "jdk",
-    "java_version": "23.0.2+9",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-01",
-    "md5": "9c05d0422d8deecc4c9976dac7a3e3a8",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "740d1da4c9369350f5e1250c32d33d3b2ea2e105",
-    "sha256": "ba5ceb892269393cdb2d3ee16fbe4a1b76c2fe0d22783b64b3b27464e349259e",
-    "sha512": "4db62b32732693dbda66fedc2d98d3a94f363da82a917f68a025fa24688098c55c3a18ea6c73f129c738418d2694b8fdaf58126dc605e3a045c16ae63c6b81c9",
-    "size": 76868864,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-arm32-vfp-hflt-lite.rpm",
-    "vendor": "bellsoft",
-    "version": "23.0.2+9"
-  },
-  {
-    "architecture": "arm32-vfp-hflt",
-    "distro": "liberica",
-    "features": [
       "libericafx",
       "minimal-vm",
       "javafx"
@@ -72,26 +49,24 @@
     "architecture": "arm32-vfp-hflt",
     "distro": "liberica",
     "features": [
-      "libericafx",
-      "minimal-vm",
-      "javafx"
+      "lite"
     ],
     "file_type": "rpm",
-    "filename": "bellsoft-jdk23.0.1+13-linux-arm32-vfp-hflt-full.rpm",
+    "filename": "bellsoft-jdk23.0.2+9-linux-arm32-vfp-hflt-lite.rpm",
     "image_type": "jdk",
-    "java_version": "23.0.1+13",
+    "java_version": "23.0.2+9",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-07",
-    "md5": "8cdd50636bb7a8fad5b61a9bb78c8475",
+    "last_verified": "2026-09-01",
+    "md5": "9c05d0422d8deecc4c9976dac7a3e3a8",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "efcb41b769619cd29ba614e228d17adad65e5137",
-    "sha256": "d434860375f98873f3c183ddaa60892a5e539d305892bdf6cc25e1771ef24949",
-    "sha512": "ac2e6c366d3835aee71b2146e8e6e8163d3aec09ac0b4df22b484bbf04bacd7ae178f03326d99c2d269f97900282a09f0ab5abadaf77aeb622092b75b1ea4906",
-    "size": 215283236,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-arm32-vfp-hflt-full.rpm",
+    "sha1": "740d1da4c9369350f5e1250c32d33d3b2ea2e105",
+    "sha256": "ba5ceb892269393cdb2d3ee16fbe4a1b76c2fe0d22783b64b3b27464e349259e",
+    "sha512": "4db62b32732693dbda66fedc2d98d3a94f363da82a917f68a025fa24688098c55c3a18ea6c73f129c738418d2694b8fdaf58126dc605e3a045c16ae63c6b81c9",
+    "size": 76868864,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.2+9/bellsoft-jdk23.0.2+9-linux-arm32-vfp-hflt-lite.rpm",
     "vendor": "bellsoft",
-    "version": "23.0.1+13"
+    "version": "23.0.2+9"
   },
   {
     "architecture": "arm32-vfp-hflt",
@@ -111,6 +86,31 @@
     "sha512": "806dd0ee2017c95af25711a681420faa9905c6a40c3c7293e38cc4dee9582c34e8cb4a2f846ea8f5a7d77adbc5a37938b2a5fb2c62849e33f41ad0735a42accd",
     "size": 190225848,
     "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-arm32-vfp-hflt.rpm",
+    "vendor": "bellsoft",
+    "version": "23.0.1+13"
+  },
+  {
+    "architecture": "arm32-vfp-hflt",
+    "distro": "liberica",
+    "features": [
+      "libericafx",
+      "minimal-vm",
+      "javafx"
+    ],
+    "file_type": "rpm",
+    "filename": "bellsoft-jdk23.0.1+13-linux-arm32-vfp-hflt-full.rpm",
+    "image_type": "jdk",
+    "java_version": "23.0.1+13",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-09-07",
+    "md5": "8cdd50636bb7a8fad5b61a9bb78c8475",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "efcb41b769619cd29ba614e228d17adad65e5137",
+    "sha256": "d434860375f98873f3c183ddaa60892a5e539d305892bdf6cc25e1771ef24949",
+    "sha512": "ac2e6c366d3835aee71b2146e8e6e8163d3aec09ac0b4df22b484bbf04bacd7ae178f03326d99c2d269f97900282a09f0ab5abadaf77aeb622092b75b1ea4906",
+    "size": 215283236,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/23.0.1+13/bellsoft-jdk23.0.1+13-linux-arm32-vfp-hflt-full.rpm",
     "vendor": "bellsoft",
     "version": "23.0.1+13"
   },

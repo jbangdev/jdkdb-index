@@ -2,6 +2,27 @@
   {
     "architecture": "ppc32",
     "distro": "liberica",
+    "features": [ ],
+    "file_type": "rpm",
+    "filename": "bellsoft-jdk21.0.13.1+5-linux-ppc64le.rpm",
+    "image_type": "jdk",
+    "java_version": "21.0.13.1+5-LTS",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-11-19",
+    "md5": "97d4d24ffabbf56531e9f2020123509f",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "4b10292984fe77d06c1484f0f8641eb78960b7a0",
+    "sha256": "811eaf63feaabadb48321f48f7ef35b2cdbedbadf335e116ed4287f486c9ff0b",
+    "sha512": "f2f73606bc517f876b9c0fd5c661a46232e4a5db885a32366f016bdf4d80346c84bc3b07106a3edc2f635fa0c0f3f81813000a41035d88438265b7cba9c0c65d",
+    "size": 182338328,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1+5/bellsoft-jdk21.0.13.1+5-linux-ppc64le.rpm",
+    "vendor": "bellsoft",
+    "version": "21.0.13.1+5"
+  },
+  {
+    "architecture": "ppc32",
+    "distro": "liberica",
     "features": [
       "lite"
     ],
@@ -25,23 +46,25 @@
   {
     "architecture": "ppc32",
     "distro": "liberica",
-    "features": [ ],
+    "features": [
+      "lite"
+    ],
     "file_type": "rpm",
-    "filename": "bellsoft-jdk21.0.13.1+5-linux-ppc64le.rpm",
+    "filename": "bellsoft-jdk21.0.13.0.3+5-linux-ppc64le-lite.rpm",
     "image_type": "jdk",
-    "java_version": "21.0.13.1+5-LTS",
+    "java_version": "21.0.13.0.3+5-LTS",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-11-19",
-    "md5": "97d4d24ffabbf56531e9f2020123509f",
+    "last_verified": "2026-10-27",
+    "md5": "2c974c50f2170f2b29bc3c5461abad91",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "4b10292984fe77d06c1484f0f8641eb78960b7a0",
-    "sha256": "811eaf63feaabadb48321f48f7ef35b2cdbedbadf335e116ed4287f486c9ff0b",
-    "sha512": "f2f73606bc517f876b9c0fd5c661a46232e4a5db885a32366f016bdf4d80346c84bc3b07106a3edc2f635fa0c0f3f81813000a41035d88438265b7cba9c0c65d",
-    "size": 182338328,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.1+5/bellsoft-jdk21.0.13.1+5-linux-ppc64le.rpm",
+    "sha1": "54e145a16cf7eb3c73c19128c3a88cefe85810ee",
+    "sha256": "02e2dd2e1047ddb9c78296b2ea35ac1180415e0ab7a62f502718c62fcbaa7312",
+    "sha512": "b679f97e549c2a53d7726ea4b5aa014c8c94b6cc93cfc70a76ff6f8767d793a7205985f7cd4261398d3ab2db452f7b15c1b40851895b33dbe31991fc1108c40b",
+    "size": 73450664,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3+5/bellsoft-jdk21.0.13.0.3+5-linux-ppc64le-lite.rpm",
     "vendor": "bellsoft",
-    "version": "21.0.13.1+5"
+    "version": "21.0.13.0.3+5"
   },
   {
     "architecture": "ppc32",
@@ -61,29 +84,6 @@
     "sha512": "c3a0ce9d3c20c06b50118ebc22b175aaa63730bfc9e451bfc37719dd50ab69c6c2ea78ed1e3a9cbd43245cfbc429eed8ad7fb09fc24d573a92cc6eb7122db32f",
     "size": 182317612,
     "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3+5/bellsoft-jdk21.0.13.0.3+5-linux-ppc64le.rpm",
-    "vendor": "bellsoft",
-    "version": "21.0.13.0.3+5"
-  },
-  {
-    "architecture": "ppc32",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "rpm",
-    "filename": "bellsoft-jdk21.0.13.0.3+5-linux-ppc64le-lite.rpm",
-    "image_type": "jdk",
-    "java_version": "21.0.13.0.3+5-LTS",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-10-27",
-    "md5": "2c974c50f2170f2b29bc3c5461abad91",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "54e145a16cf7eb3c73c19128c3a88cefe85810ee",
-    "sha256": "02e2dd2e1047ddb9c78296b2ea35ac1180415e0ab7a62f502718c62fcbaa7312",
-    "sha512": "b679f97e549c2a53d7726ea4b5aa014c8c94b6cc93cfc70a76ff6f8767d793a7205985f7cd4261398d3ab2db452f7b15c1b40851895b33dbe31991fc1108c40b",
-    "size": 73450664,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13.0.3+5/bellsoft-jdk21.0.13.0.3+5-linux-ppc64le-lite.rpm",
     "vendor": "bellsoft",
     "version": "21.0.13.0.3+5"
   },
@@ -134,6 +134,29 @@
   {
     "architecture": "ppc32",
     "distro": "liberica",
+    "features": [
+      "lite"
+    ],
+    "file_type": "rpm",
+    "filename": "bellsoft-jdk21.0.13+11-linux-ppc64le-lite.rpm",
+    "image_type": "jdk",
+    "java_version": "21.0.13+11-LTS",
+    "jvm_impl": "hotspot",
+    "last_verified": "2026-10-22",
+    "md5": "4ad36089237b3f3cf4629cc1f60e4974",
+    "os": "linux",
+    "release_type": "ga",
+    "sha1": "3875331a7a7eec49c3610829e820e739d2e27cb7",
+    "sha256": "61b58d2da458f4fb249093dff8dbc73447543ff7cdfca5afd69e7774afa20cb6",
+    "sha512": "9b8850d1f67985e281c935e0ff725e50c636519bb9077b941d5569a37920c7ebee79f30adcec7d4c03cf8ec7289acb642b1d65526113568a2f370e276340c3cf",
+    "size": 73447752,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13+11/bellsoft-jdk21.0.13+11-linux-ppc64le-lite.rpm",
+    "vendor": "bellsoft",
+    "version": "21.0.13+11"
+  },
+  {
+    "architecture": "ppc32",
+    "distro": "liberica",
     "features": [ ],
     "file_type": "rpm",
     "filename": "bellsoft-jdk21.0.13+11-linux-ppc64le.rpm",
@@ -155,25 +178,23 @@
   {
     "architecture": "ppc32",
     "distro": "liberica",
-    "features": [
-      "lite"
-    ],
+    "features": [ ],
     "file_type": "rpm",
-    "filename": "bellsoft-jdk21.0.13+11-linux-ppc64le-lite.rpm",
+    "filename": "bellsoft-jdk21.0.12.1+1-linux-ppc64le.rpm",
     "image_type": "jdk",
-    "java_version": "21.0.13+11-LTS",
+    "java_version": "21.0.12.1+1-LTS",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-10-22",
-    "md5": "4ad36089237b3f3cf4629cc1f60e4974",
+    "last_verified": "2026-09-04",
+    "md5": "60055f6fd37dfca18257efa56bfc1e99",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "3875331a7a7eec49c3610829e820e739d2e27cb7",
-    "sha256": "61b58d2da458f4fb249093dff8dbc73447543ff7cdfca5afd69e7774afa20cb6",
-    "sha512": "9b8850d1f67985e281c935e0ff725e50c636519bb9077b941d5569a37920c7ebee79f30adcec7d4c03cf8ec7289acb642b1d65526113568a2f370e276340c3cf",
-    "size": 73447752,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.13+11/bellsoft-jdk21.0.13+11-linux-ppc64le-lite.rpm",
+    "sha1": "df946c2948de2acf0b31498df1e34ca1cf55f3b6",
+    "sha256": "3ae50acd830484a7790765f1ee454d871dcdce4207012aedd2700db9f5d47689",
+    "sha512": "e61f4133eee83d79e37ee246ce86b60873ee6b65d0fe8bd04345fd1be9edd26d33fa4582dac5e25303bcaf658d4711db2ff8e046c962bde16de5066431cd8d0c",
+    "size": 182018248,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12.1+1/bellsoft-jdk21.0.12.1+1-linux-ppc64le.rpm",
     "vendor": "bellsoft",
-    "version": "21.0.13+11"
+    "version": "21.0.12.1+1"
   },
   {
     "architecture": "ppc32",
@@ -201,23 +222,25 @@
   {
     "architecture": "ppc32",
     "distro": "liberica",
-    "features": [ ],
+    "features": [
+      "lite"
+    ],
     "file_type": "rpm",
-    "filename": "bellsoft-jdk21.0.12.1+1-linux-ppc64le.rpm",
+    "filename": "bellsoft-jdk21.0.12+10-linux-ppc64le-lite.rpm",
     "image_type": "jdk",
-    "java_version": "21.0.12.1+1-LTS",
+    "java_version": "21.0.12+10-LTS",
     "jvm_impl": "hotspot",
-    "last_verified": "2026-09-04",
-    "md5": "60055f6fd37dfca18257efa56bfc1e99",
+    "last_verified": "2026-09-10",
+    "md5": "926053e77f5cd9f14bcaec9bff1089c4",
     "os": "linux",
     "release_type": "ga",
-    "sha1": "df946c2948de2acf0b31498df1e34ca1cf55f3b6",
-    "sha256": "3ae50acd830484a7790765f1ee454d871dcdce4207012aedd2700db9f5d47689",
-    "sha512": "e61f4133eee83d79e37ee246ce86b60873ee6b65d0fe8bd04345fd1be9edd26d33fa4582dac5e25303bcaf658d4711db2ff8e046c962bde16de5066431cd8d0c",
-    "size": 182018248,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12.1+1/bellsoft-jdk21.0.12.1+1-linux-ppc64le.rpm",
+    "sha1": "21fabfcf0ccef89278e802de4a61312907928a25",
+    "sha256": "a41fc6e50f66e48ccde511ae0b267fb0a48550f863cfd94c956bcaca885b8e8f",
+    "sha512": "e720a2015de964c545e4b20f3d3083a1ab9b21a026b2e1eab0343bfd601a446370fcfd564082896744164401e7a9b9b32fd6c237cabb5ce2052756f51148e865",
+    "size": 73331556,
+    "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12+10/bellsoft-jdk21.0.12+10-linux-ppc64le-lite.rpm",
     "vendor": "bellsoft",
-    "version": "21.0.12.1+1"
+    "version": "21.0.12+10"
   },
   {
     "architecture": "ppc32",
@@ -237,29 +260,6 @@
     "sha512": "74a4c0f2afbdf93212e806f87847849746192ffea4fd0ddd3718c015538d250dea9669dfc0c75d5ef95064e9f5db9fb22881e1d5927d17fd925ba7fa94fd091e",
     "size": 182031028,
     "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12+10/bellsoft-jdk21.0.12+10-linux-ppc64le.rpm",
-    "vendor": "bellsoft",
-    "version": "21.0.12+10"
-  },
-  {
-    "architecture": "ppc32",
-    "distro": "liberica",
-    "features": [
-      "lite"
-    ],
-    "file_type": "rpm",
-    "filename": "bellsoft-jdk21.0.12+10-linux-ppc64le-lite.rpm",
-    "image_type": "jdk",
-    "java_version": "21.0.12+10-LTS",
-    "jvm_impl": "hotspot",
-    "last_verified": "2026-09-10",
-    "md5": "926053e77f5cd9f14bcaec9bff1089c4",
-    "os": "linux",
-    "release_type": "ga",
-    "sha1": "21fabfcf0ccef89278e802de4a61312907928a25",
-    "sha256": "a41fc6e50f66e48ccde511ae0b267fb0a48550f863cfd94c956bcaca885b8e8f",
-    "sha512": "e720a2015de964c545e4b20f3d3083a1ab9b21a026b2e1eab0343bfd601a446370fcfd564082896744164401e7a9b9b32fd6c237cabb5ce2052756f51148e865",
-    "size": 73331556,
-    "url": "https://github.com/bell-sw/Liberica/releases/download/21.0.12+10/bellsoft-jdk21.0.12+10-linux-ppc64le-lite.rpm",
     "vendor": "bellsoft",
     "version": "21.0.12+10"
   },
